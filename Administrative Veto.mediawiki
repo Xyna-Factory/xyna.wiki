@@ -1,0 +1,6 @@
+An ''Administrative Veto'' is a [[Veto]] that has been set administratively and not by the [[Scheduler]] for a [[Xyna Order]].
+
+Administrative Vetoes can be set and unset [[Administrative Veto Management via CLI| via CLI]] or inside the [[Administrative Veto Management in the Factory Manager|''Administrative Vetoes'' section]] in the Xyna Factory Manager. As is the case with all Vetoes a Veto can only be set if it is not already set otherwise.
+
+==See Also==
+*[[Xyna Factory Manager]]

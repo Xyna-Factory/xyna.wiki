@@ -1,0 +1,13 @@
+[[CLI]] commands corresponding to the [[Administrative Veto]] management operations: 
+
+ ''# Allocate an Administrative Veto''
+ ./xynafactory.sh '''addadminveto''' -name <arg> -documentation <arg>
+ 
+ ''# List all [[Veto|Vetoes]] currently occupied by any [[Xyna Order|Xyna Orders]]''
+ ./xynafactory.sh '''listvetos'''
+ 
+ ''# Remove an Administative Veto''
+ ./xynafactory.sh '''removeadminveto''' -name <arg>
+
+
+[[Category:Managing & Configuration]]

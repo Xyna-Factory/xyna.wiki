@@ -1,0 +1,54 @@
+[[File:Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Application with [[Requirement|Requirements]]]]
+
+An ''Application'' is a [[Runtime Context]] whose content is not supposed to change and is thus suited to be used in runtime environments. Each Application has a ''Name'' and a ''Version'' property. This combination uniquely identifies an Application build, which can be exported as a deliverable and imported into another [[Xyna Factory]] instance. It is possible to keep several versions of an Application and switch the currently active version.
+
+Mainly an Application consists of a set of [[XMOM Object|XMOM Objects]] including several [[Workflow|Workflows]]. It has a so called ''[[Order Entry]]'', which listens to external events and starts [[Xyna Order|Xyna Orders]] according to the particular event. Typical Order Entry points are the [[CLI]], the [[RMI]] interface and the [[Trigger|Triggers]] and [[Filter|Filters]] belonging to an Application.
+
+In detail an Application may contain objects of the following types:
+*[[Capacity|Capacities]]
+*[[Data Type|Data Types]]
+*[[Exception Type|Exception Types]]
+*[[Filter|Filters]]
+*Filter Instances
+*Form Definitions
+*[[Order Input Source|Order Input Sources]]
+*[[Order Type|Order Types]]
+*[[Shared Library|Shared Libraries]]
+*[[Trigger|Triggers]]
+*Trigger Instances
+*[[Workflow|Workflows]]
+*[[Xyna Property|Xyna Properties]]
+
+
+Applications can [[Requirement|require]] other Runtime Contexts which allows [[Modularization]] to (re-)use functionallity of other Runtime Contexts (cf. fig. 1). In most cases ''Base'' is one of the directly or indirectly required Applications. Xyna Factory already provides a set of [[Standard Applications]].
+
+===Life Cycle===
+Applications are created from inside of a [[Workspace]] by defining their content via an [[Application Definition]] and afterwards building the specific version of an Application.
+The Application can then be exported as a ZIP file to be imported into another Xyna Factory instance.
+To modify an Application, it has first to be copied into a Workspace again, which automatically creates a fitting Application Definition.
+
+The following list contains all possible actions with Applications:
+*[[Workspace Management in the Factory Manager#Build a New Application|Build a new Application from an Application Definition]]
+*[[Application Management in the Factory Manager#Remove Applications|Remove Applications]]
+*[[Application Management in the Factory Manager#Updating Required Runtime Contexts|Update or exchange required Runtime Contexts]]
+*[[Application Management in the Factory Manager#Show Application Details|Monitor problems of an Application]]
+*[[Application Management in the Factory Manager#Import an Application|Import into a Xyna Factory instance]]
+*[[Application Management in the Factory Manager#Export an Application|Export from a Xyna Factory instance]]
+*[[Application Management in the Factory Manager#Start an Application|Start an Application to open its Order Entry]]
+*[[Application Management in the Factory Manager#Stop an Application|Stop an Application to close its Order Entry]]
+*[[Application Management in the Factory Manager#Manage an Application's Order Entry|Manage an Application's Order Entry points]]
+*[[Application Management in the Factory Manager#Load Application Into Workspace|Load the content of an Application into a Workspace and create a fitting Application Definition]]
+
+===Manage Applications===
+All of the management operations above can be accessed in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' and ''[[Application Management in the Factory Manager|Applications]]'' sections in the [[Xyna Factory Manager]] and also [[Application Management via CLI|using CLI]]. See for help about the possible CLI commands:
+<syntaxhighlight lang="bash">
+ ./xynafactory.sh '''help''' | grep -A 30 "Application -"
+</syntaxhighlight>
+
+==See Also==
+*[[Workspace Management in the Factory Manager]]
+*[[Application Management in the Factory Manager]]
+*[[Workspace]]
+*[[Application Definition]]
+*[[Order Type|Order Types]]
+*[[Standard Applications]]

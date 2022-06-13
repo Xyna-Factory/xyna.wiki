@@ -1,0 +1,41 @@
+To create a new [[Application]] from within a [[Workspace]] it is necessary to define its content first. This content description is called ''Application Definition''.
+
+An Application Definition may contain objects of the following types:
+*[[Capacity|Capacities]]
+*[[Data Type|Data Types]]
+*[[Exception Type|Exception Types]]
+*[[Filter|Filters]]
+*Filter Instances
+*Form Definitions
+*[[Order Input Source|Order Input Sources]]
+*[[Order Type|Order Types]]
+*[[Shared Library|Shared Libraries]]
+*[[Trigger|Triggers]]
+*Trigger Instances
+*[[Workflow|Workflows]]
+*[[Xyna Property|Xyna Properties]]
+
+The content of an Application is evaluated at the time it is created. All objects that are part of the Application Definition as well as all their dependent objects are then included. Thus the content of the Application Definition is called partially explicit and partially implicit (cf. fig. 1).
+Typically the only explicit content needed for an Application Definition are its Root Workflows or its Root Order Types.
+
+[[File:ApplicationDefinition_Content.png|thumb|center|700px|<strong>Figure 1: </strong> Show an Application Definition's details (left panel) and change its content (right panel)]]
+
+===Life Cycle===
+Applications are created from inside of a Workspace by defining their content via an Application Definition and afterwards building the specific version of an Application. To modify an Application, it has first to be copied into a Workspace again, which automatically creates a fitting Application Definition.
+
+The following list contains all possible actions with Application Definitions:
+*[[Workspace Management in the Factory Manager#Create an Application Defintion|Create new Application Definition as part of a Workspace]]
+*[[Workspace Management in the Factory Manager#Remove Application Defintions|Remove Application Defintions]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Set required Runtime Contexts]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Define the content of an Application Definition]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Monitor problems inside an Application Definition]]
+*[[Workspace Management in the Factory Manager#Build a New Application|Build a new Application from an Application Definition]]
+*[[Workspace Management in the Factory Manager#Load Application Into Workspace|Create an Application Definition during the loading the content of an Application into a Workspace]]
+
+===Manage Application Definitions===
+Application Definitions are defined and Applications are build in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' section inside the [[Xyna Factory Manager]].
+
+==See Also==
+*[[Workspace Management in the Factory Manager]]
+*[[Workspace]]
+*[[Application]]

@@ -1,0 +1,11 @@
+An Audit provides detailed information about a [[Xyna Order]] on a per-[[Workflow]]-step-level. The Audit of a Xyna Order can be displayed by selecting the order inside the [[Order Overview]] section of the [[Xyna Process Monitor]]. Audits are visualized the same way modeled Workflows look in the [[Xyna Process Modeller]].
+
+The Audit shows for each [[Process Step]] of the executed Workflow:
+* Name/Location
+* If and when it was executed (begin and end time)
+* The steps full input and output data
+* If it had errors, detailed [[Error Handling]] information is provided.
+* If the step leads to a [[Subworkflow]] it shows the Subworkflow's Order Id and status and provides a link to the Subworkflow's Audit.
+
+==See Also==
+*[[Monitoring Level]]

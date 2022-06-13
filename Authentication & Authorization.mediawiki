@@ -1,0 +1,15 @@
+===Authentication===
+The [[Xyna Factory]] authenticates its users by a username and a corresponding password. All users are listed in the ''[[Xyna Access Control#Users|Users]]'' section of the [[Xyna Access Control]]. Before a user gets access to the [[Xyna Modeller]], he has to authenticate himself.
+
+===Authorization===
+Actions and forms are linked to specific [[right|rights]]. Thus not having the right, a user is not able to access content or perform actions, he is not allowed to.
+
+To assign the rights to users, you have to define [[Xyna Access Control#Roles|roles]] for a specific field of duty (e.g. ''MODELLER'' for users using the Xyna Modeller). Such a role can then be assigned to users. Each user has exactly one role assigned.
+
+===Multi Session Login===
+Xyna can be configured to support multiple sessions for the same user, see [[Multi Session Login]].
+
+==See Also==
+*[[Xyna Access Control]]
+
+[[Category:Managing Users]]

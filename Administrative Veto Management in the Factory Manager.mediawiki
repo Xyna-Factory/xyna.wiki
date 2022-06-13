@@ -1,0 +1,24 @@
+[[Administrative Veto]]es are managed inside the ''Administrative Vetoes'' section of the [[Xyna Factory Manager]].
+
+===List Administrative Vetoes===
+The overview shows all Administrative Vetoes. It supports filtering by name and documentation.
+
+===Create an Administrative Veto===
+Click the ''Create Administrative Veto'' button at the top right. Alternatively, an existing Administrative Veto can be duplicated by clicking the ''Duplicate'' button at the end of an Administrative Veto table entry.  In this case, the fields in the arising dialog are pre-filled and can be changed if necessary. 
+
+Define the properties for the new Administrative Veto:
+;Name
+:Unique name for the Administrative Veto.
+;Description
+:Documentation about the Administrative Veto.
+
+Click the ''Add'' button to finally create the Administrative Veto.
+
+===Modify an Administrative Veto===
+Open the ''Administrative Veto Details'' by selecting an Administrative Veto. The documentaion can be changed. Click the ''Save'' button to apply the changes.
+
+===Remove an Administrative Veto===
+Remove an Administrative Veto by clicking the ''Delete'' button at the end of the Administrative Veto table entry. Confirm the deletion with ''Yes''.
+
+
+[[Category:Managing & Configuration]]
