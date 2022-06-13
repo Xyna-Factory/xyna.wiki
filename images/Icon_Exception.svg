@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_Exception">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Exception" clip-path="url(#clip-Icon_Exception)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="Pfad_1" data-name="Pfad 1" d="M-132.957-672H-147.1a2.887,2.887,0,0,1-2.623-1.208,2.66,2.66,0,0,1,.215-2.7l7.223-12.517A2.849,2.849,0,0,1-139.98-690a2.847,2.847,0,0,1,2.307,1.577l7.124,12.517a2.6,2.6,0,0,1,.305,2.67A2.946,2.946,0,0,1-132.957-672ZM-140-677.308a1.17,1.17,0,0,0-1.125,1.154A1.17,1.17,0,0,0-140-675a1.17,1.17,0,0,0,1.125-1.154A1.17,1.17,0,0,0-140-677.308ZM-141.5-685l.75,6.155h1.5l.75-6.154h-3Z" transform="translate(152 693)"/>
+  </g>
+</svg>

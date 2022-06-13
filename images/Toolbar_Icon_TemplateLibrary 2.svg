@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Toolbar_Icon_TemplateLibrary">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Toolbar_Icon_TemplateLibrary" clip-path="url(#clip-Toolbar_Icon_TemplateLibrary)">
+    <rect width="40" height="40" fill="#fff"/>
+    <g id="Toolbar_Icon_InsertAwait" transform="translate(24 70)">
+      <circle id="Ellipse_72" data-name="Ellipse 72" cx="16" cy="16" r="16" transform="translate(-20 -66)" fill="#2a2a2b"/>
+    </g>
+    <path id="Pfad_89" data-name="Pfad 89" d="M6-790a6.007,6.007,0,0,1-6-6v-8a6.007,6.007,0,0,1,6-6h8a6.007,6.007,0,0,1,6,6v8a6.006,6.006,0,0,1-6,6ZM2-804v8a4,4,0,0,0,4,4h8a4,4,0,0,0,4-4v-8a4,4,0,0,0-4-4H6A4.005,4.005,0,0,0,2-804Zm3.883,10v-2.056H7.061v-7.252H5.882v-2.063h4.868v2.063h-1.2v7.252h2.475a.362.362,0,0,0,.191-.056.61.61,0,0,0,.166-.147.9.9,0,0,0,.116-.194.52.52,0,0,0,.045-.2v-1.523h2.43V-794Z" transform="translate(10 820)" fill="#babac0"/>
+  </g>
+</svg>

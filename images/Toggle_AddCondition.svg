@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Toggle_AddCondition">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Toggle_AddCondition" clip-path="url(#clip-Toggle_AddCondition)">
+    <rect width="40" height="40" fill="#fff"/>
+    <g id="compensation" transform="translate(4 4)">
+      <g id="Rechteck_140" data-name="Rechteck 140" transform="translate(0 0)" fill="#fff" stroke="#5a5a5d" stroke-width="2">
+        <rect width="32" height="32" rx="12" stroke="none"/>
+        <rect x="1" y="1" width="30" height="30" rx="11" fill="none"/>
+      </g>
+      <path id="plus_2_" d="M16,7.2V8.8H8.8V16H7.2V8.8H0V7.2H7.2V0H8.8V7.2Z" transform="translate(8 8)"/>
+    </g>
+  </g>
+</svg>

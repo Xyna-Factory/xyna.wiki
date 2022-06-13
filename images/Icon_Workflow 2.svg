@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_Workflow">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Workflow" clip-path="url(#clip-Icon_Workflow)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="workflow_1_" d="M18.917,13.333H1.083A1.1,1.1,0,0,1,0,12.25V7.75A1.1,1.1,0,0,1,1.083,6.667H19A1.091,1.091,0,0,1,20,7.75v4.583A1.091,1.091,0,0,1,18.917,13.333Zm.25,2.5V15H17.5v.833a2.455,2.455,0,0,1-2.5,2.5H5a2.455,2.455,0,0,1-2.5-2.5V15H.833v.833A4.126,4.126,0,0,0,5,20H15A4.126,4.126,0,0,0,19.167,15.833Zm0-11.667A4.126,4.126,0,0,0,15,0H5A4.126,4.126,0,0,0,.833,4.167V5H2.5V4.167A2.455,2.455,0,0,1,5,1.667H15a2.455,2.455,0,0,1,2.5,2.5V5h1.667Z" transform="translate(2 2)"/>
+  </g>
+</svg>

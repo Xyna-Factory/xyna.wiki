@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Sidebar_Icon_Search">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Sidebar_Icon_Search" clip-path="url(#clip-Sidebar_Icon_Search)">
+    <rect width="40" height="40" fill="#fff"/>
+    <g id="Gruppe_277" data-name="Gruppe 277">
+      <rect id="Rechteck_243" data-name="Rechteck 243" width="32" height="32" rx="8" transform="translate(4 4)" fill="#2a2a2b"/>
+      <path id="search_x5F_right_2_" d="M12,0a8,8,0,1,0,8,8A8.024,8.024,0,0,0,12,0Zm0,14a6,6,0,1,1,6-6A6.018,6.018,0,0,1,12,14Zm-7.8.3,1.4,1.4L1.4,20,0,18.6Z" transform="translate(10 10)" fill="#babac0"/>
+    </g>
+  </g>
+</svg>

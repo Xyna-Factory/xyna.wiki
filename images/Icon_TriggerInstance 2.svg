@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_TriggerInstance">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_TriggerInstance" clip-path="url(#clip-Icon_TriggerInstance)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="Pfad_86" data-name="Pfad 86" d="M-280-760h-15v-6.827l2.829,0,0,.337.016,3.749,3.105-2.1,5.17-3.5,2.447-1.656-2.446-1.658-5.17-3.5-3.105-2.1-.016,3.75,0,.338-2.829,0V-780h15v20h0Zm-10.169-6.5-.01-2.328-9.82,0v-2.341l9.82,0,.01-2.33L-285-770l-5.17,3.5h0Z" transform="translate(302 782)" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+  </g>
+</svg>

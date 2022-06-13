@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-Toggle_ContextMenu">
+      <rect width="32" height="32"/>
+    </clipPath>
+  </defs>
+  <g id="Toggle_ContextMenu" clip-path="url(#clip-Toggle_ContextMenu)">
+    <rect width="32" height="32" fill="#fff"/>
+    <g id="Gruppe_129" data-name="Gruppe 129" transform="translate(-394 -68)">
+      <path id="Pfad_181" data-name="Pfad 181" d="M499,106H481a3.009,3.009,0,0,1-3-3V85a3.009,3.009,0,0,1,3-3h18a3.009,3.009,0,0,1,3,3v18A3.009,3.009,0,0,1,499,106Z" transform="translate(-80 -10)"/>
+      <path id="more_1_" d="M14,4a2,2,0,1,1,2-2A2.006,2.006,0,0,1,14,4ZM8,4a2,2,0,1,1,2-2A2.006,2.006,0,0,1,8,4ZM2,4A2,2,0,1,1,4,2,2.006,2.006,0,0,1,2,4Z" transform="translate(408 92) rotate(-90)" fill="#babac0" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

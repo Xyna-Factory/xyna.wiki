@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <clipPath id="clip-Toolbar_Icon_AppendNewInstanceService">
+      <rect width="40" height="40"/>
+    </clipPath>
+  </defs>
+  <g id="Toolbar_Icon_AppendNewInstanceService" clip-path="url(#clip-Toolbar_Icon_AppendNewInstanceService)">
+    <rect width="40" height="40" fill="#fff"/>
+    <g id="Toolbar_Icon_InsertAwait" transform="translate(24 70)">
+      <circle id="Ellipse_72" data-name="Ellipse 72" cx="16" cy="16" r="16" transform="translate(-20 -66)" fill="#2a2a2b"/>
+      <path id="Pfad_75" data-name="Pfad 75" d="M-295-580a4.122,4.122,0,0,1-4.166-4.167V-585h1.666v.833a2.445,2.445,0,0,0,2.5,2.5h10a2.559,2.559,0,0,0,1.278-.334H-282v-3h1.166v.833A4.122,4.122,0,0,1-285-580Zm12-3h-8v-8h8v8h0Zm-7-3h2v2h2v-2h2v-2h-2v-2h-2v2h-2Zm-2-.667h-6.916A1.1,1.1,0,0,1-300-587.75v-4.5a1.1,1.1,0,0,1,1.083-1.083H-281a1.086,1.086,0,0,1,1,1.083v4.584a1.085,1.085,0,0,1-1.084,1H-282V-592h-10v5.333h0ZM-297.5-595h-1.665v-.833A4.122,4.122,0,0,1-295-600h10a4.123,4.123,0,0,1,4.167,4.167V-595H-282.5v-.833a2.446,2.446,0,0,0-2.5-2.5h-10a2.446,2.446,0,0,0-2.5,2.5V-595h0Z" transform="translate(286 540)" fill="#babac0"/>
+    </g>
+  </g>
+</svg>

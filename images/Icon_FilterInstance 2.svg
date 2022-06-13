@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_FilterInstance">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_FilterInstance" clip-path="url(#clip-Icon_FilterInstance)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="filter_1_" d="M0,0,7,10.9V20h6V10.9L20,0ZM11,18H9V16h2Z" transform="translate(2 22) rotate(-90)"/>
+  </g>
+</svg>

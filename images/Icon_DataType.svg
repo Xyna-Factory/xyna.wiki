@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_Datatype">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Datatype" clip-path="url(#clip-Icon_Datatype)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="Pfad_3" data-name="Pfad 3" d="M18.333,0H1.667A1.672,1.672,0,0,0,0,1.667V5A1.672,1.672,0,0,0,1.667,6.667H18.333A1.672,1.672,0,0,0,20,5V1.667A1.672,1.672,0,0,0,18.333,0Zm0,5H4.667V1.667H18.333Z" transform="translate(2 9)"/>
+  </g>
+</svg>

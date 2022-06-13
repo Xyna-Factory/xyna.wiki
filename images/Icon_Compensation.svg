@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-Icon_Compensation">
+      <rect width="24" height="24"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Compensation" clip-path="url(#clip-Icon_Compensation)">
+    <rect width="24" height="24" fill="#fff"/>
+    <path id="Pfad_180" data-name="Pfad 180" d="M-164.266-670a3.319,3.319,0,0,1-1.639-.488l-12.518-7.224A2.848,2.848,0,0,1-180-680.02a2.847,2.847,0,0,1,1.577-2.307l12.518-7.124a3.244,3.244,0,0,1,1.7-.55c1.342,0,2.209,1.161,2.209,2.957V-672.9C-162-671.137-162.889-670-164.266-670ZM-166-677.308a1.17,1.17,0,0,0-1.125,1.154A1.17,1.17,0,0,0-166-675a1.17,1.17,0,0,0,1.125-1.154A1.17,1.17,0,0,0-166-677.308ZM-167.5-685l.75,6.155h1.5l.75-6.154h-3Z" transform="translate(183 692)"/>
+  </g>
+</svg>
