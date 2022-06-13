@@ -1,0 +1,9 @@
+[[Modeling]] executable processes is an integral part of using the [[Xyna Process Modeller]]. The modeling approach is based on the reuse of already existing objects, so called ''[[XMOM Object|XMOM Objects]]''. The Xyna Process Modeller provides the opportunity to create, delete and edit all kinds of XMOM Objects. These form the objects of the ''Xyna Master Object Model'' (XMOM).
+
+Most of the time a certain XMOM is identified with its [[Runtime Context]]. A Runtime Context mainly consist of its XMOM and some additional data corresponding to the included XMOM Objects, like [[Order Type|Order Types]] corresponding to [[Workflow|Workflows]].
+
+The content of an XMOM is organized in a hierarchical structure consisting of [[Department]], [[Section]] and [[Function Group]], which are also organisational layers of the [[Xyna Factory]] architecture. It can be explored by using the Xyna Process Modeller's [[Factory Navigation]] or searched by the full-text [[Search]] function.
+
+==See Also==
+*[[XMOM Object]]
+*[[Runtime Context]]

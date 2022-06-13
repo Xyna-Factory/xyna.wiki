@@ -1,0 +1,4 @@
+An Order Family is a set of [[Xyna Order|Xyna Orders]] with parent (''Parent Order'') and child relation (''Child Order'') up to the ''[[Root Order]]''.
+
+==See Also==
+*[[Xyna Order]]

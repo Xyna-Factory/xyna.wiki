@@ -1,0 +1,43 @@
+[[File:Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Hierarchical Requirements]]
+[[File:Requirement_conflict2.svg|thumbnail|right|600px|<strong>Figure 2: </strong> Conflicting Applciations with nearly identical items]]
+
+''Modularization'' allows [[Runtime Context|Runtime Contexts]] to partition the project into separate Runtime Contexts, which are called ''required'' Runtime Contexts or ''[[Requirement|Requirements]]''. By defining a Requirement towards another Runtime Context the given [[Workspace]] or [[Application]] is allowed to use the required Runtime Context's content, e.g. [[XMOM Object|XMOM Objects]] and [[Order Type|Order Types]] (cf. fig. 1). An [[Application Definition]] is a blueprint of a future Application and can also define Requirements, which will become the new Application's Requirements. In terms of [[Modeling|modeling]] all of the XMOM Objects provided by required Runtime Contexts may be used to build new XMOM Objects, e.g. Workflows. The objects foreign to the workspace currently opened are  write-protected.
+
+===Common Problems===
+The work with several required Runtime Contexts comes along with problems concerning missing or conflicting items. In most cases missing objects are resulting from missing or removed Requirements. Conflicting items will arise, if there are Requirements of one Application in several versions (cf. fig. 2).
+
+Please note: Requirements are hierarchical and have to be non-conflicting with regard to all participating items.
+
+===Managing Requirements===
+The Requirements between the different Runtime Contexts can be managed in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' and ''[[Application Management in the Factory Manager|Applications]]'' sections of the [[Xyna Factory Manager]]:
+*[[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|Set Requirements of a Workspace]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Set Requirements of an Application Definition]]
+*[[Application Management in the Factory Manager#Updating Required Runtime Contexts|Update or exchange Requirements of an Application]]
+
+Problems like those mentioned above are also monitored in this section:
+*[[Workspace Management in the Factory Manager#Monitor Problems Inside a Workspace|Monitor problems inside a Workspace]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Monitor problems inside an Application Definition]]
+*[[Application Management in the Factory Manager#Show Application Details|Monitor problems of an Application]]
+
+===Prepare Existing Applications for Requirements===
+[[File:Requirement_conflict1.svg|thumbnail|right|400px|<strong>Figure 4: </strong> Merging Applications which use or not use Requirements, respectively]]
+An Application, which didn't make use of Requirements yet, needs a litle care, before it is ready for including other Requirements. Normally an Application, which uses Requirements, has to require at least the Application ''Base'' in version 1.0 or higher. This can happen by having an explicit Requirement towards Base or requirering another Application, which requires Base (in)directly. The Problem with requiring Base for the first time is that nearly all of those older Application consists of XMOM Objects, which can than be found in Base (which again was the main idea in including them in a separate Application) (cf. fig. 4). In most cases there is no problem in simply delete those duplicates from the old Application.
+
+The following process illustrates the preparations in detail:
+# [[Workspace Management in the Factory Manager#Load Application Into Workspace|Load the content of the old Application into a new or existing Workspace]]. This will create a fitting Application Definition including all XMOM-Objects of old Application.
+# [[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|Set ''Base'' as required Runtime Context]]
+# [[Workspace Management in the Factory Manager#Monitor Problems Inside a Workspace|Display the problems inside the Workspace]]. The ''Runtime Context Problems'' box will now show an error with the conflicting items (cf. fig. 3).
+# Remove the conflicting objects
+# Verify, that there are no problems left, and [[Workspace Management in the Factory Manager#Build a New Application|build a new Application from the Application Definition created before]]
+
+Please note: Normally all conflicting objects can be replaced by those from Base because of their shared evolutionary history. In rare cases the older objects were changed later, which makes it impossible to migrate those changes by simply deleting the older objects. These cases need special treatment depending on the situation and can't be explained here in detail.
+
+It is strongly recommended to use Xyna Factory functions whenever possible. Thus, a project can benefit from bug fixes, performance improvements and additional implemented features by upgrading the dependent Xyna Factory application.
+
+It is not recommended to use imported copies of Xyna Factory feature or use even private patched versions. Sooner or later these copies will lead to inconsistencies or unexpected behavior when they are in conflict with Xyna Factory functions.
+
+==See Also==
+*[[Workspace Management in the Factory Manager]]
+*[[Application Management in the Factory Manager]]
+
+[[Category:Project Design]]

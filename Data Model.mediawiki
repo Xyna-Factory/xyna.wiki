@@ -1,0 +1,106 @@
+''Data Models'' define the structure of data. A main purpose is to standardize specific data structures, which are determined aloofly the [[Data Type]]-based [[XMOM]] data structures of the [[Xyna Factory]].
+
+Typically the Xyna Factory uses Data Models to simplify the communication with devices via [[Workflow|Workflows]]. For this reason there are several Data Model types that can be imported into and used by the Xyna Factory. Data Models can be managed via [[CLI]].
+
+==Import a Data Model==
+To import a new Data Model use the CLI command <code>./xynafactory.sh '''importdatamodel''' -datamodeltype <arg> [-files <args>] [-importParameters <args>]</code>.
+
+Via <code>./xynafactory.sh '''listdatamodeltypes''' [-lang <arg>]</code> you can list the registered Data Model types. The files will be imported sequentially in the specified order. Each Data Model type has specific import parameters.
+
+===MIB and TR-069===
+[[File:DataModels_Import_MIB.png|thumb|right|300px|<strong>Figure 1:</strong> Form to import an MIB Data Model<br /><strong>(A)</strong> upload an MIB file for import, <strong>(B)</strong> remove selected MIB file from import, <strong>(C)</strong> add base OID, <strong>(D)</strong> remove base OID, <strong>(E)</strong> import MIB]]
+
+From an [https://en.wikipedia.org/w/index.php?title=Management_information_base&oldid=687982688 MIB] or [https://en.wikipedia.org/w/index.php?title=TR-069&oldid=695643567 TR-069] file, a hierarchical Data Model will be created. There are the following import parameters:
+
+* ''basePath'': Base path of generated types (optional, type=String, default="xdnc.model.mib")
+* ''baseTypeName'': Base type of generated types (optional, type=String, default="xdnc.model.mib.MIBBaseModel")
+* ''information'': Print informations (optional, type=EnumSet, default=ListMIBs, ModuleStatistics)
+** ''ListMIBs'': not implemented yet
+** ''ModuleStatistics'': not implemented yet
+* ''oids'': OID restrictions to import partial mib, oids separated by whitespace (optional, type=List)
+* ''overwrite'': Overwrites existing types (optional, type=Boolean, default=false)
+* ''noImport'': No Import, only analysis of mibs (optional, type=Boolean, default=false)
+* ''versioning'': Algorithm to extract version from MIB module (optional, type=Enum, default=CountRevisions)
+** ''CountRevisions'': count of revisions
+** ''LastUpdated'': timestamp of last revision
+
+===XSD===
+[[File:DataModels_Import_XSD.png|thumb|right|300px|<strong>Figure 2:</strong> Form to import an XSD Data Model<br /><strong>(A)</strong> upload an XSD file for import, <strong>(B)</strong> remove selected XSD file from import, <strong>(C)</strong> configure Data Type path, <strong>(D)</strong> specify import destination, <strong>(E)</strong> simulate import, <strong>(F)</strong> import MIB]]
+
+From an [https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 XSD], a [[Data Type]] will be created for each XSD type. These Data Types can be imported to an existing [[Workspace]] or (if [[Modularization]] is supported) be part of a new [[Application]], which can be used as [[Requirement]].
+
+There are the following import parameters:
+* ''name'': Unique Name of the Data Model. Will be part of the type path of the generated Data Types. (mandatory, type=String)
+* ''workspaces'': workspaces to generate or copy into (optional, type=List, default=default workspace)
+* ''basePath'': Base path of generated types (optional, type=String, default="xdnc.model.xsd")
+* ''pathCustomization'': Customization of xmom-path, e.g. '/#basepath/#name/#nshost/#nspath' (optional, type=EnumCombination, default=/#basepath/#name/#nshost/#nspath)
+** ''basepath'': Basepath as in parameter 'basePath'
+** ''name'': Name of Data Model as in parameter 'name'
+** ''nshost'': Host from XSD-namespace
+** ''nsrevhost'': Host from XSD-namespace in reverse order
+** ''nspath'': Path from XSD-namespace
+** ''nspath_noversion'': Path from XSD-namespace without versions numbers
+** ''type_prefix'': Prefix from type name (till first uppercase letter)
+** ''type_suffix'': Suffix from type name (from last uppercase letter)
+* ''labelCustomization'': Customization of labels (optional, type=EnumMap, default=)
+** ''suffixForAttribute'': Labels for attributes get this suffix
+** ''suffixForOptional'': Optional elements get this suffix
+** ''uppercaseFirstLetter'': Label starts with uppercase letter
+* ''overwrite'': Overwrites an existing data model with the same name (optional, type=Boolean, default=false)
+* ''overwriteDataTypes'': Overwrites existing data types (optional, type=Boolean, default=false)
+* ''noImport'': No Import, only analysis of xsds (optional, type=Boolean, default=false)
+* ''information'': Print informations (optional, type=EnumSet, default=ListXSDs, ListNamespaces, ListDatatypes, ListDatatypeTree)
+** ''ListXSDs'': List all used XSDs
+** ''ListNamespaces'': List namespaces and their generated xmom paths
+** ''ListDatatypes'': List all generated datatypes
+** ''ListDatatypeTree'': List all generated datatypes as inheritance tree
+* ''generationOptions'': Options to customize the type generation (optional, type=EnumMap, default=)
+** ''expandChoice'': Expand choice to many optional member variables
+** ''namedSimpleTypes'': Defined simple types will be generated as objects
+** ''includeHiddenTypes'': Include types not accesible from root elements
+* ''distributeToWorkspaces'': Distribute generated types into workspaces (optional, type=Boolean, default=false)
+* ''xmlDocumentPath'': deprecated, now constant (optional, type=String, default="xfmg.xfctrl.datamodel.xsd")
+* ''baseTypeName'': deprecated, now constant (optional, type=String, default="xdnc.model.xsd.XSDBaseModel")
+
+====Not supported XSD Features====
+With XSDs, many different structures can be "conceived". Not all of these features are currently supported by the Xyna Factory during the import (for example, because it is not always possible to map them to the Xyna data model). Ideally, there is a workaround for unsupported features.
+
+=====-Mixed ComplexType-=====
+ComplexTypes can contain the attribute "mixed = true". Thus, e.g. the following structures are allowed in XML:
+# <code><a1>123<a2>xx</a2>456</a1></code>
+# <code><a1 attribut="x">123</a1></code>
+
+The attribute "mixed" is currently not supported by Xyna.
+
+The first of the above structures can not be mapped in the Xyna data model, so there is no workaround for this.
+
+For the second structure a workaround is possible.
+
+Before:
+<pre>
+<xs:element name="pac">
+    <xs:complexType mixed="true">
+        <xs:attribute name="order" use="required"/>
+    </xs:complexType>
+</xs:element>
+</pre>
+After: 
+<pre>
+<xs:element name="pac">
+    <xs:complexType>
+        <xs:simpleContent>
+            <xs:extension base="xs:string">
+                <xs:attribute name="order" use="required"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+</xs:element>
+</pre>
+
+==See Also==
+*[https://en.wikipedia.org/w/index.php?title=Management_information_base&oldid=687982688 Wikipedia: MIB]
+*[https://en.wikipedia.org/w/index.php?title=TR-069&oldid=695643567 Wikipedia: TR-069]
+*[https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 Wikipedia: XSD]
+
+[[Category:Project Design]]
+[[Category:Managing & Configuration]]

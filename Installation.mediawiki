@@ -1,0 +1,84 @@
+Xyna can be installed in various ways. The most common way is a Linux Server, hosting a tomcat application server for the gui and the xyna server itself.
+
+==Prerequisits==
+{| class="wikitable" 
+|+Prerequisits
+! What !! Version
+|-
+| OS || Oracle Linux or RHEL 6.x and 7.x, Ubuntu 16.x 64bit
+|- 
+| RAM || 1024 MB is minimum
+|-
+| Diskspace || 1 GB is minimum
+|-
+| Java || JDK 11
+|-
+| Apache Ant || 1.9
+|-
+| ApplicationServer || Tomcat 8.x
+|}
+
+The best way, to start with the installation is to install the Xyna Prerequisits package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to asure, the system is ready for the installation of the Xyna Factory Server.
+Here are the options of the prerequisits package
+ ./install_prerequisites.sh                                                                                                          
+  usage: install_prerequisites.sh -nacfgjstuACFGIJSTU -i instance
+ -n    dry-run, display the evaluated commandline parameters
+ -e    force, do the installation even some of system requirements are not fullfiled (ONLY for experts!!!)
+ -v    verbose mode, print additional debug output
+ -i    specify instancenumber or 'NEW' to create next instance
+       default is 1; 'NEW' is only needed for instances starting at 2
+ -I    install scripts into '${INSTALL_PREFIX}/bin'
+ -aA   include / exclude all components
+ -bB   [don't] check SELinux/AppArmor
+ -cC   [don't] install SSL certificate
+ -dD   [don't] install remote deployment tools
+ -fF   [don't] create installation folder
+ -jJ   [don't] install Ant
+ -lL   [don't] set limits
+ -pP   [don't] configure SNMP-Daemon
+ -rR   [don't] configure SSH-Daemon und SSH-Client
+ -sS   [don't] configure syslog and logrotation
+ -tT   [don't] install Tomcat
+ -uU   [don't] create unprivileged user
+ -wW   [don't] configure firewall settings
+ -xX   [don't] create /etc/init.d-script for xynafactory
+ -zZ   [don't] configure NTP-Client and time zone
+ Extra options (not included in -aA)
+ -gG   [don't] install Geronimo (Java EE, incl. Tomcat) instead of blank Tomcat
+ -oO   [don't] install Oracle Instant Client
+ -yY   [don't] create /etc/init.d-script and respawning for network-availability-demon
+
+After successful installation of the prerequisits the installation of the Xyna Factory Server can be started. Depending on, what the server is used for, following options can be chosen:
+ ./install_black_edition.sh
+ 
+  usage: "install_black_edition.sh" -nvabpABEP -cdfgqrstCDFGQRST [csv list] -i instance -m merge -3 check
+ 
+ -n    dry-run, display the evaluated commandline parameters
+ -v    verbose mode, display factory commands
+ -i    specify instancenumber; default is 1
+ -m    specify merge-mode for merging configuration files, e.g. server.policy, log4j2.xml
+       possible values are merge, customized, new, abort; default is merge
+ -3    specify check-mode for checking third party licenses
+       possible values are server, revision, delivery, none
+ -aA   include / exclude all components except 'xynacluster', 'oraclecluster'
+ -bB   [don't] configure bash_completion
+ -lL   [don't] merge log4j2.xml
+ -pP   [don't] set xyna properties
+ -dD   [don't] deploy in one or more of the following application servers:
+     ALL geronimo tomcat oracle
+ -cC   [don't] install one or more of the following components:
+     ALL filter trigger services xynacluster oraclecluster xynafactory xynaws fractalmodeller
+ -fF   [don't] install one or more of the following filters:
+     ALL nsnhix5600 dhcp_v4 radius
+ -gG   [don't] install one or more of the following datamodeltypes:
+     ALL mib,tr069,xsd
+ -rR   [don't] install one or more of the following repositoryaccesses:
+     ALL svn
+ -sS   [don't] install one or more of the following services:
+     ALL nsnhix5600 templatemechanism sipuseragent jmsforwarding dhcp_v4
+ -tT   [don't] install one or more of the following triggers:
+     ALL nsnhix5600 dhcp_v4 radius
+ -wW   [don't] install one or more of the following webservices:
+     ALL blackedition topologymodeller
+ -xX   [don't] install one or more of the following applications:
+     ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice  IOSXRDevice Json JunOSDevice LDAP Mail Net Node OneOSDevice OracleAQ Processing Queue RadiusServer RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools Telnet Timeseries UserSessionMgmt WebSphereMQ XynaPropertyMgmt ZetaFramework;

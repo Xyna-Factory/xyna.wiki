@@ -1,0 +1,6 @@
+A ''Process Step'' is an executable object inside of a [[Workflow]], such as a [[Coded Service]], an [[Instance Service]] or a [[Subworkflow]]. A Workflow consists of Process Steps, that are structured by conditions, [[Foreach|loops]], lanes, [[Parallel|parallelisms]] a.s.o. (cf. [[Control Structures]]).
+
+==See Also==
+*[[Workflow]]
+*[[Control Structures]]
+*[[Modeling Blocks]]

@@ -1,0 +1,10 @@
+Processing is a central [[Department]] of the [[Xyna Factory]]. It is the integral constituent to [[Xyna Order|Order]] handling.
+
+It contains:
+*Execution of the [[Master Workflow]]
+*[[Workflow Engine]]
+*[[Scheduler]]
+*[[Frequency-Controlled Task|Frequency-Controlled Tasks]]
+*[[Order Archive]]
+*[[Time-Controlled Order|Time-Controlled Orders]]
+*[[Order Series]]

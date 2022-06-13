@@ -1,0 +1,18 @@
+[[CLI]] commands corresponding to the [[Xyna Property]] management operations: 
+
+ ''# Print a Xyna Property value''
+ ./xynafactory.sh '''get''' -key <arg> [-d] [-lang <arg>] [-p] [-v]
+ 
+ ''# Lists all Xyna Properties and their readers''
+ ./xynafactory.sh '''listproperties''' [-lang <arg>] [-p] [-showdoc] [-v] [-vv]
+ 
+ ''# Remove a Xyna Property''
+ ./xynafactory.sh '''removeproperty''' -key <arg> [-g]
+ 
+ ''# Set a Xyna Property's value''
+ ./xynafactory.sh '''set''' -key <arg> -value <arg> [-g] [-n]
+ 
+ ''# Set a Xyna Property's documentation''
+ ./xynafactory.sh '''setpropertydocumentation''' -key <arg> -documentation <arg> [-language <arg>]
+
+[[Category:Managing & Configuration]]

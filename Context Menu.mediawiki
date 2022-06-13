@@ -1,0 +1,5 @@
+The ''context menu'' supplies context-specific functionality on a given object. Typically context menus can be found on any [[XMOM Object]] (e.g. inside [[Factory Navigation]]). Clicking on the context menu button [[File:Toggle_ContextMenu.svg|32px]] on a given object opens its context menu.
+
+[[File:XPM_ContextMenu.svg|471px|<strong>Figure 1</strong><br>Context menu]]
+
+In most cases the context menu has some kind of default operation (e.g. ''Open''). Press the enter key to trigger the default operation at once.

@@ -1,0 +1,22 @@
+The Exception Type icon bar is the [[Xyna Process Modeller|Xyna Process Modeller's]] specific icon bar for an [[Exception Type]]. It is only displayed, if the currently opened document is an Exception Type.
+
+{| class="wikitable"
+! Icon !! Action !! Keyboard Shortcut !! Description
+|-
+| [[File:Toolbar_Icon_New.svg|center|32px|Create new]] || ''New ...'' ||
+| Opens a menu to create new [[XMOM Object|XMOM Objects]] (e.g. [[Workflow]], [[Data Type]], [[Coded Service]])
+|-
+| [[File:Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy Exception Type'' || <kbd>Ctrl+Shift+D</kbd>
+| Saves and [[Deployment|deploys]] the currently opened Exception Type
+|-
+| [[File:Toolbar_Icon_New.svg|center|32px|Create new]] || ''Deploy As...'' ||
+| Opens a menu to save and deploy the Exception Type under a new name
+|}
+
+See also the complete list of [[Keyboard Shortcuts]].
+
+==See Also==
+*[[Icon Bar]]
+*[[Exception Type]]
+*[[Xyna Process Modeller]]
+*[[Keyboard Shortcuts]]

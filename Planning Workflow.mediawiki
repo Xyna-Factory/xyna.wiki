@@ -1,0 +1,29 @@
+Planning Workflows are [[Workflow|Workflows]] that are used as [[Planning]] [[Destination|Destinations]] in the [[Master Workflow]]. They have to fulfill special requirements: 
+*Their input must be empty or equal to the Execution Destination's input.
+*Their output must be of type [[Scheduler Information]] (''xprc.xsched.SchedulerInformation'' in [[Standard Applications|Standard Application]] ''Processing'').
+Planning Workflows are useful for manipulating an order before execution, typically by setting vetoes or changing the monitoring level.
+
+The Service '''xprc.xpce.OrderControlService.createSchedulerInformation''' can be used to create a SchedulerInformation object containing the capacities configured for the current ordertype.
+
+===Setting the Planning Destination for an Order Type===
+The Planning Destination can be set via this [[CLI]]-Command:
+<syntaxhighlight lang="bash">
+./xynafactory.sh setdestination -destinationKey <arg> -destinationValue <arg> -dispatcherName <arg> -workspaceName <arg>
+</syntaxhighlight>
+{| class="wikitable"
+!Argument !! Explanation !! Example
+|-
+|destinationKey || The Order Type to use new destiantion for (Execution Destination)|| xact.NewWorkflow
+|-
+|destinationValue || Planning Workflow || DefaultPlanning, xact.planning.PlanNewWorkflow
+|-
+|dispatcherName  || Name of the Dispatcher || Planning, Execution, Cleanup
+|-
+|workspaceName || Name of the corresponding workspace. If you want to refer to an application, you have to use the arguments applicationName and versionName instead || "default workspace"
+|}
+
+Alternatively, you can set the Planning Workflow in the [[Factory Manager|Xyna Factory Manager]] in the section "Order Types" in the details view of an Order Type:
+[[File:PlanningWorkflow.PNG|thumb|none|500px|<strong>Set Planning Workflow</strong>]]
+
+==See Also==
+*[[Cleanup|Cleanup]]

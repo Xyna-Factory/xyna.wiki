@@ -1,0 +1,11 @@
+The Scheduler is part of Xyna [[Processing]] and is used in the ''Scheduling'' phase of the [[Master Workflow]]. It is responsible to ensure that only [[Xyna Order|Xyna Orders]] are executed that have successfully allocated their [[Capacity|Capacities]] and [[Veto|Vetoes]].
+
+===Duties of the Scheduler===
+*Allocation of Capacities and Vetoes
+*Ordering of Order execution by 
+**[[Priority]]
+**First in, first out (FIFO)
+*To ensure Order abortion in case of Order timeouts
+
+==See Also==
+*[[Scheduler Information]]

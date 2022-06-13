@@ -1,0 +1,93 @@
+[[File:SVN_Access.svg|thumb|right|639px|<strong>Figure 1: </strong> SVN Access<br/><strong>1.</strong> New Workspace with SVN Access registers Xyna Factory at the SVN Server<br/><strong>2.</strong> User commits local changes to the SVN Server<br/><strong>3.</strong> SVN Hooks trigger Hook Listener in Xyna Factory<br/><strong>4.</strong> Hook Listener operates on the Xyna Factory's SVN Client<br/><strong>5.</strong> Xyna Factory's SVN Client synchronizes Workspace with SVN Server]]
+
+''SVN Access'' is a development feature used for tighter integration with an [https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=697433674 Integrated development environment (IDE)] like [[Eclipse]] and also to provide a [https://subversion.apache.org/ SVN]-based backup mechanism for [[Modeling|modeling]] changes. It can be individually configured for each [[Workspace]].
+
+SVN Access is split into two parts: ''Code Access'' and ''[[XMOM]] Access''.
+
+===Code Access===
+Instead of using [http://ant.apache.org/ Ant] to build and [[Deployment|deploy]] new implementations of plugins ([[Coded Service|Coded Services]], [[Trigger|Triggers]], [[Filter|Filters]]) with Code Access, any changes can just be committed to SVN. [[Xyna Factory]] automatically performs the building process and deployment. This works by using SVN Hooks (see below).
+
+In the other direction, it's not necessary to manually download new Coded Services or to update JAR files upon changes. Whenever necessary, Xyna Factory commits changes to SVN, so that the Eclipse developer only needs to update the project in order to handle the changes.
+
+===XMOM Access===
+All XMOM changes will be automatically committed to SVN. It's not designed to have multiple Xyna Factory instances committing the same [[XMOM Object|XMOM Objects]].
+XMOM Access also stores all [[Application Definition]] related content, such that the Application Definitions can be restored at any point in time later on. In particular, all [[Order Type]] configuration is stored.
+
+==Enabling SVN Access==
+
+===Preparing the SVN Server===
+The SVN daemon is expected to be running with <code>-r <path></code>.
+
+On the SVN server, the ''SVN Hook Manager'' service has to be installed in order to communicate with [[Xyna Factory]] instances. The SVN Hook Manager manages the SVN Hooks necessary for a Xyna Factory instance to detect manual changes made by developers. It is a requirement even without the usage of Code Access. The SVN Hook Manager publishes a management interface allowing Xyna Factory instances to register themselves.
+
+The following steps describe the SVN Hook Manager's installation:
+* Extract the file <code>components/xdev/codeaccess/svn/hooks/SVNHookManager/SVNHookManager.zip</code> from a Xyna Factory delivery to a directory on the SVN server, e.g. <code>/opt/SVNHookManager</code>
+* The ''SVNHookManager.zip'' file contains the following files:
+** ''SVNHookManager.jar'': SVN Hook Manager; Java program, listening to a port and supporting the commands ''createhook'' and ''removehook''
+** ''createhook.sh'': Creates a new hook inside the hooks configuration file
+** ''removehook.sh'': Removes a hook from the hooks configuration file
+** ''notifyfactory.sh'': Notifies the Xyna Factory instances configured in the hooks configuration file on every SVN commit
+* The hooks are integrated into the [http://svnbook.red-bean.com/en/1.7/svn.ref.reposhooks.post-commit.html SVN hook system] by adding the following line (depending on the chosen path and file name in the steps above) to the SVN's post-commit hook, e.g. <code>/usr/local/svn/repos/hooks/post-commit</code>:
+ $HOOKMANAGER/notifyfactory.sh "$REPOS" "$REV"
+* Create the hooks configuration file <code>factoryhooks.txt</code> in the <code>$SVN_REPOSITORY/hooks</code> directory with the follwing content:
+ FACTORY_HOOKS
+* Start the SVN Hook Manager from within its installation directory. The following parameters are expected:
+** ''<hostname/ip>'', ''<port>'': Address of the management interface of the SVN Hook Manager.
+** ''<repository-config>'': (<repository url> , <local path to hookfile> ;)+
+Example call:
+ java -classpath SVNHookManager.jar com.gip.xyna.xdev.codeaccess.svn.hooks.SVNHookManager 10.0.10.100 1237
+   "<nowiki>svn://svn, /usr/local/svn/repos/hooks/factoryhooks.txt; svn://svn2, /usr/local/svn/repos2/hooks/factoryhooks.txt;</nowiki>"
+* Open the SVN Hook Manager's management interface port inside the firewall settings
+
+
+After this installation a Xyna Factory instance can register itself by calling the SVN Hook Manager's management interface. This registration is done automatically when a Workspace is configured to use SVN Access (see below or cf. fig. 1 (1.)).
+
+===Preparing the Xyna Factory===
+* In order to access the SVN server an SVN client has to be installed on the machine running the Xyna Factory (cf. fig. 1 (5.))<br/>Example: On [http://www.redhat.de/rhel Red Hat Enterprise Linux] run <code>yum install subversion</code>
+* Set the following [[Xyna Property|Xyna Properties]] to configure the UDP endpoint the Hook Listener listens to notifications from the SVN Hooks mechanism (cf. fig. 1 (3.)). These configuration changes require a factory restart to be activated:
+** <code>xyna.xdev.xlibdev.codeaccess.svn.hooklistener.ip</code>: IP or hostname or address defined by <code>./xynafactory.sh '''defineip'''</code> of the local address, where the SVN Hooks should dispatch to. default: localhost
+** <code>xyna.xdev.xlibdev.codeaccess.svn.hooklistener.port</code>: Corresponding local port. default: 1239
+* Open the Hook Listeners's port inside the firewall settings
+
+===Create a new Workspace with SVN Access===
+Switch to the ''[[Workspace Management in the Factory Manager|Workspaces]]'' section of the [[Xyna Factory Manager]] and press the + button to add a new Workspace. Define a name for the new Workspace and set the parameter for the SVN connection as follows:
+* ''SVN Server Name/IP'': Hostname/IP of the SVN server
+* ''Path in SVN'': Path pointing to an existing root directory in SVN where the Workspace should commit changes. Example: <code>trunk/<projectName></code>
+* ''Username'': SVN Username that should be used by Xyna Factory to commit changes.
+* ''Password'': Corresponding password
+* ''Hook Manager Port'': SVN Hook Manager's management interface port (e.g. 1237, see above)
+* ''Base directory for branches'': Path pointing to an existing root directory in SVN to create branches in. Example: <code>branches/<projectName></code>
+
+
+Please note: For the moment, it is not possible to change the SVN Access parameters from the Xyna Factory Manager afterwards.
+
+Please note: This will register the Xyna Factory via the SVN Hook Manager (cf. fig. 1 (1.)) and enable XMOM Access and Code Access.
+
+===Enabling SVN Access for an existing Workspace from the CLI===
+To enable SVN Access use the [[CLI]] command <code>./xynafactory.sh '''instantiaterepositoryaccessinstance'''</code>. To obtain the list of repository access specific parameters use <code>./xynafactory.sh '''listrepositoryaccessimpls'''</code>.
+
+XMOM Access and Code Access can be enabled independently.
+
+To checkin existing XMOM Objects in the newly created SVN repository use the CLI command <code>./xynafactory.sh refreshworkspace</code>.
+
+===After SVN Access is enabled===
+When ''Path in SVN'' already points to a valid ''Xyna Project'' it will be checked out into the Workspace. If ''Path in SVN'' is empty, Xyna Factory will create a new project there and commit the following directories:
+* ''common''
+* ''filter''
+* ''servicegroups''
+* ''sharedlib''
+* ''trigger''
+* ''XMOM''
+
+===Branching===
+When creating a new [[Application]] from the Workspace with SVN Access enabled, a new branch will be automatically created in SVN. It is now possible to create a new Workspace from this branch (use <code>branch/<ApplicationName_Version></code> as ''Path in SVN'' parameter).
+
+===Build/Deployment Exceptions===
+Exceptions during automatic build or [[Deployment|deployment]] are stored in the corresponding [[Deployment State]] and can be reviewed in the ''[[Deployment Item|Deployment Items]]'' section of the Xyna Factory Manager.
+
+==See Also==
+*[[Eclipse]]
+*[[Java]]
+*[https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=697433674 Wikipedia:Integrated development environment]
+*[https://subversion.apache.org/ SVN]
+*[http://ant.apache.org/ Ant]

@@ -1,0 +1,34 @@
+
+=== Application splitting scenarios===
+At specific points in a projects life-cycle, the splitting of an application into multiple applications (= modules) might become necessary. Usually, large projects perform splitting due to one of the following reasons.
+* Reducing project complexity: Functional separation, splitting of independent or hierarchical components
+* Independent versioning: Parts of the project should be upgraded/versioned separately
+* Separation of responsibility: Definition of clear responsibilities within multiple teams working on the project e.g. joint modeling approach between customer and supplier
+
+
+In general, a good starting point for splitting an application is to look at 
+* Generated XMOM data types from XSD
+* Interface definitions
+* Functional components (e.g. protocol implementations)
+
+
+[[File:Splitting_of_Applications.svg|thumbnail|none| 790px | Illustration of the application splitting procedure]]
+
+=== Splitting procedure ===
+A typical splitting procedure: (c.f. figure 1)
+The example starts with a monolytic application ''My Application'' in version ''1.0'' and assumes, that it contains objects representing an interface that should be separated into the dedicated application ''My Interface'' given the version number ''0.9''.
+
+However, the first two steps are optional, since the starting point might also be an existing workspace. 
+
+# Import the external application into Xyna Factory via the [[Xyna_Factory_Manager|Factory Manager]] by clicking ''Import Application'' in the ''Applications'' section.
+# Click ''Load Application into Workspace'' in the ''Workspaces'' section. Preferably use a newly created Workspace in order to avoid any conflicts with existing objects. 
+# [[Workspace Management in the Factory Manager#Create_an_Application_Defintion | Create a new Application Definition]] ''My Interface'' in the workspace. The workspace now contains two Application Definitions: ''My Application'' and ''My Interface''. Add all entities (e.g. workflows, datatypes, trigger, filter, etc.) that should be separated from the original application.
+# Build the new Application Version ''My Interface 0.9''.
+# Link the new Application ''My Interface Version 0.9'' to the workspace as a required application by managing the workspace's [[Workspace Management in the Factory Manager#Setting_Required_Runtime_Contexts|Required Contexts]]. 
+# Conflicts will be reported since objects are now duplicated in the workspace and in the linked Application. Remove conflicts by using the delete option in the conflict report. Simultaneously, the original application definition of ''My Application'' has also changed, since the objects are no longer part of the workspace. Finally, the ''My Interface'' Application needs to be linked to the Application Definition of ''My Application'' as well.
+
+
+After the procedure, the interface is separated as the Application ''My Interface''. Work can continue within the workspace.
+
+=== Delivery of projects consisting of multiple applications ===
+To create a delivery item of a project, Applications can be exported to a delivery item. It is important to notice, that dependent applications need to be exported separately. They will '''not''' be automatically included in the exported Application. It is possible to update only parts of the project by updating specific Applications. In this case, the dependency on the target Xyna Factoy machine needs to be manually relinked to the new Application in order to switch to the upgraded version.

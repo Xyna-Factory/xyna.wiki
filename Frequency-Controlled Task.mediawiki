@@ -1,0 +1,8 @@
+''Frequency-Controlled Tasks'' create multiple [[Xyna Order|Xyna Orders]] by meeting a certain ''load'' or ''rate''. This will provide load tests, where the scheduling and erratic behavior can be analyzed. Therfore running and finished Frequency-Controlled Tasks can be monitored with the ''Live Reporting'' section of the [[Xyna Process Monitor]]. This section provides the visualization of several measurements in real-time.
+
+Frequency-Controlled Tasks can be started by using the [[CLI]] or the ''[[Order Input Source|Order Input Sources]]'' section of the [[Xyna Factory Manager]].
+
+==See Also==
+*[[Xyna Process Monitor]]
+
+[[Category:Monitoring]]

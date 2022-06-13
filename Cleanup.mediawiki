@@ -1,0 +1,1 @@
+''Cleanup'' is a phase of the [[Master Workflow]]. The [[Capacity|Capacities]] and [[Veto|Vetoes]] allocated by the [[Xyna Order]] during the [[Scheduler|Scheduling]] phase are freed in the Cleanup phase.

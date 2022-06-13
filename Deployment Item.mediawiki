@@ -1,0 +1,43 @@
+[[File:XFM_DeploymentItems.png|thumbnail|<strong>Figure 1: </strong> Deployment Items in Xyna Factory Manager]]
+<!--[[File:Panel_DeploymentState_marks.png|thumb|<strong>Figure 2: </strong> Deployment State Overview in Xyna Process Modeller<br><strong>(A)</strong> Select Runtime Context, <strong>(B)</strong> Filter fully qualified name or Deployment State, <strong>(C)</strong> Filter items with open Tasks, <strong>(D)</strong> List of Deployment Items]]-->
+[[File:DeploymentItems_Resolution.png|thumb|<strong>Figure 3: </strong> ''Deployment State'' subpanel (inside [[Detail View]] or ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section)]]
+
+A ''Deployment Item'' is an object, living in the [[Xyna Factory]], that can be [[Deployment|deployed]]. A list of all Deployment Items can be watched and managed via the [[Deployment Item Management in the Factory Manager|''Deployment Items'' section]] in Xyna Factory Manager (cf. fig. 1) or [[Deployment Item Management via CLI|via CLI]].
+
+The listing of Deployment Items can be very useful if it comes to the deployment of a single [[Workflow]] or even the building of a new [[Application]]. It supports filtering for items with problematic Deployment State to speed up the overall deployment readiness. A detailed description of the concrete problem and a proper solution is supplied by the ''Deployment State'' subpanel inside the [[Detail View]] of the Xyna Process Modeller or the detail area inside the ''Deployment Items'' section (cf. fig. 3).
+
+{| class="wikitable" 
+|+Deployment Items
+! Icon !! Name !! Description
+|-
+| style="width:30px" | [[File:Icon_Workflow.svg|24px|Workflow|link=]] || style="width:25%" | [[Workflow]] || A composition of [[Process Step|Process Steps]]
+|-
+| [[File:Icon_DataType.svg|24px|Data Type|link=]] || [[Data Type]] || Declaration of properties and actions; this type of item may also contain [[Service Group|Service Groups]] and [[Instance Service|Instance Services]]
+|-
+| [[File:Icon_Exception.svg|24px|Exception Type|link=]] || [[Exception Type]] || Declaration of properties and actions to classify errors
+|-
+| [[File:Icon_Trigger.svg|24px|Trigger|link=]] || [[Trigger]] || Protocol adapter as interface to receive requests
+|-
+| [[File:Icon_TriggerInstance.svg|24px|Trigger Instance|link=]] || [[Trigger|Trigger Instance]] || Instance of a [[Trigger]] to enable/disable
+|-
+| [[File:Icon_Filter.svg|24px|Filter|link=]] || [[Filter]] || To be attached to a [[Trigger]] to define the behavior for specific kinds of requests
+|-
+| [[File:Icon_FilterInstance.svg|24px|Filter Instance|link=]] || [[Filter|Filter Instance]] || Instance of a [[Filter]] to enable/disable
+|}
+
+===Common Problems with Deployment Items===
+The following list provides the most common problems resulting in a problematic Deployment State:
+*A Workflow has one or more issues, e.g. one of the following:
+**Unconnected [[Input Parameter|Input]] or [[Output Parameter]] of [[Process Step|Process Steps]]
+**Invalid [[Mapping]] assignments or any other invalid [[Formula Modeling]] term
+**Still existing [[Prototype Service|Prototype Services]] or [[Prototype Data Type|Prototype Data Types]]
+*A deployed item has inconsistencies and thus causes problems with other objects. These problems can be fixed by a deployment
+*The signature of a Service has changed and the implementing Jar file has to be updated
+*The deployed version of the implementing Jar file is older or newer than the currently saved version
+*Missing saved or deployed version of the implementing Jar file
+*...
+
+==See Also==
+*[[Deployment]]
+*[[XMOM Object]]
+*[[Xyna Factory Manager]]

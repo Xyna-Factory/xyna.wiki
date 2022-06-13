@@ -1,0 +1,20 @@
+The ''Xyna Process Monitor'' allows to monitor running and finished [[Xyna Order|Xyna Orders]] as well as the degree of [[Capacity]] and [[Veto]] utilization. It is one of the main constituents of the [[Xyna Modeller]].
+
+===Order Overview===
+The Xyna Process Monitor's ''[[Order Overview]]'' section monitors Xyna Orders and allows for the detailed analysis up to a per-[[Workflow]]-step-level [[Audit]]. An important setting parameter for the level of detail is the [[Monitoring Level]], which is part of an Order's [[Order Type]] configuration.
+
+===MI Monitor===
+The ''[[MI Monitor]]'' section allows processing Xyna Orders that are currently in the [[Order State]] ''Manual Interaction'', so called ''MIs''. This state is reached, if an Order processes a [[Manual Interaction]] [[Process Step]] inside a [[Workflow]]. To process an MI, a user has to decide to continue, cancel or retry a certain action the MI is requesting for.
+
+===Capacity Monitor===
+The ''Capacity Monitor'' section allows monitoring the degree of [[Capacity]] and [[Veto]] utilization. It is possible to see which Capacities and Vetoes are occupied by a certain Xyna Order as well as which Xyna Orders are occupied by a certain Capacity or Veto.
+
+===Live Reporting===
+The ''Live Reporting'' section allows monitoring of running and finished [[Frequency-Controlled Task|Frequency-Controlled Tasks]]. This section provides detailed runtime statistics on mass processes based on a certain rate or load. This includes visualization of several measurements in real-time.
+
+==See Also==
+*[[Xyna Process Modeller]]
+*[[Xyna Factory Manager]]
+*[[Xyna Modeller]]
+
+[[Category:Monitoring]]

@@ -1,0 +1,91 @@
+A ''Workflow'' is an [[XMOM Object]] which represents a composition of [[Process Step|Process Steps]]. It consists of various [[Service]] calls and other [[Modeling Blocks]] that define the course of action for a process, which can be controlled by several types of [[Control Structures|control structures]] like [[Branching|branching based on different criteria]]. It supports [[Parallel|serial and parallel execution]], [[Foreach|loops]] and different measures of [[Error Handling]].
+
+A Workflow is [[Deployment|deployable]] and [[Execution|executable]] by the [[Workflow Engine]] of the [[Xyna Factory]]. It is [[Modeling|modeled]] with the [[Xyna Process Modeller]] and is saved in an [[XMOM]] of a certain [[Runtime Context]].
+
+==Create a Workflow==
+
+===Create an Empty Workflow===
+When you start the Xyna Process Modeller, an empty new Workflow is already provided to model with. Another way to create a Workflow is to use the ''New Document'' symbol [[File:Toolbar_Icon_New.svg|24px|Create new|link=]] in the left [[Workflow Icon Bar|icon bar]] or to [[Prototype Service#Convert into a Workflow or Coded Service|convert a Prototype Service]].
+
+===Name the Workflow===
+Inside of the black bar on top of the Workflow window, double-click on the text to change the Workflow's label. The label should be given in a user-friendly and functional way.
+Its name (shorter version of the given label) is generated automatically when saving the Workflow (see [[Workflow#Save the Workflow|below]]).
+
+===Add Input and Output Parameters===
+You can specify [[Input Parameter|Input Parameters]] for the Workflow by dragging [[Data Type|Data Types]] [[File:XMOMObject_DataType.svg|90px|Data Type|link=]], e.g. from [[Factory Navigation]], or parameters from other Modeling Blocks [[File:XMOMObject_Parameter.svg|90px|Parameter|link=]] into the Workflow's ''Input Parameter area''. These parameters can be used by the internal Modeling Blocks and have to be passed when calling the Workflow.
+
+Analogously proceed with [[Output Parameter|Output Parameters]].
+
+===Insert Modeling Blocks and Control Structures===
+The overall pattern is to use a drag and drop style handling for modeling a Workflow, for instance when inserting new [[Modeling Blocks]] or [[Control Structures|control structures]] into the modeling area. The basis for this is made up of the XMOM Objects like Data Types, [[Coded Service|Coded Services]] and Workflows (which can be found in the Factory Navigation) on the one hand and of special purpose elements from the [[Workflow Icon Bar|Workflow-specific icon bar]] on the other hand. Furthermore, [[Prototype Service|Prototype Services]] and [[Prototype Data Type|Prototype Data Types]] can be used (cf. [[Rapid Prototyping]]) for prototypical modeling.
+
+To remove a Modeling Block or a control structure from the Workflow, select it and press <kbd>Del</kbd> or open its [[Context Menu|context menu]] and select ''Remove''.
+
+Besides the modeling of sequential processes (all Modeling Blocks are inserted as a one dimensional chain below one another), [[Parallel|parallel execution]] can be modeled by arranging the respective Modeling Blocks side by side.
+
+Please note: If you use a Workflow containing unresolved [[Issues|issues]], the calling Workflow won’t show any issues but will not be deployable, though.
+
+===Rename Process Steps===
+Besides Prototype Services and Prototype Data Types, you can change the label of existing Services corresponding to the embedded context. This change does not affect the called Service, it only affects the calling Workflow. The user is invited to use this labeling feature to describe every step in a user-friendly and functional way.
+
+===Model the Data Flow===
+[[File:Autosnapping_connected.png|thumb|right|<strong>Figure 1: </strong>Unambiguous connection]]
+[[File:Autosnapping_ambiguity.png|thumb|right|<strong>Figure 2: </strong>Parameter with an unsolved ambiguity]]
+[[File:Autosnapping_ambiguitySolved.png|thumb|right|<strong>Figure 3: </strong>Parameter with a solved ambiguity]]
+
+Values are passed with the process flow from top to bottom from Modeling Block to Modeling Block. An Input Parameter of a Modeling Block is automatically connected to an Output Parameter of a preceding Modeling Block (or to an Input Parameter of the Workflow), if the underlying Data Type matches. Three situations can arise:
+*[[File:XMOMObject_Parameter.svg|90px|Parameter with an unambiguous connection|link=]] An unambiguous connection is possible (no further user interaction is required).
+*[[File:XMOMObject_Parameter_Ambiguity.svg|90px|Parameter with an ambiguity|link=]] There is more than one matching parameter from preceding Modeling Blocks ([[Modeling Ambiguity|ambiguity]], cf. fig. 2). The affected Input Parameter will be marked with a yellow dot.
+*[[File:XMOMObject_Parameter_NotConnected.svg|90px|Parameter without a connection|link=]] There is no matching parameter from preceding Modeling Blocks. The affected Input Parameter will be marked with a red dot.
+
+The last two situations cause an issue, displayed in the icon bar [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]].
+
+Please note: To show an Input Parameter's connection, select the parameter.
+
+To solve an ambiguity, select the parameter with the ambiguity to display all possible connections (cf. fig. 2). Choose the appropriate connection and press the ''add'' button [[File:Ambiguity_Solve.svg|24px|Solve an ambiguity|link=]] to connect the parameter with the source parameter the line is pointing to. To revise the decision, select the parameter and the line again and press the ''remove'' button [[File:Ambiguity_Unsolve.svg|24px|Unsolve an ambiguity|link=]] (cf. fig. 3).
+
+In the same way a source parameter can be used to create connections.
+
+===Set Constants===
+You can provide Input Parameters with constant data. To do this, open the context menu, choose ''Constant ...'' and set the desired values. To edit the constant values, open the context menu and choose ''Constant ...'' again. To remove all constant values, click ''Delete'' in the opening window.
+
+An Input Parameter with constant data will be marked with a black dot [[File:XMOMObject_Parameter_Constant.svg|90px|Parameter with a constant assignment]] and is not connected to any preceding parameter.
+
+Please note: You can also provide the overall Workflow's Output Parameters with constant data, but not its Input Parameters.
+
+Please note: You can also provide the Output Parameters of a [[Conditional Branching]] or a Process Step in case of a [[Catch|caught exception]] with constant data.
+
+===Document the Workflow===
+You can provide documentation for each Process Step additionally to the documentation of the Service's definition. Open its context menu and select ''Show/Hide Documentation Area'' to open its documentation area. To document the overall Workflow, there is a separate documentation area on the top (see [[Modeling Hints#Documentation|Hints on Documentation]]).
+
+===Save the Workflow===
+Store the workflow inside of the XMOM by clicking the ''Save'' symbol [[File:Toolbar_Icon_Save.svg|24px|Save Workflow|link=]] or the ''Save as...'' symbol in the icon bar (<kbd>CTRL+SHIFT+S</kbd>). You can save the Workflow although there are pending issues [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]].
+
+===Deploy the Workflow===
+If you want to execute the Workflow, you have to deploy it first by clicking the ''Deploy'' symbol [[File:Toolbar_Icon_Deploy.svg|24px|Deploy|link=]] in the icon bar (<kbd>CTRL+SHIFT+D</kbd>). The Workflow can only be deployed if there are no pending issues.
+
+==Edit a Workflow==
+You can open Workflows from nearly wherever they are displayed, e.g. from inside of another Workflow, from out of the Factory Navigation or the [[Search|Search area]] of the Xyna Process Modeller. To open and edit a Workflow, open its context menu and select ''Open in new Tab''.
+
+==Move or Rename a Workflow==
+A Workflow can be moved or renamed from inside the Factory Navigation by using the context menu and choosing ''Move/Rename''. The arising dialog will guide through this process.
+
+With this action, all references to the moved object will be adjusted.
+
+==Remove a Workflow==
+To remove a Workflow, you have to open its context menu inside of the Factory Navigation or Search area and select ''Delete from XMOM''.
+
+Please note: Objects with active dependencies should NOT be deleted manually. This will lead to inconsistencies in the remaining XMOM Objects, e.g. the Workflow.
+
+==Test a Workflow==
+===Workflow Tester===
+While modeling a process, Workflows can be started manually from inside the [[Workflow Tester]] in order to test them. Simply open this panel by selecting ''Test Workflow'' from the context menu of a workflow (e.g. in Factory Navigation), set custom Input Parameters and start a new [[Xyna Order]].
+
+===Audit===
+After starting a new Xyna Order, e.g. via Workflow Tester, the [[Order ID]] can be used to track the [[Order State]] inside the ''[[Order Overview]]'' section of the [[Xyna Process Monitor]] and to review detailed [[Audit|audit information]] on a per-Workflow-step-level.
+
+==See Also==
+*[[Workflow Icon Bar]]
+*[[Modeling]]
+*[[Data Type]]
+*[[Service]]

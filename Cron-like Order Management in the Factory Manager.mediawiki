@@ -1,0 +1,41 @@
+[[Cron-like Order]]s are managed inside the ''Cron-like Orders'' section of the [[Xyna Factory Manager]].
+
+===List Cron-like Orders===
+The overview shows all Cron-like Orders. It supports filtering by ID, name, [[Application]], Version, [[Workspace]], [[Order Type]], start time, time zone, interval and status. Possible states are ''Active'' and ''Disabled''.
+
+===Create a Cron-like Order===
+Create a new Cron-like Order by clicking the ''Create Cron-like Order'' button at the top right. Alternatively, an existing Cron-like Order can be duplicated by clicking the ''Duplicate'' button at the end of a Cron-like Order table entry. In this case, the fields in the arising dialog are pre-filled and can be changed if necessary.
+
+Define the configuration parameter for the new Cron-like Order:
+
+;Name
+:Name for the Cron-like Order.
+;Is Active
+:By default, a Cron-like Order is active. Disabled Cron-like Orders do not start Xyna Orders.
+;Workspace / Application
+:Select an existing Workspace or Application, in which the Xyna Orders will be started.
+;Order Type
+:Order Type for the Xyna Orders to be started.
+;Input Parameters
+:Constant input definition for the Xyna Orders to be started.
+;Execution Time
+:*''Time zone'': Select a time zone for the start time.
+:*''Start time'': Time the first Xyna Order will be started at.
+:*''Interval'': The time interval between Xyna Orders.
+;Custom Information
+:Define up to four [[Custom Fields|custom fields]]. The custom fields can be reviewed in ''[[Order Overview]]'' section in the [[Xyna Process Monitor]].
+;Behavior on error
+:Should the Cron-like Order stop or continue its executions in case of an error. Possible values are:
+:*''Ignore'': The next Xyna Order will be executed normally.
+:*''Disable'': The Cron-like Order will be disabled.
+:*''Drop'': The Cron-like Order will be completely deleted.
+
+Finally start the Cron-like Order with the ''Start'' button. A unique ''ID'' is generated for the order.
+
+===Modify a Cron-like Order===
+Open the ''Cron-like Order Details'' by selecting a Cron-like Order. Apart from the generated ID, all parameters can be changed. Click the ''Save'' button to apply the changes.
+
+===Remove a Cron-like Order===
+Remove a Cron-like Order by clicking the ''Delete'' button at the end of the Cron-like Order table entry. Confirm the deletion with ''Yes''.
+
+[[Category:Managing & Configuration]]

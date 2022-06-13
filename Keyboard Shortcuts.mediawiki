@@ -1,0 +1,26 @@
+Please note: Some keyboard shortcuts only work reliably inside Firefox Browser.
+
+==Xyna Process Modeller==
+General shortcuts in [[Xyna Process Modeller]]:
+{| class="wikitable"
+! Action !! Shortcut for Windows !! Shortcut for Mac OS
+|-
+| Copy the selected [[Process Step]] || <kbd>Ctrl+C</kbd> || <kbd>Cmd+C</kbd>
+|-
+| Paste a Process Step from clipboard || <kbd>Ctrl+V</kbd> || <kbd>Cmd+V</kbd>
+|-
+| Remove a Process Step || <kbd>Del</kbd> || 
+|-
+| Undo previous modeling action || <kbd>Ctrl+Z</kbd> || <kbd>Cmd+Z</kbd>
+|-
+| Redo next modeling action || <kbd>Ctrl+Y</kbd> || <kbd>Cmd+Y</kbd>
+|}
+
+There are more keyboard shortcuts related to the icon bars. See
+*[[Workflow Icon Bar]]
+*[[Data Type Icon Bar]]
+*[[Exception Type Icon Bar]]
+*[[Service Group Icon Bar]]
+
+==See Also==
+*[[Modeling]]

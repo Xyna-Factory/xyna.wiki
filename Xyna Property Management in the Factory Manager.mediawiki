@@ -1,0 +1,25 @@
+[[Xyna Property|Xyna Properties]] are managed inside the ''Xyna Properties'' section of the [[Xyna Factory Manager]].
+
+===List Xyna Properties===
+The overview shows all Xyna Properties. It supports filtering by key, value, default value and documentation.
+
+===Create a Xyna Property===
+Click the ''Add Xyna Property'' button at the top right. Alternatively, an existing Xyna Property can be duplicated by clicking the ''Duplicate'' button at the end of a Xyna Property table entry.  In this case, the fields in the arising dialog are pre-filled and can be changed if necessary. 
+
+Define the properties for the new Xyna Property:
+;Key
+:Unique key for the Xyna Property.
+;Value
+:Value of the Xyna Property.
+;Documentation
+:Documentation about the Xyna Property.
+
+Click the ''Add'' button to finally create the Xyna Property.
+
+===Modify a Xyna Property===
+Open the ''Xyna Property Details'' by selecting a Xyna Property. The value can be changed or reset to the default value. The documentation can also be changed. Click the ''Save'' button to apply the changes.
+
+===Remove a Xyna Property===
+Remove a Xyna Property by clicking the ''Delete'' button at the end of the Xyna Property table entry. Confirm the deletion with ''Yes''.
+
+[[Category:Managing & Configuration]]

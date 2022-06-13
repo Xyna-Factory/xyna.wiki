@@ -1,0 +1,7 @@
+The ''Remote Method Invocation'' (RMI) interface of the [[Xyna Factory]] allows comprehensive access to the Xyna Factory's configuration and management possibilities. It is comparable to the level of access of the [[CLI]]. The RMI interface is a [[Java]]-based interface, which can be used from inside any custom Java application.
+
+==See Also==
+*[https://en.wikipedia.org/wiki/Java_remote_method_invocation Wikipedia: Java Remote Method Invocation]
+*[[CLI]]
+
+[[Category:Managing & Configuration]]

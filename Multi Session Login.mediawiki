@@ -1,0 +1,8 @@
+===Session Creation/Termination===
+When a user performs a login operation, a corresponding session is created during authorization (see [[Authentication & Authorization]]). By default, there can be only one session per user, which ends with a logout operation or when a session timeout occurs (timeout can be configured via [[Xyna Property]]). Trying to authenticate a user, while a session for that user still exists, leads to a dialog, giving the option to terminate the existing session and start a new one. However, Xyna also supports using multiple sessions at once for the same user. This might be desirable for instance when working with the same user in different browsers at the same time.
+
+===Enabling Multi Session Login===
+To enable ''Multi Session Login'', the ''Xyna Property'' ''xfmg.xopctrl.managedsessions.createMultipleSessionsIfAllowed'' needs to be set to ''true'' (default: ''false''). This leads to every user with a role possessing the right ''MULTIPLE_SESSION_CREATION'' being able to login multiple times at once. Also see [[Xyna Access Control]] for more details on ''Roles'' and ''Rights''.
+
+===Restrictions===
+It is not supported to edit the same [[XMOM Object]] in [[Process Modeller]] at the same time with different sessions of the same user.

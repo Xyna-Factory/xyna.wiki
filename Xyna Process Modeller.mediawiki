@@ -1,0 +1,43 @@
+The ''Xyna Process Modeller'' is the graphical [[Modeling|modeling]] tool used to edit all types of [[XMOM Object|XMOM Objects]] like [[Workflow|Workflows]], [[Data Type|Data Types]] and [[Exception Type|Exception Types]]. It also supports the integration of 3rd party programs for technical implementations by modeling [[Coded Service|Coded Services]] and [[Service Group|Service Groups]].
+
+The Xyna Process Modeller is one of the main constituents of the [[Xyna Modeller]].
+
+When the Xyna Process Modeller is started, a new empty Workflow is opened by default (cf. [[Workflow#Create a Workflow|how to create a Workflow]]).
+
+==Structure==
+[[File:XPM_Overview_marks.png|thumb|right|<strong>(A)</strong> Modeling Area, <strong>(B)</strong> Tab Bar, <strong>(C)</strong> [[Icon Bar]], <strong>(D)</strong> Side Panels]]
+===Modeling Area===
+The modeling area is the center of all modeling action in which every XMOM Object can be changed as a separate modeling document. Documents can be created by using the ''New Document'' icon in the left [[Icon Bar|icon bar]] (see [[Xyna Process Modeller#Icon Bar|below]]) or by opening an existing XMOM Object, e.g. via [[Factory Navigation]] (see [[Xyna Process Modeller#Side Panels|below]]). The possibilities of modeling are described in the [[Modeling|Modeling article]], while the following articles describe how to create different kinds of XMOM Objects:
+*[[Workflow#Create a Workflow|Workflows]]
+*[[Data Type#Create a Data Type|Data Types]]
+*[[Exception Type#Create an Exception Type|Exception Types]]
+*[[Coded Service#Create a Coded Service|Coded Services]]
+*[[Service Group#Create a Service Group|Service Groups]]
+*[[Instance Service#Create an Instance Service|Instance Services]]
+
+===Tab Bar===
+A tab bar shows the different opened documents. By clicking the ''Close'' icon of a tab, that tab can be closed.
+
+===Icon Bar===
+The [[Icon Bar|icon bar]] on the left side provides document-based operations like saving or document type specific [[Modeling Blocks]]. According to the document type, there are following types of icon bars:
+*[[Workflow Icon Bar|Workflow-specific icon bar]]
+*[[Data Type Icon Bar|Data Type-specific icon bar]]
+*[[Exception Type Icon Bar|Exception Type-specific icon bar]]
+*[[Service Group Icon Bar|Service Group-specific icon bar]]
+
+===Side Panels===
+The icon bar on the right side allows to toggle the following panels:
+*''[[Factory Navigation]]'': Access to all XMOM Objects
+*''[[Search]]'': Search for XMOM Objects in the active document or in a selected [[Runtime Context]]
+*''[[Detail View|Details]]'': Details on the active document, like the current ''[[Deployment State]]''
+*''Clipboard'': Drag and drop area to interchange modeling blocks between documents
+*''[[Issues]]'': Area showing pending issues of the currently opened document
+*''Help'': Lists some important keyboard shortcuts for editing formulas
+
+==See Also==
+*[[Modeling]]
+*[[Xyna Process Monitor]]
+*[[Xyna Factory Manager]]
+*[[Xyna Modeller]]
+
+[[Category:Development]]

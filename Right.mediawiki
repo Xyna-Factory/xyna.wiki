@@ -1,0 +1,425 @@
+Actions inside the [[Xyna Factory]] are linked to specific ''rights''. Thus not having the right, a [[Xyna Access Control#Users|user]] is not able to access content or perform actions, he is not allowed to.
+
+To assign the rights to users, you have to define [[Xyna Access Control#Roles|roles]] with a set of rights for a specific field of duty (e.g. ''MODELLER'' for users using the [[Xyna Modeller]]). Such a role can then be assigned to users. Each user has exactly one role assigned.
+
+To apply a certain right to roles, there has to be a ''right definition'' for this right. The right definition matches a point-separated expression and can be extended by additional ''right parameters'' separated with colons. Following types of parameter expressions are allowed between two colons:
+
+*<code>:[option1, option2, option3]:</code> ''option1'', ''option2'' or ''option3'' is allowed
+*<code>:/<RegExp>/:</code> Allows expressions matching a given regular expression
+*<code>:*:</code> Allows expressions matching this regular expression: <code>/^[a-zA-Z0-9_.]*\*?$/</code><br>E.g. '''xact.device_WLAN_1*'''.
+*<code>:/\*/:</code> Only an asterisk (*) is allowed between two colons
+*<code>:/.*/:</code> Everything is allowed between two colons
+
+The parameters may contain asterisks as wildcards.
+
+===Management===
+Right definitions can be viewed and managed by the [[CLI]] or inside the ''Rights'' section of the [[Xyna Access Control]]. The rights can be applied to roles inside the ''Roles'' section of the Xyna Access Control. Roles can be applied to users inside the ''Users'' section of the Xyna Access Control.
+
+==Right Definitions of the Xyna Factory==
+The Xyna Factory comes along with the following set of right definitions:
+
+{| class="wikitable" style="width: 100%"
+|+Right Definitions
+! Name !! style="width:280px" | Right Parameter !! Description
+|-
+| APPLICATION_ADMINISTRATION ||  - || Allows to [[Application Management in the Factory Manager#Deploy Applications on Factory Nodes|deploy]] or [[Application Management in the Factory Manager#Remove Applications|remove]] [[Application]]s. These operations are typically used by the ''[[Application Management in the Factory Manager|Applications]]'' section of the [[Xyna Factory Manager]].
+
+In addition to these rights needed by the Xyna Factory Manager the following rights are needed to authorize the operations on the server:
+*<code>xfmg.xfctrl.ApplicationManagement:<wbr/>deploy:...</code>
+*<code>xfmg.xfctrl.ApplicationManagement:<wbr/>remove:...</code>
+
+See right <code>xfmg.xfctrl.ApplicationManagement</code> for more details.
+|-
+| APPLICATION_MANAGEMENT || - || Allows to [[Application Management in the Factory Manager#Start an Application|start]] or [[Application Management in the Factory Manager#Stop an Application|stop]] Applications. These operations are typically used by the ''Applications'' section of the Xyna Factory Manager.
+
+In addition to these rights needed by the Xyna Factory Manager the following rights are needed to authorize the operations on the server:
+*<code>xfmg.xfctrl.ApplicationManagement:<wbr/>start:...</code>
+*<code>xfmg.xfctrl.ApplicationManagement:<wbr/>stop:...</code>
+
+See right <code>xfmg.xfctrl.ApplicationManagement</code> for more details.
+|-
+| DISPATCHER_MANAGEMENT || - || Allows to create, edit and remove [[Destination|Destinations]]
+
+Please note: This right is only relevant for the [[RMI]] interface. Use the right <code>xfmg.xfctrl.orderTypes:...</code> to manage Destinations by the ''Order Types'' section of the Xyna Factory Manager.
+|-
+| EDIT_MDM || - || Allows the [[Modeling|modeling]] of XMOM Objects
+
+In detail the following operations are allowed by this right:
+*Saving Workflows
+*Deletion of Data Types, Exception Types, Service Groups and Workflows
+*All operations around [[Collaborative Modeling]], e.g. locking and unlocking of XMOM Objects
+*Refactoring of XMOM Objects
+|-
+| READ_MDM || - || Allows to view existing XMOM Objects
+
+This right allows accessing existing XMOM Objects. Without the additional right <code>EDIT_MDM</code> the access is limited to read-only.
+|-
+| FREQUENCY_CONTROL_<wbr/>MANAGEMENT || - || Allows to start and cancel [[Frequency-Controlled Task|Frequency-Controlled Tasks]]
+
+Frequency-Controlled Tasks can be started from inside the ''[[Xyna Factory Manager#Order Input Sources|Order Input Sources]]'' section of the Xyna Factory Manager.
+|-
+| KILL_STUCK_PROCESS || - || Allows to kill a stuck [[Xyna Order]]
+
+This right is needed to kill a running Xyna Order inside the ''Order Overview'' section of the [[Xyna Process Monitor]].
+|-
+| MONITORING_LEVEL_<wbr/>MANAGEMENT || - || Allows to change global and Order Type-specific [[Monitoring Level|Monitoring Levels]]
+
+Please note: This right is only relevant for the [[RMI]] interface. Use the right <code>xfmg.xfctrl.orderTypes:...</code> to manage the Order Type-specific Monitoring Levels by the ''Order Types'' section of the Xyna Factory Manager. The global Monitoring Level can also be changed by the [[Xyna Property]] <code>xyna.default.monitoringlevel</code>, which again needs the right <code>xfmg.xfctrl.XynaProperties:<wbr/>read:<wbr/>xyna.default.monitoringlevel</code>.
+|-
+| SESSION_CREATION || - || Allows the creation of a session
+|-
+| MULTIPLE_SESSION_CREATION || - || Allows the creation of multiple sessions at once for the same user, see [[Multi Session Login]]
+|-
+| START_ORDER || - || Allows to start Xyna Orders
+
+Please note: This right definition is equivalent to the right <code>xprc.xpce.StartOrder:*:*:*</code>.
+|-
+| TRIGGER_FILTER_MANAGEMENT || - || Allows addition, removal, deployment and undeployment of [[Trigger|Triggers]] and [[Filter|Filters]] and also to enable or disable their instances. This right is only checked when directly accessing the corresponding RMI operations.
+
+Please note: When an application is started/stopped, its Trigger and Filter instances are also enabled/disabled. In this case the rights <code>xfmg.xfctrl.ApplicationManagement:start:...</code> and <code>xfmg.xfctrl.ApplicationManagement:stop:...</code> are checked.
+|-
+| USER_LOGIN || - || Allows the user to login
+|-
+| USER_MANAGEMENT || - || Allows to view and manage [[Xyna Access Control#Users|users]], rights, [[Xyna Access Control#Roles|roles]] and [[Xyna Access Control#Domains|domains]]
+
+These operations are typically used by the [[Xyna Access Control]]. This right is needed to display the Xyna Access Control and its sections inside the Xyna Modeller and other graphical user interfaces.
+
+Please note: This right also allows the user to change his password (c.f. <code>USER_MANAGEMENT_EDIT_OWN</code>).
+|-
+| USER_MANAGEMENT_<wbr/>EDIT_OWN || - || Allows the user to change his password
+|-
+| WORKINGSET_MANAGEMENT || - || Allows the following operations:
+*[[Workspace Management in the Factory Manager#Create a New Workspace|Create a new Workspace]]
+*[[Workspace Management in the Factory Manager#Clear a Workspace|Remove all objects inside a Workspace]]
+*[[Workspace Management in the Factory Manager#Remove a Workspace|Remove a Workspace]]
+*[[Workspace Management in the Factory Manager#Load Application Into Workspace|Load the content of an Application into a Workspace and create a fitting Application Definition]]
+*[[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|Set required Runtime Contexts of Workspaces]]
+*[[Workspace Management in the Factory Manager#Change Application Defintions|Set required Runtime Contexts of a Workspace's Application Definition]]
+*[[Workspace Management in the Factory Manager#Build a New Application|Build a new Application from a Workspace's Application Definition]]
+
+These operations are typically used by the ''Workspaces'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.administrativeVetos || <code>[read, write, insert, delete, *]:<br>/\*/</code> || Allows to view and manage [[Administrative Veto|Administrative Vetoes]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Administrative Vetoes
+**<code>write</code>: Allows to edit documentation of Administrative Vetoes
+**<code>insert</code>: Allows to create Administrative Vetoes
+**<code>delete</code>: Allows to remove Administrative Vetoes
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Administrative Veto; Currently only the wildcard ''*'' is supported
+
+These operations are typically used by the ''[[Xyna Factory Manager#Administrative Vetoes|Administrative Vetoes]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.<wbr/>ApplicationDefinitionManagement || <code>[write, insert, *]:/.*/:/.*/</code> || Allows to manage [[Application Definition|Application Definitions]]
+Right parameters:
+*<code>[write, insert, delete, *]</code>: 
+**<code>write</code>: Allows to [[Workspace Management in the Factory Manager#Change Application Defintions|change the content of an Application Definitions]]
+**<code>insert</code>: Allows to [[Workspace Management in the Factory Manager#Create a Application Defintion|create new Application Definitions]] as part of a [[Workspace]]
+**<code>delete</code>: Allows to [[Workspace Management in the Factory Manager#Remove Application Defintions|remove Application Definitions]]
+**<code>*</code>: Allows all operations at once
+*<code>/.*/</code>: Name of the Workspace
+*<code>/.*/</code>: Name of the Application Definition
+Example: xfmg.xfctrl.ApplicationDefinitionManagement:write:default workspace:My Application
+
+Please note: There is no designated right for viewing Application Definitions. Every user is allowed to view all Application Definitions.
+
+Please note: Use the right <code>WORKINGSET_MANAGEMENT</code> to [[Workspace Management in the Factory Manager#Change Application Defintions|set required Runtime Contexts]] of an Application Definition.
+
+These operations are typically used by the ''Workspaces'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.ApplicationManagement || <code>[list, start, stop, deploy, write, remove, migrate, *]:<br>/.*/:/.*/</code> || Allows to view and manage [[Application]]s
+
+Right parameters:
+*<code>[list, start, stop, deploy, write, remove, migrate, *]</code>: 
+**<code>list</code>: Allows to view the Applications
+**<code>start</code>: Allows to [[Application Management in the Factory Manager#Start an Application|start an Application to open its Order Entry Interfaces]] and to [[Application Management in the Factory Manager#Manage an Application's Order Entry|open single Order Entry Interfaces]]
+**<code>stop</code>: Allows to [[Application Management in the Factory Manager#Stop an Application|stop an Application to close its Order Entry Interfaces]] and to [[Application Management in the Factory Manager#Manage an Application's Order Entry|close single Order Entry Interfaces]]
+**<code>deploy</code>: 
+***[[Application Management in the Factory Manager#Import an Application|Allows to import Applications into a Xyna Factory instance]]
+***[[Application Management in the Factory Manager#Export an Application|Allows to export an Application from a Xyna Factory instance]]
+***[[Application Management in the Factory Manager#Deploy Applications on Factory Nodes|Allows to deploy Applications on Factory Nodes]]
+**<code>write</code>: Allows to [[Application Management in the Factory Manager#Updating Required Runtime Contexts|change required Runtime Contexts]]
+**<code>remove</code>: Allows to [[Application Management in the Factory Manager#Remove Applications|remove Applications]]
+**<code>migrate</code>: Allows to [[Cron-like Order#Migration|migrate Cron-like Orders]] and [[Order Type#Migration|Order Types]]
+**<code>*</code>: Allows all operations at once
+*<code>/.*/</code>: Name of the Application
+*<code>/.*/</code>: Version of the Application
+
+These operations are typically used by the ''Applications'' section of the Xyna Factory Manager. Technically some of them start certain Xyna Orders in the Application ''[[Standard Applications#Xyna Modeller|GlobalApplicationMgmt]]''. To start those orders further rights of the type <code>xprc.xpce.StartOrder</code> are needed. A typically used setting is <code>xprc.xpce.StartOrder:*:GlobalApplicationMgmt:*</code>. More restrictive settings are confined to the particular operations, which again are defined by the following [[Xyna Property|Xyna Properties]]:
+*list: <code>xfmg.xfctrl.appmgmt.<wbr/>ListApplications.<wbr/>Destination</code>
+*start: <code>xfmg.xfctrl.appmgmt.<wbr/>StartApplications.<wbr/>Destination</code>
+*stop: <code>xfmg.xfctrl.appmgmt.<wbr/>StopApplications.<wbr/>Destination</code>
+*deploy: <code>xfmg.xfctrl.appmgmt.<wbr/>DeployApplications.<wbr/>Destination</code><br>Please note: This right is only needed for the deployment on Factory Nodes. The export doesn't start any Xyna Order.
+*remove: <code>xfmg.xfctrl.appmgmt.<wbr/>RemoveApplications.<wbr/>Destination</code>
+
+Example: The default value of the Xyna Property <code>xfmg.xfctrl.appmgmt.<wbr/>ListApplications.<wbr/>Destination</code> is <code>xfmg.xfctrl.appmgmt.<wbr/>ListApplications@<wbr/>GlobalApplicationMgmt/1.0</code>. The corresponding Start Order-right is <code>xprc.xpce.StartOrder:<wbr/>xfmg.xfctrl.appmgmt.ListApplications:<wbr/>GlobalApplicationMgmt:<wbr/>1.0</code>.
+
+If the operations above are used via the Xyna Factory Manager the following additional rights are needed:
+*<code>APPLICATION_ADMINISTRATION</code>: Needed for deploying or removing Applications
+*<code>APPLICATION_MANAGEMENT</code>: Needed for starting and stopping Applications
+
+See right <code>APPLICATION_ADMINISTRATION</code> and <code>APPLICATION_MANAGEMENT</code> for more details.
+|-
+| xfmg.xfctrl.capacities || <code>[read, write, insert, delete, *]:<br>/\*/</code> || Allows to view and manage [[Capacity|Capacities]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Capacities
+**<code>write</code>: Allows to edit Capacities
+**<code>insert</code>: Allows to create Capacities
+**<code>delete</code>: Allows to remove Capacities
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Capacity; Currently only the wildcard ''*'' is supported
+
+These operations are typically used by the ''[[Xyna Factory Manager#Capacities|Capacities]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.cronLikeOrders || <code>[read, write, insert, delete, *]:<br>/\*/:/\*/:/\*/</code> || Allows to view and manage [[Cron-like Order|Cron-like Orders]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Cron-like Orders
+**<code>write</code>: Allows to edit Cron-like Orders
+**<code>insert</code>: Allows to create Cron-like Orders
+**<code>delete</code>: Allows to remove Cron-like Orders
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Cron-like Order; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Name of the Application or Workspace; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace; Currently only the wildcard ''*'' is supported
+
+These operations are typically used by the ''[[Xyna Factory Manager#Cron-like Orders|Cron-like Orders]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.deploymentItems || <code>[read, *]:/\*/:/\*/:/\*/</code> || Allows to view [[Deployment Item|Deployment Items]]
+Right parameters:
+*<code>[read, *]</code>: 
+**<code>read</code>: Allows to view the Deployment Items
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Deployment Item; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Name of the Application or Workspace; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace; Currently only the wildcard ''*'' is supported
+
+These operation is typically used by the ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section of the Xyna Factory Manager and the ''[[Deployment State]]'' side panel of the Xyna Process Modeller.
+|-
+| xfmg.xfctrl.orderInputSources || <code>[read, write, insert, delete, generate, *]:<br>/\*/:/\*/:/\*/</code> || Allows to view and manage [[Order Input Source|Order Input Sources]]
+Right parameters:
+*<code>[read, write, insert, delete, generate, *]</code>: 
+**<code>read</code>: Allows to view the Order Input Sources
+**<code>write</code>: Allows to edit Order Input Sources
+**<code>insert</code>: Allows to create Order Input Sources
+**<code>delete</code>: Allows to remove Order Input Sources
+**<code>generate</code>: Allows to use an Order Input Source to generate input values
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Order Input Source; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Name of the Application or Workspace; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace; Currently only the wildcard ''*'' is supported
+
+These operations are typically used by the ''[[Xyna Factory Manager#Order Input Sources|Order Input Sources]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.orderTypes || <code>[read, write, insert, delete, *]:<br>/\*/:/\*/:/\*/</code> || Allows to view and manage [[Order Type|Order Types]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Order Types
+**<code>write</code>: Allows to edit Order Types
+**<code>insert</code>: Allows to create Order Types
+**<code>delete</code>: Allows to remove Order Types
+**<code>*</code>: Allows all operations at once
+*<code>/\*/</code>: Name of the Order Type; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Name of the Application or Workspace; Currently only the wildcard ''*'' is supported
+*<code>/\*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace; Currently only the wildcard ''*'' is supported
+
+These operations are typically used by the ''[[Xyna Factory Manager#Order Types|Order Types]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.timeControlledOrders || <code>[read, write, insert, enable, disable, kill, *]:<br>/.*/:/.*/:/.*/</code> || Allows to view and manage [[Time-Controlled Order|Time-Controlled Orders]]
+Right parameters:
+*<code>[read, write, insert, enable, disable, kill, *]</code>: 
+**<code>read</code>: Allows to view the Time-Controlled Orders
+**<code>write</code>: Allows to edit Time-Controlled Orders
+**<code>insert</code>: Allows to create Time-Controlled Orders
+**<code>enable</code>: Allows to continue Time-Controlled Orders
+**<code>disable</code>: Allows to pause Time-Controlled Orders
+**<code>kill</code>: Allows to cancel Time-Controlled Orders
+**<code>*</code>: Allows all operations at once
+*<code>/.*/</code>: Name of the Time-Controlled Order
+*<code>/.*/</code>: Name of the Application or Workspace
+*<code>/.*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace
+
+These operations are typically used by the ''[[Xyna Factory Manager#Time-Controlled Orders|Time-Controlled Orders]]'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.WorkspaceManagement || <code>[list, write, *]:/.*/</code> || Allows to view Workspaces
+
+Right parameters:
+*<code>[list, write, *]</code>:
+**<code>list</code>: Allows to view the Workspaces
+**<code>write</code>: Allows to [[Workspace Management in the Factory Manager#Updating Required Runtime Contexts|change required Runtime Contexts]]
+**<code>*</code>: Allows all operations at once
+*<code>/.*/</code>: Name of the Workspace
+
+This operation is typically used during startup of the Xyna Modeller and by the ''Workspaces'' section of the Xyna Factory Manager.
+|-
+| xfmg.xfctrl.XynaProperties || <code>[read, write, insert, delete, *]:<br>/.*/</code> || Allows to view and manage [[Xyna Property|Xyna Properties]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Xyna Properties
+**<code>write</code>: Allows to edit Xyna Properties
+**<code>insert</code>: Allows to create Xyna Properties
+**<code>delete</code>: Allows to remove Xyna Properties
+**<code>*</code>: Allows all operations at once
+*<code>/.*/</code>: Name of the Xyna Property
+
+These operations are typically used by the ''[[Xyna Factory Manager#Xyna Properties|Xyna Properties]]'' section of the Xyna Factory Manager. The Xyna Modeller needs read access on some Xyna Properties.
+|-
+| xmcp.xfm.factoryManager || - || Allows to display the Xyna Factory Manager inside the Xyna Modeller
+|-
+| xmcp.xfm.processModeller || - || Allows to display the Xyna Process Modeller inside the Xyna Modeller
+|-
+| xmcp.xfm.processModeller.stealLock  || - || Allows to force an unlock of a document that is currently locked by another user. When having this right, an additional button "Steal Lock" is shown in the details view of an [[XMOM Object|XMOM Objects]] in the Process Modeller.
+|-
+| xmcp.xfm.processMonitor || - || Allows to display the Xyna Process Monitor inside the Xyna Modeller
+|-
+| xmcp.xfm.processmonitor.ordermonitor || - || Allows to display the Order Overview inside the Xyna Process Monitor
+|-
+| xmcp.xfm.processmonitor.mimonitor || - || Allows to display the MI Monitor inside the Xyna Process Monitor
+|-
+| xmcp.xfm.processmonitor.resourcemonitor || - || Allows to display the Capacity and Veto Monitors inside the Xyna Process Monitor
+|-
+| xmcp.xfm.processmonitor.livereporting || - || Allows to display the Live Reporting inside the Xyna Process Monitor
+|-
+| xmcp.xfm.testFactory || - || Allows to display the Test Factory inside the Xyna Modeller
+|-
+| xnwh.persistence.Storables || <code>[read, write, insert, delete, *]:<br>*:*</code> || Allows access to [[Storable|Storable instances]]
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to view the Storable instances
+**<code>write</code>: Allows to edit Storable instances
+**<code>insert</code>: Allows to create Storable instances
+**<code>delete</code>: Allows to remove Storable instances
+**<code>*</code>: Allows all operations at once
+*<code>*</code>: Name of the Storable (Data Type)
+*<code>*</code>: Path inside a Storable instance<br>The path names a chain of [[Member Variable|Member Variables]] to limit the scope of the access rights. E.g. an user can have the right to access the value of ''device.remoteAccess.port'', but doesn't have access to ''device.remoteAccess.password''.
+|-
+| xprc.xpce.StartOrder || <code>/.*/:/.*/:/.*/</code> || Allows to start Xyna Orders
+
+Right parameters:
+*<code>/.*/</code>: Name of the Order Type
+*<code>/.*/</code>: Name of the Application or Workspace
+*<code>/.*/</code>: Version of the Application or empty, if the second parameter targets the name of a Workspace
+
+Please note: This right definition supersedes the right <code>START_ORDER</code>.
+|-
+| base.fileaccess || <code>[read, write, insert, delete, *:/.*/</code> || Allows local file access via ManagedFile
+
+Right parameters:
+*<code>[read, write, insert, delete, *]</code>: 
+**<code>read</code>: Allows to read the file
+**<code>write</code>: Allows to write to the file
+**<code>insert</code>: Allows to create the file
+**<code>delete</code>: Allows to remove the file
+*<code>/.*/</code>: Name of the file
+
+This right was introduced in 7.0.3.1. and full access to SystemTempDir (for example '/tmp/') is granted to all roles that were previously allowed to import or export applications.
+|}
+
+Please note: Some right parameters only allow the asterisk (''*''), where the Xyna Factory doesn't support better name comparison yet.
+
+==Common Right Configurations==
+The following section sorts the rights by specific components of the Xyna Modeller.
+
+Please note: Everwere, the following section mentions the right <code>xfmg.xfctrl.ApplicationManagement:...</code>, there are additional rights needed depending on the environment. See the right's documentation for further details.
+
+===Login===
+To start an user session the following rights are needed:
+*<code>SESSION_CREATION</code>
+*<code>USER_LOGIN</code>
+*<code>USER_MANAGEMENT_EDIT_OWN</code>
+
+The following operations are allowed without further rights:
+*Logout
+*Receiving the list of Factory Details (compatibility properties)
+*Receiving the list of Application Definitions
+*Receiving the content of an Application Definition or an Application
+*Receiving the list of [[Order Entry|Order Entries]]
+*Receiving the list of Tags
+*Receiving the list of Tasks
+*Receiving the list of Trigger instances
+
+===Xyna Process Modeller===
+The following rights are needed for Modeling with the Xyna Process Modeller:
+*<code>xmcp.xfm.processModeller</code>
+*<code>READ_MDM</code>
+*<code>EDIT_MDM</code>
+*<code>xfmg.xfctrl.WorkspaceManagement:list:*</code>
+
+Optionally the following rights are needed for the [[Xyna Process Modeller#Side Panels|side panels]] of the Xyna Process Modeller:
+*''[[Detail View|Details]]''
+**<code>xfmg.xfctrl.deploymentItems:read:*:*:*</code>
+*''[[Workflow Tester]]''
+**<code>xnwh.persistence.Storables:*:*:*</code>
+**<code>xprc.xpce.StartOrder:*:*:*</code>
+*''[[Deployment State]]''
+**<code>xfmg.xfctrl.deploymentItems:read:*:*:*</code>
+
+Please note: If the right <code>xmcp.xfm.processModeller</code> is missing, the Xyna Process Modeller is hidden from the Xyna Modeller.
+
+===Xyna Process Monitor===
+* <code>xmcp.xfm.processMonitor</code> - If this right is missing, the Xyna Process Monitor is hidden from the Xyna Modeller.
+
+*''Order Overview''
+**<code>xmcp.xfm.processmonitor.ordermonitor</code>
+**<code>KILL_STUCK_PROCESS</code> - Optional, enables the ''Kill Order'' button to kill running Orders.
+
+*''MI Monitor''
+**<code>xmcp.xfm.processmonitor.mimonitor</code>
+
+*''Capacity/Veto Monitor''
+**<code>xmcp.xfm.processmonitor.resourcemonitor</code>
+
+*''Live Reporting''
+**<code>xmcp.xfm.processmonitor.livereporting</code>
+
+===Workspaces and Applications===
+The ''Workspaces'' and ''Applications'' sections of the Xyna Factory Manager allows the management of Workspaces, Application Definitions and Applications. The following rights are needed to use all features of this section:
+*<code>APPLICATION_ADMINISTRATION</code>
+*<code>APPLICATION_MANAGEMENT</code>
+*<code>WORKINGSET_MANAGEMENT</code>
+*<code>xfmg.xfctrl.ApplicationDefinitionManagement:*:*:*</code>
+*<code>xfmg.xfctrl.ApplicationManagement:*:*:*</code>
+*<code>xfmg.xfctrl.WorkspaceManagement:*:*</code>
+
+===Other Components of the Xyna Modeller===
+All other components of the Xyna Modeller, which are not mentioned above, need the following rights to work properly:
+
+*Xyna Access Control
+**<code>USER_MANAGEMENT</code>
+*Xyna Factory Manager
+**<code>xmcp.xfm.factoryManager</code><br>Please note: If this right is missing, the Xyna Factory Manager is hidden from the Xyna Modeller.
+**''Workspaces and Applications''
+***See [[Right#Workspaces and Applications|above]]
+**''Order Types''
+***<code>xfmg.xfctrl.orderTypes:*:*:*:*</code>
+***<code>xfmg.xfctrl.WorkspaceManagement:list:*</code> (to create a new Order Type)
+**''Cron-like Orders''
+***<code>xfmg.xfctrl.cronLikeOrders:*:*:*:*</code>
+***<code>xfmg.xfctrl.WorkspaceManagement:list:*</code> (to create a new Cron Like Order)
+**''Time-Controlled Orders''
+***<code>xfmg.xfctrl.timeControlledOrders:*:*:*:*</code>
+***<code>xfmg.xfctrl.WorkspaceManagement:list:*</code> (to create a new Time Controlled Order)
+**''Order Input Sources''
+***<code>FREQUENCY_CONTROL_MANAGEMENT</code> (to start a Frequency Controlled Task)
+***<code>xfmg.xfctrl.orderInputSources:*:*:*:*</code>
+***<code>xfmg.xfctrl.WorkspaceManagement:list:*</code> (to create a new Order Input Source)
+***<code>xprc.xpce.StartOrder:*:*:*</code> (to start a Xyna Order)
+**''Capacities''
+***<code>xfmg.xfctrl.capacities:*:*</code>
+**''Administrative Vetoes''
+***<code>xfmg.xfctrl.administrativeVetos:*:*</code>
+**''Deployment Items''
+***<code>xfmg.xfctrl.deploymentItems:*:*:*:*</code>
+**''Storable Instances''
+***<code>xnwh.persistence.Storables:*:*:*</code>
+***<code>xprc.xpce.StartOrder:*:*:*</code> (to query, store and delete Storables)
+**''Xyna Properties''
+***<code>xfmg.xfctrl.XynaProperties:*</code>
+
+==See Also==
+*[[Xyna Access Control]]
+*[[Authentication & Authorization]]
+
+[[Category:Managing Users]]

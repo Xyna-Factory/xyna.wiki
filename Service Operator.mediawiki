@@ -1,0 +1,12 @@
+The [[Xyna Process Modeller]] offers two ways to influence the runtime behavior of different [[Process Step|Process Steps]]:
+
+*[[Detached Execution]]: A [[Service]] Process Step can be flagged for detached execution, so the [[Workflow]] proceeds without waiting for this step to finish.
+*[[Free Capacities]]: A [[Wait]] or [[Await]] Process Step can be flagged with this operator to release occupied resources like [[Capacity|Capacities]] of all successfully paused [[Xyna Order|Xyna Orders]] inside of the [[Order Family]].
+
+
+Either of these Service Operators can be added or removed from the specific Service objects via their context menu entries ''Add/Remove Detached Operator'' and ''Add/Remove Free Capacities Operator''.
+
+==See Also==
+*[[Service]]
+*[[Control Structures]]
+*[[Modeling]]

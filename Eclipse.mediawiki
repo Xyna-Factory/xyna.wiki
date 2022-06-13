@@ -1,0 +1,103 @@
+[https://eclipse.org/ Eclipse] is an [https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=697433674 Integrated development environment (IDE)] often used to develop [[Java]] applications.
+
+It is mentioned here as a representation of an arbitrary IDE used for the development of programmable [[Xyna Factory]] plugins such as [[Coded Service|Coded Services]], [[Trigger]] or [[Filter]].
+
+There are two different ways Xyna Factory interacts with Eclipse development:
+# Updating and [[Deployment]] manually and using [http://ant.apache.org/ Ant]
+# Updating and Deployment using [https://subversion.apache.org/ SVN] and [[SVN Access]]
+
+This article explains the use cases experienced by an Eclipse developer. 
+
+==General==
+Plugin development is typically started from a [[Java Template]] provided by the Xyna Factory containing empty classes and methods to be implemented. Used interfaces and classes are contained in JAR files. Deployment of the plugin implies building a JAR file containing the implementation classes, transferring it to the server and notifying the server of it. Some changes occurring in the Xyna Factory make it necessary to update the used JAR files in Eclipse: Coded Service signature changes, changes of used [[XMOM Object|XMOM Objects]], etc.
+
+===JAR Files===
+The following JAR files might be used by plugin templates:
+* Xyna base classpath
+** ''xynafactory.jar''
+** Libraries used by Xyna: ''log4j2'', etc.
+
+* Generated code
+** ''mdm.jar'': Contains classes of all the modeled [[Data Type|Data Types]] and [[Exception Type|Exception Types]].
+** ''servicedefinition.jar'': Contains interfaces/adapter classes for the implementation of [[Service|Services]] ([[Service Group]], [[Instance Service]])
+
+===File Structure===
+The following structure is recommended:
+ /projectroot
+ /projectroot/server.properties (used by Ant)
+ /projectroot/common/lib
+ /projectroot/servicegroups/<servicegroupname>
+ /projectroot/servicegroups/<servicegroupname>/src
+ /projectroot/servicegroups/<servicegroupname>/lib
+ /projectroot/servicegroups/<servicegroupname>/build.xml (if using Ant)
+ /projectroot/servicegroups/<servicegroupname>/xmldefinition/<servicegroupname>.xml
+ /projectroot/filter/<filtername>
+ ... (see above)
+ /projectroot/trigger/<triggername>
+ ... (see above)
+
+===Ant===
+Always use ''build.xml'', not ''buildService.xml'' to execute Ant targets.
+
+==Download of Plugin Templates==
+Templates can be obtained through the [[CLI]] and partially (only Coded Services and Instance Services) in the [[Xyna Process Modeller]].
+
+If using [[SVN Access]] they can just be checked out from SVN.
+CLI commands are: <code>./xynafactory.sh buildserviceproject/buildfilterproject/buildtriggerproject</code>
+
+==Import Java Project in Eclipse==
+The downloaded ZIP file contains two Eclipse projects:
+# CommonLibs (<code>common/</code>) is the project shared between all Java projects for commonly used libraries. It must only be imported once.
+# Project (<code>mdmimpl/<ServiceName>/</code>) is the Java project to implement.
+
+
+Unzip the ZIP file and then in Eclipse choose ''File'' --> ''Import'' --> ''Existing Projects into Workspace'', select the directory containing the ''.project'' file and finish import.
+
+==Deployment with Ant==
+Calling <code>ant deploy</code> builds and then deploys the JAR file on the server.
+
+==Deployment through SVN==
+Committing changes to SVN notifies the Xyna Factory to check out the changes, triggering the server-side build and deployment process.
+
+==Deployment manually (CLI)==
+Copy the new JAR files to the server in the saved folder of the revision folder corresponding to the workspace you are developing in, e.g. <code>$XYNA_HOME/revisions/rev_<id>/saved/services/<servicegroupname></code> or <code>$XYNA_HOME/revisions/rev_<id>/saved/filter/<filtername></code>.
+CLI commands are:
+* <code>./xynafactory.sh deploydatatype</code>
+* <code>./xynafactory.sh addtrigger</code>
+* <code>./xynafactory.sh addfilter</code>
+
+
+In case the specific revision is unknown, a way get the revision id is described in the [[Revision]] article.
+
+==Deployment manually (Xyna Process Modeller)==
+New libraries can be deployed by using the [[Xyna Process Modeller]] by opening a certain [[Service Group]] and clicking [[Service_Group#Upload_Libraries|upload libraries]].
+
+==JAR Updates with Ant==
+Calling <code>ant updateMDMandXynaFactoryJar</code> updates ''mdm.jar'' and ''xynafactory.jar''. This is typically necessary when changes occured in used Data Types.
+
+Calling <code>ant updateServiceDefinition</code> updates ''servicedefinition.jar''. This is typically necessary when changes occured in the signatures of the Services contained in the Service Group or Data Type.
+
+==JAR Updates through SVN==
+Changes are committed by the server, which then only have to be checked out by the Eclipse user. Afterwards, the Eclipse project has to be refreshed.
+
+==JAR Updates manually (CLI)==
+Related CLI commands are:
+* <code>./xynafactory.sh buildmdmjar</code>
+* <code>./xynafactory.sh buildservicedefinitionjar</code>
+
+==Adding your own Libraries==
+The following options are available in order to use additional libraries:
+* Add the libraries to the global classpath (<code>$XYNA_HOME/server/lib</code>) and restart the server
+* Add the libraries to a [[Shared Library]]
+* Add the libraries to the plugin
+
+===Use of Shared Library===
+When the JAR files have been added to the Shared Library, change the used Shared Libraries [[Service_Group#Changing Shared Libraries|here]].
+
+===Use of Additional Local JAR Files===
+See [[Service_Group#Upload_Libraries|Uploading Libraries]].
+
+==See Also==
+*[[Create a Service Group#Download a Java Template|Download a Java Template for a Service Group]]
+*[[SVN Access]]
+*[https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=697433674 Wikipedia:Integrated development environment]

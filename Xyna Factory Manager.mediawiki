@@ -1,0 +1,51 @@
+The ''Xyna Factory Manager'' bundles the management of [[Order Type|Order Types]], scheduled Orders ([[Cron-like Order|Cron-like Orders]] and [[Time-Controlled Order|Time-Controlled Orders]]), resources (e.g. [[Capacity|Capacities]] and [[Administrative Veto|Administrative Vetoes]]) and [[Xyna Property|Xyna Properties]].
+
+===Workspaces===
+The [[Workspace Management in the Factory Manager|''Workspaces'' section]] provides the management of [[Workspace|Workspaces]] and [[Application Definition|Application Definitions]]. It allows to:
+*[[Workspace Management in the Factory Manager#Create a New Workspace|Create]], [[Workspace Management in the Factory Manager#Clear a Workspace|clear]] and [[Workspace Management in the Factory Manager#Remove a Workspace|remove]] Workspaces
+*[[Workspace Management in the Factory Manager#Monitor Problems Inside a Workspace|Monitor problems inside Workspaces]]
+*[[Workspace Management in the Factory Manager#Create an Application Defintion|Create Application Definitions]] as part of a Workspace to [[Workspace Management in the Factory Manager#Change Application Defintions|define the content of a future Application]]
+*[[Workspace Management in the Factory Manager#Build a New Application|Build new Applications from an Application Definition]]
+*[[Workspace Management in the Factory Manager#Load Application Into Workspace|Load the content of Applications into a Workspace]]
+*Setting or updating the [[Requirement|Requirements]] of [[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|Application Definitions]]
+
+===Applications===
+The [[Application Management in the Factory Manager|''Applications section'']] provides the management of [[Application]]s and their dependencies.
+*[[Application Management in the Factory Manager#Start an Application|Start]] and [[Application Management in the Factory Manager#Stop an Application|stop]] Applications and [[Application Management in the Factory Manager#Manage an Application's Order Entry|manage]] their [[Order Entry]] points
+*[[Application Management in the Factory Manager#Show Application Details|Inspect details of Applications]]
+*[[Application Management in the Factory Manager#Import an Application|Import]] and [[Application Management in the Factory Manager#Export an Application|export]] Applications into and from [[Xyna Factory]] instances, respectively
+*Setting or updating the [[Requirement|Requirements]] of [[Application Management in the Factory Manager#Updating Required Runtime Contexts|Applications]]
+
+===Order Types===
+The [[Order Type Management in the Factory Manager|''Order Types'' section]] allows managing [[Order Type]]s. Besides creation and deletion of an Order Type, you can specify its [[Monitoring Level]], set the executed [[Service]] and manage its resources (cf. [[Capacity]]).
+
+===Cron-like Orders===
+The [[Cron-like Order Management in the Factory Manager|''Cron-like Orders'' section]] allows managing [[Cron-like Order]]s. Besides creation and deletion, one can specify their [[Order Type]] and execution time.
+
+===Time-Controlled Orders===
+The [[Time-Controlled Order Management in the Factory Manager|''Time-Controlled Orders'' section]] allows managing [[Time-Controlled Order]]s. Besides creation and deletion, one can specify their [[Order Type]] and planning horizon.
+
+===Order Input Sources===
+The [[Order Input Source Management in the Factory Manager|''Order Input Sources'' section]] allows managing [[Order Input Source]]s. Besides creation and deletion, one can specify the corresponding [[Order Type]] and their source. Additionally, one can test the Order Input Source or directly start a [[Frequency-Controlled Task]].
+
+===Capacities===
+The [[Capacity Management in the Factory Manager|''Capacities'' section]] allows managing [[Capacity|Capacities]]. Besides creation and deletion of a Capacity, one can specify its cardinality and monitor its usage. A more detailed way to monitor the degree of utilization of Capacities and even [[Veto|Vetoes]] can be monitored in the ''[[Xyna Process Monitor#Capacity Monitor|Capacity Monitor]]'' section of the [[Xyna Process Monitor]].
+
+===Administrative Vetoes===
+The [[Administrative Veto Management in the Factory Manager|''Administrative Vetoes'' section]] allows managing [[Administrative Veto]]es. Besides creation and deletion, one can change their documentation.
+
+===Deployment Items===
+The [[Deployment Item Management in the Factory Manager|''Deployment Items'' section]] allows managing [[Deployment Item]]s. One can monitor the [[Deployment State]] of each item, open it in the [[Xyna Process Modeller]], test, delete or (un)deploy it.
+
+===Storable Instances===
+The [[Storable Instance Management in the Factory Manager|''Storable Instances'' section]] allows inspecting [[Storable]] instances.
+
+===Xyna Properties===
+The [[Xyna Property Management in the Factory Manager|''Xyna Properties'' section]] allows managing [[Xyna Property|Xyna Properties]]. Besides creation and deletion of a Xyna Property, one can specify its value and documentation.
+
+==See Also==
+*[[Xyna Process Modeller]]
+*[[Xyna Process Monitor]]
+*[[Xyna Modeller]]
+
+[[Category:Managing & Configuration]]

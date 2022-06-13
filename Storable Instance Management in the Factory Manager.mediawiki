@@ -1,0 +1,15 @@
+The ''Storable Instances'' section of the [[Xyna Factory Manager]] allows inspecting [[Storable]] instances.
+
+===List Storable Instances===
+In order to display all instances of a Storable, the [[Workspace]] or [[Application]] and the Storable Data Type must be selected above the table. All [[Member Variable]]s are displayed. Variables with a simple type can be filtered. Complex variables are marked with ''Complex Datatype''.
+
+===Store a Storable Instance===
+Insert a new Storable Instance into the database by clicking the ''Add Storable'' button at the top right. Fill the Storable with data and click 'Add'.
+
+===Modify a Storable Instance===
+Open the ''Storable Instance Details'' by selecting a Storable Instance. The complex Member Variables are also displayed and all values can be changed. Changing the unique identifier creates a new Storable Instance. Click the ''Save'' button to apply the changes.
+
+===Delete a Storable Instance===
+Delete a Storable Instance by clicking the ''Delete'' button at the end of the Storable Instance table entry. Confirm the deletion with ''Yes''.
+
+[[Category:Managing & Configuration]]

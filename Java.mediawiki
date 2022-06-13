@@ -1,0 +1,11 @@
+The [[Xyna Factory]] Server is implemented in [https://en.wikipedia.org/wiki/Java_%28programming_language%29 Java] and runs on a [https://en.wikipedia.org/w/index.php?title=Java_virtual_machine&oldid=697126602 Java Virtual Machine (JVM)]. 
+
+All programmable plugins of Xyna Factory: [[Coded Service|Coded Services]], [[Trigger|Triggers]], [[Filter|Filters]], etc. are also to be implemented in Java.
+
+===Version===
+Xyna Factory should be executed with the Java 11 Runtime.
+
+==See Also==
+*[https://en.wikipedia.org/wiki/Java_%28programming_language%29 Wikipedia:Java]
+
+[[Category:Development]]

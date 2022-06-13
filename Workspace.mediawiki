@@ -1,0 +1,33 @@
+[[File:Login_Workspace.png|thumb|right|<strong>Figure 1: </strong> Choosing a Workspace during login]]
+[[File:Workspace_Switch.png|thumb|right|<strong>Figure 2: </strong> Switch to another Workspace]]
+
+A ''Workspace'' is a [[Runtime Context]] which is used at development time to create, model and test new [[XMOM Object|XMOM Objects]]. Later these Workspaces are used to build [[Application]]s by defining an [[Application Definition]].
+
+A user have to choose a certain Workspace during the login phase of the [[Xyna Modeller]] (cf. fig. 1). The current Workspace can be switched at the top right in the Xyna Modeller (cf. fig. 2).
+
+A Workspace can be enabled with [[SVN Access]] for a tighter integration with an [https://en.wikipedia.org/w/index.php?title=Integrated_development_environment&oldid=697433674 Integrated development environment (IDE)] like [[Eclipse]] and to provide a [https://subversion.apache.org/ SVN]-based backup mechanism for [[Modeling|modeling]] changes. 
+
+The following list contains all possible actions with Workspaces: 
+*[[Workspace Management in the Factory Manager#Create a New Workspace|Create a new Workspace]]
+*[[Xyna Process Modeller|Develop new XMOM Objects with the Xyna Process Modeller inside the current Workspace]]
+*[[Workflow Tester|Test Workflows with the Workflow Launcher]]
+*[[Workspace Management in the Factory Manager#Clear a Workspace|Remove all objects inside a Workspace]]
+*[[Workspace Management in the Factory Manager#Remove a Workspace|Remove a Workspace]]
+*[[Workspace Management in the Factory Manager#Load Application Into Workspace|Load the content of an Application into a Workspace and create a fitting Application Definition]]
+*[[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|Set required Runtime Contexts]]
+*[[Workspace Management in the Factory Manager#Create an Application Defintion|Create new Application Definitions as part of a Workspace]]
+*[[Workspace Management in the Factory Manager#Remove Application Defintions|Remove Application Defintions from a Workspace]]
+*[[Workspace Management in the Factory Manager#Monitor Problems Inside a Workspace|Monitor problems inside a Workspace]]
+*[[Workspace Management in the Factory Manager#Build a New Application|Build a new Application from a Workspace's Application Definition]]
+
+===Manage Workspaces===
+Creation and management of Workspaces and Application Definitions can be done inside the ''[[Workspace Management in the Factory Manager|Workspaces]]'' section of the [[Xyna Factory Manager]] or [[Workspace Management via CLI|via CLI]].
+
+==See Also==
+*[[Workspace Management in the Factory Manager]]
+*[[Workspace Management via CLI]]
+*[[Application Management in the Factory Manager]]
+*[[Runtime Context]]
+*[[Application]]
+*[[Application Definition]]
+*[[Roundtrip]]

@@ -1,0 +1,27 @@
+Queues are objects that store messages in an application. Xyna Factory can connect to message-oriented middleware in order to send messages to queues or fetch messages from queues. The most prominent examples for this kind of software are IBM's [https://www.ibm.com/support/knowledgecenter/de/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q001020_.htm Websphere MQ] and Apache's [http://activemq.apache.org/ Active MQ]. 
+
+===Registering Queues in Xyna===
+With this command you can register a queue in Xyna Factory:
+<syntaxhighlight lang="bash">
+./xynafactory.sh registerqueue -queueType <Queue Type> -connectParameters <Connect Parameters> -externalName <Queue Name> -uniqueName <Xyna Queue Name>
+</syntaxhighlight>
+Queue Types and corresponding Connect Parameters:
+{| class="wikitable"
+!Queue Type !! Connect Parameter
+|-
+|WEBSPHERE_MQ || <Queue Manager> <Host> <Port> <Channel>
+|-
+|ACTIVE_MQ || <Host> <Port>
+|-
+|ORACLE_AQ || <Username> <Password> <Jdbc URL>
+|}
+It is common practice to divide Queues into incoming and outgoing Queues. Outgoing Queues are the ones that Xyna sends messages to. By registering an outgoing Queue with the order from above, Xyna is ready to send messages to it. Incoming Queues need a little bit more configuration. Additionally to registering the queue, a corresponding [[Trigger|trigger]] (and [[Filter|filter]]) needs to be instanciated to react on an incomming message. For instance, if you register a Websphere MQ Queue you need to instanciate the WebsphereMQTrigger with correct Start Parameters.
+
+===Additional CLI-Commands===
+<syntaxhighlight lang="bash">
+Get a list of all registered Queues
+./xynafactory.sh listqueues
+
+Deregister a Queue
+./xynafactory.sh deregisterqueue -uniqueueName <arg>
+</syntaxhighlight>

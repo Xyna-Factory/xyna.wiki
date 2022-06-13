@@ -1,0 +1,12 @@
+[[File:ModelingBlock_RetrieveDocument.svg|thumbnail|right|359px|<strong>Figure 1: </strong> Retrieve Document]]
+The ''Retrieve Document'' object is a [[Modeling Blocks|Modeling Block]] to use during modeling [[Template|Templates]] with the [[Xyna Process Modeller]]. It retrieves the current (Template) document. Thus it can only be used between a [[Begin Document]] and an [[End Document]].
+
+Please note: The End Document object allows to retrieve the whole document. Thus the Retrieve Document object is only needed if an intermediate result is needed. A use case will be the line-wise creation and sending of command line interface commands and an overall logging of entered commands during opening and closing a connection.
+
+===Add a Retrieve Document to the Workflow===
+To insert a Retrieve Document object into a [[Workflow]], drag the Retrieve Document symbol [[File:Toolbar_Icon_RetrieveDocument.svg|24px|Insert Retrieve Document|link=]] out of the [[Workflow Icon Bar|icon bar]].
+
+==See Also==
+*[[Template]]
+*[[Begin Document]]
+*[[End Document]]

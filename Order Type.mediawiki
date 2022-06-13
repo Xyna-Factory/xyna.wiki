@@ -1,0 +1,25 @@
+The ''Order Type'' is the most important property of a [[Xyna Order]] because it controls what the order does at runtime and how. An Order Type belongs to a [[Runtime Context]]. It is represented by its unique (per Runtime Context hierarchy) name.
+
+[[Workflow|Workflows]] are never executed without a Xyna Order and thus with the corresponding Order Type.
+
+===Order Type Properties===
+The following properties can be configured for each Order Type:
+*''[[Planning]]'', ''[[Execution]]'' and ''[[Cleanup]] [[Destination]]'': Which Workflow is to be executed at each [[Master Workflow]] Stage?
+*''[[Priority]]'': Integer between 1 and 10, 10 is the highest priority.
+*''[[Monitoring Level]]'': Level of information stored for each Order of this Order Type.
+*''[[Capacity|Capacities]]'': Capacities that are allocated by the [[Scheduler]]
+*''Inheritance of Monitoring Level and Priority'': Configures the way sub orders inherit the Monitoring Level and Priority from parent orders.
+
+===Default Order Types===
+Each Workflow has a corresponding ''Default Order Type''. It is an automatically created Order Type that has the Workflow set as its Execution Destination.
+
+===Management===
+Order Types can be viewed and [[Order Type Management via CLI|managed by the CLI]] or inside the [[Order Type Management in the Factory Manager|''Order Types'' section]] of the Xyna Factory Manager.
+
+===Migration===
+Order Types and their configuration can be copied from one Application version to another via the CLI:
+
+ ''./xynafactory.sh '''copyordertypes''' -applicationName <arg> -sourceVersion <arg> -targetVersion <arg>
+
+==See Also==
+*[[Master Workflow]]

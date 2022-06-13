@@ -1,0 +1,4 @@
+The ''HTTP Trigger'' is one of the common [[Trigger|Triggers]] of the [[Xyna Factory]]. It is part of the [[Application]] ''Http'', which is one of the Xyna Factory's [[Standard Applications]]. The Trigger allows file up- and downloads towards the Xyna Factory via the Application ''GuiHttp'', which [[Requirement|requires]] Http. In this occurrence it is typically used by the [[Xyna Modeller]].
+
+==See Also==
+*[[Standard Applications]]

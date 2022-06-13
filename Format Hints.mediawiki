@@ -1,0 +1,43 @@
+How to write an article.
+
+== Auszeichnungen == 
+
+=== Code-Block: ===
+<syntaxhighlight lang="java">
+public class MineSweeper
+{	private int[][] myTruth;
+	private boolean[][] myShow;	
+	public void cellPicked(int row, int col)
+	{	if( inBounds(row, col) && !myShow[row][col] )
+		{	myShow[row][col] = true;		
+			if( myTruth[row][col] == 0)
+			{	for(int r = -1; r <= 1; r++)
+					for(int c = -1; c <= 1; c++)
+						cellPicked(row + r, col + c);
+			}	
+		}
+	}	
+	public boolean inBounds(int row, int col)
+	{	return 0 <= row && row < myTruth.length && 0 <= col && col < myTruth[0].length;
+	}
+}</syntaxhighlight> <br />
+	Monospaced-Font, Kasten drum, Syntax-Highlighting<br />
+	Syntax: <pre><syntaxhighlight lang="xxcodelanguagexx">Code</syntaxhighlight></pre>
+* ''lang'' (Defines the language)
+* ''line'' (Corresponds to enable_line_numbers method on GeSHi)
+* ''start'' (Corresponds to start_line_numbers_at method on GeSHi)
+
+=== Code-inline: === 
+	Hier steht ein kleines <code>Code-Beispiel</code> mit im Text.<br />
+	Monospaced-Font, kasten drum<br />
+	Syntax: <pre><code>Code-Beispiel</code></pre><br />
+
+=== Namen, Aktionen === 
+	Das ist wäre ein ''Beispielname'' oder auch der Name einer ''Aktion''.<br />
+	kursiver Copy-Text<br />
+	Syntax: <pre>''Beispielname''</pre> (zwei Hochkommas, keine Anführungsstriche)<br /> 
+
+=== Tastenkürzel: === 
+	Am liebsten sperre (<kbd>Ctrl+L</kbd>) ich meinen Bildschirm<br />
+	ohne sonstige Auszeichnung<br />
+	Syntax: <pre><kbd>Tastenname</kbd></pre><br />

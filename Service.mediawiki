@@ -1,0 +1,18 @@
+[[File:ModelingBlock_CodedService.png|thumb|312px|Coded Service used as Process Step]]
+
+''Services'' in the context of the [[Xyna Factory]] are the foundation of a process-oriented automation of technical business processes. Services can be realized either as a [[Modeling|modeled]] [[Workflow]] or as based on [[Java]] code. 
+
+Services represent functionally motivated components and provide a signature consisting of a set of ''[[Input Parameter|Input Parameters]]'', ''[[Output Parameter|Output Parameters]]'' and ''[[Throws Parameter|Throws Parameters]]'', which leads to a high level of reusability. Services can be used as [[Modeling Blocks|Modeling Block]] of a Workflow or generally speaking they can be reused in other contexts in the sense of a [https://en.wikipedia.org/wiki/Service-oriented_architecture Service-Oriented Architecture (SOA)].
+
+===Manifestations===
+A Service can have one of the following manifestations:
+*[[Workflow]]: Modeled composition of [[Process Step|Process Steps]]
+*[[Coded Service]]: Service implementation based on Java code
+*[[Instance Service]]: An Instance Service is an action of a [[Data Type]]. It can be implemented as Workflow or Java code or be abstract.
+*[[Prototype Service]]: Service, that is used throughout [[Rapid Prototyping]] before the decision towards its implementation as Workflow or Coded Service has been taken
+
+==See Also==
+*[[Workflow]]
+*[[Prototype Service]]
+*[[Service Group]]
+*[https://en.wikipedia.org/wiki/Service-oriented_architecture Wikipedia:Service-Oriented Architecture]

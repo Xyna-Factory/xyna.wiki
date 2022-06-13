@@ -1,0 +1,16 @@
+[[CLI]] commands corresponding to the [[Order Input Source]] management operations:
+
+ ''# Deregister an additional Order Input Source type implementation''
+ ./xynafactory.sh '''deregisterorderinputsourcetype''' -name <arg>
+ 
+ ''# List Order Input Sources''
+ ./xynafactory.sh '''listorderinputsources''' [-applicationName <arg>] [-v] [-versionName <arg>]
+     [-workspaceName <arg>]
+ 
+ ''# List registered Order Input Source type implementations''
+ ./xynafactory.sh '''listorderinputsourcetypes''' [-lang <arg>]
+ 
+ ''# Register an additional Order Input Source type implementation''
+ ./xynafactory.sh '''registerorderinputsourcetype''' -fqClassName <arg> -name <arg>
+
+[[Category:Managing & Configuration]]

@@ -1,0 +1,5 @@
+''Department.Section.FunctionGroup'' describes the hierarchical structure of the [[XMOM]]. In detail this structure consists of [[Department]], [[Section]] and [[Function Group]], which are also organisational layers of the [[Xyna Factory]] architecture. So the path of an [[XMOM Object]] reflects this structure and should be chosen meaningfully.
+
+==See Also==
+*[[Department]]
+*[[Xyna Factory]]

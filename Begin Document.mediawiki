@@ -1,0 +1,11 @@
+[[File:ModelingBlock_BeginDocument.png|thumbnail|right|354px|<strong>Figure 1: </strong> Begin Document]]
+
+The ''Begin Document'' object is a [[Modeling Blocks|Modeling Block]] of the [[Xyna Process Modeller]], which denotes the beginning of a new [[Template]]-based text document. It is the counterpart of the [[End Document]] object. All Templates modeled between a Begin Document and an End Document will be concatenated to a single text document during runtime.
+
+===Add a Begin Document to the Workflow===
+To insert a Begin Document object into a [[Workflow]], drag the Begin Document symbol [[File:Toolbar_Icon_BeginDocument.svg|24px|Begin Document|link=]] out of the [[Workflow Icon Bar|icon bar]].
+
+==See Also==
+*[[Template]]
+*[[End Document]]
+*[[Retrieve Document]]

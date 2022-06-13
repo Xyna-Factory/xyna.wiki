@@ -1,0 +1,4 @@
+Every [[Xyna Order]] has an unique identifier, which is called ''Order ID''. If an order is started manually, e.g. by [[CLI]] or [[Workflow Tester]], the Order ID of the newly created Order will be told. Running or finished Orders corresponding to these Order IDs can be monitored in the ''[[Order Overview]]'' section of the [[Xyna Process Monitor]].
+
+==See Also==
+*[[Order Overview]]

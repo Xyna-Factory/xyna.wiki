@@ -1,0 +1,24 @@
+[[File:Panel_WorkflowLauncher.png|thumb|right|<strong>Figure 1:</strong> Modal to launch Workflows from<br /><strong>(A)</strong> section to set Input Parameters of the Workflow, <strong>(B)</strong> section to configure the Workflow's execution, <strong>(C)</strong> execution results]]
+
+The ''Workflow Tester'' is used to launch a [[Workflow]].
+
+While [[Modeling|modeling]] a process, Workflows can be started manually from inside the Workflow Tester in order to test them. If you open the [[Context Menu|context menu]] of a Workflow (e.g. in [[Factory Navigation]]), the option ''Test Workflow'' is offered if the workflow is deployed. This option opens the Workflow Tester. Now the user can set custom [[Input Parameter|Input Parameters]] and start a new [[Xyna Order]].
+
+Please note: If you want to test Workflows in a large scale development process, you should use the [[Test Factory]].
+
+===Input Parameters===
+To provide the starting Workflow with input values, you can specify the values for each Input Parameter in the table below (fig. 1 (B)).
+
+===Execution===
+In the section ''Execution'', there are some items to configure the Workflow's execution (see fig. 1 (C)):
+*''Custom Labels'': [[Custom Fields|Labels]] to identify related Xyna Orders inside the ''[[Order Overview]]'' section of the [[Xyna Process Monitor]].
+*''Monitoring Level'': The [[Monitoring Level]] of a Xyna Order is an integer that defines the level of information that is stored inside the [[Order Archive]]. Default is the Order Type Monitoring Level. If this is not defined, the default Monitoring Level defined by the Xyna Property <code>xyna.default.monitoringlevel</code> is used.
+*''Priority'': Choose ''1'' for a low and ''10'' for a high [[Priority|priority]]. This priority is used during [[Scheduler|scheduling]] the Xyna Order and also for the priority of the started thread. Default is the [[Order Type]] priority. If this is not defined, the default priority defined by the [[Xyna Property]] <code>xyna.default.priority</code> is used.
+
+To just launch the Workflow, press ''Launch''. If you want to see the Workflow's output inside of the ''Output'' section (see fig. 1 (D)), press ''Launch and wait''. If the execution succeeds, the ''Output'' will show the [[Order ID]] corresponding to a new Xyna Order and a table containing the Workflow's output values. To switch to the Xyna Order's [[Audit]] click on the Order ID. If an error occurs or the Order failed due to an exception during [[Execution|execution]], you can see an error message in the ''Output'' section.
+
+==See Also==
+*[[Xyna Process Modeller]]
+*[[Workflow]]
+*[[Order Overview]]
+*[[Test Factory]]

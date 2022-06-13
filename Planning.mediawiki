@@ -1,0 +1,5 @@
+''Planning'' is the first stage of the [[Master Workflow]], where a received [[Xyna Order]] is validated and the properties of its [[Order Type]] are evaluated. Then the Planning [[Destination]] (typically a [[Planning Workflow]]) is executed. The resulting [[Scheduler Information]] object (''xprc.xsched.SchedulerInformation'' in [[Standard Applications|Standard Application]] ''Processing'') is stored in the Order and the next Master Workflow step is called. This object contains information about [[Capacity|Capacities]] and [[Veto|Vetoes]], that have to be allocated in the next step.
+
+==See Also==
+*[[Master Workflow]]
+*[[Planning Workflow]]

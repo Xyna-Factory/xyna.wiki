@@ -1,0 +1,29 @@
+
+===Refactoring across Applications===
+
+
+[[File:Refactoring_Accross_Applications.svg|thumbnail|none| 790px | Illustration of complex refactoring procedure where multiple applications are involved]]
+
+
+===Performing Refactorings===
+Use the refactoring mechanisms of Xyna Factory whenever possible, since Xyna Factory is taking care of dependencies. Do not modify the xml files in the file system manually!<br />
+The following options for refactoring in the Factory Navigation exist:
+* Move Workflows, Datatypes, Exceptions and Service Groups
+* Rename Datatype, Workflows, etc. as desired e.g. to match new project naming conventions, to precise naming, to be more specific.<br />
+''Usability hint:'' Use Xyna Application to create backup versions during refactoring.<br />
+''Usability hint:'' Avoid the usage of reserved keywords, e.g. interface, class, integer, …. Usually these words will be escaped by the Factory by appropriate pre- and postfixes.<br />
+
+===Splitting of Applications===
+Separation of entities into dependent Applications. This could be an advantage if different parts of the Application should be versioned and delivered separately.<br />
+In general the usage of dependent Application is indicated by
+* Generated XMOM data type from an XSD
+* Interface definition
+* Functional components: e.g. protocol implementations 
+Splitting procedure
+# Define a new Application Definition in the Workspace. 
+# Add all objects to the Application Definition that should be moved to the dependent Application.
+# Build an Application Version.
+# Link the new Application to the Workspace as a dependent Application.
+# Conflicts will be reported since objects are now duplicates in the Workspace and the linked Application. Remove conflicts by delete these objects in the Workspace.
+# The original Application Definition is now empty, since all objects are removed. Remove the Application Definition.
+# To continue the development of the dependent Application, import the Application into a new separate Workspace. The dependent Application should not be imported into the original Workspace!

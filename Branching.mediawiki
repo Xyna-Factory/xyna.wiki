@@ -1,0 +1,7 @@
+If you are looking for a [[Control Structures|Control Structure]] to [[Modeling|model]] one lane for each (not necessarily binary) result of a condition, see [[Conditional Branching]].
+
+If you are looking for branching based on a condition in general, see [[Type Choice]] or [[Conditional Choice]].
+
+==See Also==
+*[[Type Choice]]
+*[[Conditional Choice]]

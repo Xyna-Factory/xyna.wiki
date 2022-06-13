@@ -1,0 +1,1 @@
+''Execution'' is the phase in the [[Master Workflow]] where most of the visible work is done: The main [[Destination]] (typically a [[Workflow]]) of the [[Xyna Order]] is executed. This type of Destination is called ''Execution Destination'' and can be configured by assigning it to the [[Order Type]] that corresponds to the Xyna Order.

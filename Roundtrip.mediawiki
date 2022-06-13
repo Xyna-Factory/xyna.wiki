@@ -1,0 +1,28 @@
+=== First project ===
+The following steps show a roundtrip from starting a little project to the creation of an up-and-running, exportable and reusable [[Application]].
+
+#'''Create a Workspace''' <br> [[Workspace Management in the Factory Manager#Create a New Workspace|Create]] a new [[Workspace]] in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' section of the [[Xyna Factory Manager]]. By default, the Workspace uses the [[Standard Applications]] ''Processing'' and ''Base''. If necessary add other existing Applications to the new Workspace by [[Workspace Management in the Factory Manager#Setting Required Runtime Contexts|setting required Runtime Contexts]].
+#'''Model Workflows''' <br> Populate the new Workspace with [[XMOM Object|XMOM Objects]], e.g. [[Workflow#Create a Workflow|create a new]] [[Workflow]], by [[Modeling|modeling]] with the [[Xyna Process Modeller]]. [[Deployment|Deploy]] the new modeled XMOM Objects and solve deployment problems by reviewing the ''[[Detail View|Details]]'' and ''[[Deployment State]]'' side panel inside the Xyna Process Modeller.
+#'''Test the Workflows''' <br> Test Workflows by starting a [[Xyna Order]] with the ''[[Workflow Tester]]'' from the [[Context Menu|context menu]] of a Workflow.  Switch to the ''[[Order Overview]]'' section in the [[Xyna Process Monitor]] to monitor the tested Workflows.
+#'''Create an Application Definition''' <br> [[Workspace Management in the Factory Manager#Create an Application Defintion|Create]] a new [[Application Definition]] and [[Workspace Management in the Factory Manager#Change Application Defintions|define its content]] to prepare the build of an Application.
+#'''Solve problems''' <br> [[Workspace Management in the Factory Manager#Monitor Problems Inside a Workspace|Monitor problems inside a Workspace]] and the new [[Workspace Management in the Factory Manager#Change Application Defintions|Application Definition]]. Another way to solve deployment problems is to review the [[Deployment State|Deployment States]] of all [[Deployment Item|Deployment Items]] at once by using the ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section inside the [[Xyna Factory Manager]].
+#'''Build a new Application''' <br> If the state of the Application Definition is ''OK'', the Application Definition can be used to [[Workspace Management in the Factory Manager#Build a New Application|build a new Application]].
+#'''Use the Application''' <br> At this point the Application is ready for further purposes. It can be [[Application Management in the Factory Manager#Start an Application|started]] in order to process Xyna Orders. The Application can also be exported or used as basis for other Applications and Workspaces.
+
+=== Reuse an Application ===
+The following roundtrip illustrates the reusability of an Application.
+#'''Export''' <br> [[Application Management in the Factory Manager#Export an Application|Export an Application]] from a [[Xyna Factory]] instance.
+#'''Import''' <br> [[Application Management in the Factory Manager#Import an Application|Import an Application]] into another Xyna Factory instance.
+#'''Use in a Workspace''' <br> Use the imported Application with an existing Workspace by doing one of the following thing:
+#*[[Application Management in the Factory Manager#Load Application Into Workspace|Load the content]] of the Application into the Workspace for further development on the Application's content. The thereby automatically created Application Definition can be used to build a new version of this Application (see above).
+#*Use the Application as a [[Requirement]] of this Workspace. Its content can now be reused for further modeling actions. This leads to another Application, which will require this Application.
+
+==See Also==
+*[[Xyna Process Modeller]]
+*[[Xyna Process Monitor]]
+*[[Xyna Factory Manager]]
+*[[Workspace Management in the Factory Manager]]
+*[[Application Management in the Factory Manager]]
+*[[Modularization]]
+
+[[Category:Getting Started]]

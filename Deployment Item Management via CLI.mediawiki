@@ -1,0 +1,7 @@
+[[CLI]] commands corresponding to the [[Deployment Item]] management operations:
+
+ # Show the detailed information of a Deployment Item
+ ./xynafactory.sh showdeploymentitemdetails [-applicationName <arg>] -objectName <arg> [-v]
+     [-versionName <arg>] [-workspaceName <arg>]
+
+[[Category:Managing & Configuration]]

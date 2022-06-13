@@ -1,0 +1,10 @@
+[[File:Tasks.png|thumbnail|right|314px|<strong>Figure 1: </strong>Detail View of the Xyna Process Modeller]]
+
+''Tasks'' are short hints that can be applied to any [[Deployment Item]]. These hints should tell about the degree of operational readiness and the [[Deployment|deployability]] of an object. The [[Deployment State#Deployment Items in Xyna Factory Manager|Deployment Items overview]] in [[Xyna Factory Manager]] allows to filter for those Deployment Items with open Tasks.
+
+In addition to Tasks there are [[Tag|Tags]], which describe the ''nature'' of an object related to its whole [[Runtime Context]].
+
+==See Also==
+*[[Detail View]]
+*[[Xyna Factory Manager]]
+*[[Tag]]

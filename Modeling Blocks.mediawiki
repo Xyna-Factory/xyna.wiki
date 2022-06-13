@@ -1,0 +1,92 @@
+This page gives an overview of all Modeling Blocks, that can be used when [[Modeling|modeling]] a [[Workflow]] with the [[Xyna Process Modeller]]
+
+{| class="wikitable" style="width: 100%"
+|+General Process Steps
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Subworkflow]] || Calls a Workflow from within a Workflow || style="width:200px" | [[File:ModelingBlock_Subworkflow.png|200px|Modeling Block - Subworkflow]]
+|-
+| [[Prototype Service]] || Placeholder for a [[Service]] (cf. [[Rapid Prototyping]]) || [[File:ModelingBlock_PrototypeService.png|200px|Modeling Block - Prototype Service]]
+|-
+| [[Coded Service]] || Calls a Coded Service || [[File:ModelingBlock_CodedService.png|200px|Modeling Block - Coded Service]]
+|-
+| [[Instance Service]] || Calls an Instance Service || [[File:ModelingBlock_InstanceService.png|200px|Modeling Block - Instance Service]]
+|-
+| [[Mapping]] || Transform [[Parameter]]: Map one Parameter to another, or assign variables of Parameters by using [[Formula Modeling|formulas]]|| [[File:ModelingBlock_Mapping.png|200px|Modeling Block - Mapping]]
+|}
+
+{| class="wikitable" style="width: 100%"
+|+General Parameters
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Parameter]] || Parameter based on a concrete [[Data Type]] || style="width:200px" | [[File:XMOMObject_Parameter.svg|140px|center|Modeling Block - Parameter]]
+|-
+| [[Prototype Data Type]] || Placeholder for a Parameter of a yet undefined Data Type (cf. [[Rapid Prototyping]]) || [[File:XMOMObject_Parameter_Prototype.svg|140px|center|Modeling Block - Prototype Data Type]]
+|}
+
+===Timing===
+The following Modeling Blocks can be used to control timing or event related logic:
+{| class="wikitable" style="width: 100%"
+|+Timing
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Wait]] || Pauses Workflow [[Execution|execution]] for a specified duration|| style="width:200px" | [[File:ModelingBlock_Wait.png|200px|Modeling Block - Wait]]
+|-
+| [[Await]] || Pauses the Workflow until it is signaled to resume by a corresponding Notify step || [[File:ModelingBlock_Await.png|200px|Modeling Block - Await]]
+|-
+| [[Notify]] || Notifies a corresponding Await || [[File:ModelingBlock_Notify.png|200px|Modeling Block - Notify]]
+|-
+| [[Manual Interaction]] || Pauses the execution of the Workflow until the Manual Interaction has been interacted with manually using the ''[[MI Monitor]]'' section of the [[Xyna Process Monitor]] || [[File:ModelingBlock_ManualInteraction.png|200px|Modeling Block - Manual Interaction]]
+|-
+| [[Detached Execution|Detached Operator]] || Calls a Service detached || [[File:ModelingBlock_DetachedOperator.png|200px|Modeling Block - Detached Operator]]
+|-
+| [[Free Capacities|Free CapacitiesOperator]] || Frees the Workflow's [[Capacity|Capacities]] while being paused (only applicable to Wait, Await)|| [[File:ModelingBlock_FreeCapacity.png|200px|Modeling Block - Free Capacities]]
+|}
+
+===Storable===
+The following Modeling Blocks serve to manage [[Storable]] instances inside of a Workflow:
+{| class="wikitable" style="width: 100%"
+|+Storable
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Query Storable]] || Read Storable instances || style="width:200px" | [[File:ModelingBlock_QueryStorable.png|200px|Modeling Block - Query Storable]]
+|-
+| [[Store Storable]] || Create or modify Storable instances || [[File:ModelingBlock_StoreStorable.png|200px|Modeling Block - Store Storable]]
+|-
+| [[Delete Storable]] || Delete Storable instances || [[File:ModelingBlock_DeleteStorable.png|200px|Modeling Block - Delete Storable]]
+|}
+
+===Template===
+The following Modeling Blocks help to manage [[Template|Templates]]:
+{| class="wikitable" style="width: 100%"
+|+Template
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Template]] || Area to model the content of the Template (part) || style="width:200px" | [[File:ModelingBlock_Template.png|200px|Modeling Block - Template]]
+|-
+| [[Begin Document]] || Defines the beginning of a Template document || [[File:ModelingBlock_BeginDocument.png|200px|Modeling Block - Begin Document]]
+|-
+| [[End Document]] || Defines the end of a Template document || [[File:ModelingBlock_EndDocument.png|200px|Modeling Block - End Document]]
+|-
+| [[Retrieve Document]] || Retrieves the current Template document || [[File:ModelingBlock_RetrieveDocument.png|200px|Modeling Block - Retrieve Document]]
+|}
+
+===Error Handling===
+The following Modeling Blocks can be used to [[Error Handling|handle errors]] during the process of a Workflow.
+{| class="wikitable" style="width: 100%"
+|+Error Handling
+! Name !! Description !! Example
+|-
+| style="width:200px" | [[Retry]] || Repeats a Service's execution in case of an error || style="width:200px" | [[File:ModelingBlock_Retry.png|200px|Modeling Block - Retry]]
+|-
+| [[Throw]] || Interrupts the further execution of a process with an error || [[File:ModelingBlock_Throw.png|200px|Modeling Block - Throw]]
+|}
+
+==See Also==
+*[[Modeling]]
+*[[Control Structures]]
+*[[Storable|Storables]]
+*[[Template|Templates]]
+*[[Error Handling]]
+
+[[Category:Development]]

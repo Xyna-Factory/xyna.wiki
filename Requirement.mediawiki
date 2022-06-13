@@ -1,0 +1,14 @@
+[[File:Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Hierarchical Requirements]]
+
+A ''Requirement'' is a [[Runtime Context]] which is needed by another Runtime Context like a [[Workspace]] or an [[Application]]. By defining a Requirement towards another Runtime Context the given Runtime Context is allowed to use the ''required'' Runtime Context's content, e.g. [[XMOM Object|XMOM Objects]] and [[Order Type|Order Types]]. In terms of [[Modeling|modeling]] the given Runtime Context can use all of the XMOM Objects provided by required Runtime Contexts to build new XMOM Objects, e.g. [[Workflow|Workflows]]. The foreign objects are used in a write-protected manner.
+
+An [[Application Definition]] as a blueprint of a future Application can also define Requirements, which will become the new Application's Requirements.
+
+Requirements are part of the [[Modularization]] feature of the Xyna Factory, where further details of how to manage and monitor Requirements can be found.
+
+==See Also==
+*[[Modularization]]
+*[[Runtime Context]]
+*[[Workspace Management in the Factory Manager]]
+*[[Application Management in the Factory Manager]]
+*[[Roundtrip]]

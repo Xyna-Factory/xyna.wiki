@@ -1,0 +1,17 @@
+The ''Xyna User Management'' allows to manage users, roles and [[Right|rights]]. It is a constituent of the [[Xyna Modeller]].
+
+===Users===
+Open the ''Users'' section on the left navigation bar. Inside of this view, you can create or delete users, change their role or lock them.
+
+===Roles===
+Open the ''Roles'' section on the left navigation bar. Inside of this view, you can create or delete roles or change the granted rights of existing ones.
+
+===Rights===
+Open the ''Rights'' section on the left navigation bar. Inside of this view, you can create or delete rights.
+
+==See Also==
+*[[Xyna Factory Manager]]
+*[[Xyna Modeller]]
+*[[Authentication & Authorization]]
+
+[[Category:Managing Users]]

@@ -1,0 +1,18 @@
+A ''Shared Library'' (short ''Shared Lib'') is a set of JAR files that can be used by several plugins of the [[Xyna Factory]] like [[Service Group|Service Groups]], [[Trigger|Triggers]] and [[Filter|Filters]].
+
+This provides a way to share context between different plugins and saves memory in comparison to the reuse individual copies of the JAR files in different places.
+
+Shared Libs are defined in [[Runtime Context|Runtime Contexts]] and can be shared between them by defining [[Requirement|Requirements]].
+
+==Modify or Create a Shared Lib==
+The Shared Lib is stored in the folder <code>$XYNA_HOME/revisions/rev_<id>/saved/sharedLibs/<sharedlibname>/</code> in the [[Revision]] corresponding to the [[Workspace]] you are working in. Create it if necessary, then copy all JAR files into that folder.
+In order to activate the changes, execute the [[CLI]] command 
+<syntaxhighlight lang="bash">
+ ./xynafactory.sh '''deploysharedlib''' -sharedLibName <arg> [-applicationName <arg>] [-versionName <arg>]
+</syntaxhighlight>
+
+==See Also==
+*[[Eclipse]]
+*[[Java]]
+*[[Service Group]]
+*[[Classloading]]

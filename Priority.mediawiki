@@ -1,0 +1,7 @@
+The ''Priority'' of a [[Xyna Order]] influences the [[Scheduler|scheduling]] order. Orders with higher Priority are preferred. The lowest Priority is 1, the highest Priority is 10. 
+
+The Priority of an Order can be set by configuring its [[Order Type]], e.g. by using the ''Order Types'' section of the [[Xyna Factory Manager]]. If the Priority was not defined, the default Priority is counting. The default Priority is defined by the [[Xyna Property]] <code>xyna.default.priority</code>.
+
+==See Also==
+*[[Scheduler]]
+*[[Order Type]]

@@ -1,0 +1,17 @@
+[[File:ModelingBlock_Retry.png|thumbnail|right|347px|<strong>Figure 1: </strong> Retry (max. 3 times)]]
+
+The ''Retry'' object is a [[Modeling Blocks|Modeling Block]] to use during [[Error Handling]] inside of a [[Workflow]]. The [[Service]], the Retry is called in, will thus be executed again after handling an error. The [[Input Parameter|Input Parameters]] of this Service during the first run will be the same as during the next run(s).
+
+The existance of a Retry step is a prerequisite for having the retry option with [[Manual Interaction]].
+
+===Add a Retry===
+To insert a Retry object into a Workflow, drag the ''Retry'' symbol [[File:Toolbar_Icon_InsertRetry.svg|24px|Insert Retry|link=]] out of the [[Workflow Icon Bar|icon bar]]. With its [[Input Parameter|Input Parameters]], you can specify the number of retries in case of an error until faulty cancellation.
+
+Please note: The Retry object can only be used within a [[Catch|Catch area]].
+
+==See Also==
+*[[Catch]]
+*[[Error Handling]]
+*[[Modeling Blocks]]
+*[[Modeling]]
+*[[Manual Interaction]]

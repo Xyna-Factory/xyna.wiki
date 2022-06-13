@@ -1,0 +1,10 @@
+[[File:ModelingBlock_EndDocument.png|thumbnail|right|361px|<strong>Figure 1: </strong> End Document]]
+The ''End Document'' object is a [[Modeling Blocks|Modeling Block]] of the [[Xyna Process Modeller]], which denotes the end of a [[Template]]-based text document. It is the counterpart of the [[Begin Document]]. All Templates modeled between a Begin Document and an End Document will be concatenated to a single text document during runtime.
+
+===Add an End Document to the Workflow===
+To insert an End Document object into a [[Workflow]], drag the End Document symbol [[File:Toolbar_Icon_EndDocument.svg|24px|End Document|link=]] out of the [[Workflow Icon Bar|icon bar]].
+
+==See Also==
+*[[Template]]
+*[[Begin Document]]
+*[[Retrieve Document]]

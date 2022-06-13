@@ -1,0 +1,17 @@
+The ''Runtime Context'' describes a set of [[XMOM Object|XMOM Objects]] as part of an [[XMOM]]. There are two types of Runtime Contexts:
+;[[Workspace]]s
+: are used at development time to create, model and test new XMOM Objects. Later these Workspaces are used to build Applications (see below).
+;[[Application]]s
+: are kind of a release version of a specific Workspace. To create an Application, an [[Application Definition]] has to be created. An Application Definition is part of a Workspace and defines, what elements of this Workspace, e.g. XMOM Objects or Order Types, will be combined into one Application. Application Definitions can be defined and Applications can be built in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' and ''[[Application Management in the Factory Manager|Applications]]'' sections inside the [[Xyna Factory Manager]].
+
+
+Most of the time a certain XMOM is identified with its Runtime Context. But beside the XMOM Objects themelf a Runtime Context contains additional data corresponding to the included XMOM Objects, e.g. [[Order Type|Order Types]] corresponding to [[Workflow|Workflows]].
+
+Runtime Contexts can use other Runtime Contexts to build up a chain of separate modules. These used Runtime Contexts are called ''[[Requirement|Requirements]]'' or ''required Runtime Contexts''. Typically a Runtime Context requires the Standard Applications ''Base'' and ''Processing''.
+
+==See Also==
+*[[Workspace Management in the Factory Manager]]
+*[[Workspace Management via CLI]]
+*[[Application Management in the Factory Manager]]
+*[[Application Management via CLI]]
+*[[Roundtrip]]

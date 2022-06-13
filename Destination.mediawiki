@@ -1,0 +1,6 @@
+When [[Xyna Order|Xyna Orders]] are executed, ''Destinations'' are called. Destinations are typically [[Workflow|Workflows]]. Each [[Order Type]] defines its Destinations for the [[Planning]], [[Execution]] and [[Cleanup]] phases of the [[Master Workflow]].
+
+There are also default Destinations that are not implemented as Workflows, but are used regularily when not configured otherwise:
+*''DefaultPlanning'': Retrieves the [[Capacity|Capacities]] that are configured for the Order Type
+*''EmptyPlanning'': Returns empty [[Scheduler Information]]
+*''Empty'': Empty Cleanup phase

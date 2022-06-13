@@ -1,0 +1,15 @@
+==Handling of Runtime Errors==
+Runtime errors occur during the [[Execution|execution]] of a [[Workflow]], e.g. when they are thrown by a modeled [[Throw|Throw object]]. There are two possibilities to handle these errors during [[Modeling|modeling]]:
+
+*[[Catch]]: If the error occurs inside of a [[Service]]-based [[Process Step]], it is handled there.
+*[[Compensation]]: A Compensation will be executed to undo the Service's changes in case of an uncaught error occurred in a Process Step after it.
+
+==Handling of Structural Errors==
+Errors inside of the [[XMOM]] structure, such as inconsistencies, are called structural Errors. Inconsistencies are for example caused by active dependencies to non-existing objects.
+
+==See Also==
+*[[Quality Control]]
+*[[Throw]]
+*[[Modeling]]
+
+[[Category:Development]]

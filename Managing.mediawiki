@@ -1,0 +1,11 @@
+The management and configuration of the [[Xyna Factory]] can be done with the following tools or interfaces:
+;[[Xyna Factory Manager]]
+: As part of the [[Xyna Modeller]] the Xyna Factory Manager allows to access nearly every management and configuration possibility of the Xyna Factory, that is needed for development and operation.
+;[[CLI]]
+: The CLI gives access to all configuration possibility of the Xyna Factory based on a command line prompt. This allows scripting basic configuration processes, e.g. during installation of a cluster of Xyna Factory instances.
+;[[RMI]]
+: Like the CLI, the RMI interface provides access to all configuration possibility of the Xyna Factory via a [[Java]]-based interface.
+;[[HTTP Trigger]]
+: The HTTP Trigger allows file up- and downloads towards the Xyna Factory. It is used by the Xyna Modeller.
+
+[[Category:Getting Started]]

@@ -1,0 +1,4 @@
+The first [[Xyna Order]] in a tree of orders ([[Order Family]]) is called ''Root Order''. Xyna Orders can be monitored in ''[[Order Overview]]'' section of the [[Xyna Process Monitor]]. There the Root Orders are the top level elements in the hierarchical representation of the list of orders.
+
+==See Also==
+*[[Order Overview]]

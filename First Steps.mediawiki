@@ -1,0 +1,47 @@
+'''First Steps''' [[File:FirstStepsIcon.svg|20px|link=]] describes how to start using the [[Xyna Factory]] software for the fist time as a modeler using the [[Xyna Process Modeller]].
+===Logging In===
+{|
+|You will need the IP Address or Hostname of the Xyna server you will be using, along with the HTTP port number, a username and password.  Open the factory URL in a web browser. 
+
+For example (IP address depends on project):
+<pre>http://10.20.30.40:8080/modeller/</pre>
+
+Type in your username and password.
+|[[File:FirstSteps-XynaFactoryLoginWindow.PNG|thumb|Login Window]]
+|}
+
+===Workspace Selection===
+{|
+|If there are multiple [[Workspace|Workspaces]] in the Factory, you will be prompted to select which one you want to work in.  The Workspace can also be changed while inside the factory.
+|[[File:FirstSteps-XynaFactoryWorkspaceSelection.PNG|thumb|Workspace Selection]]
+|}
+
+===Main Menu===
+{|
+|Upon successful login you will be presented with the Main Menu.
+
+The Factory contains multiple applications which perform different tasks or manage different parts of the factory.  Which applications appear in the Main Menu can be configured on the server.
+
+You will probably see the [[Xyna Process Modeller]], [[Xyna Process Monitor]], [[Xyna Factory Manager]], and [[Xyna Access Control]].  There may also be an entry for the [[Test Factory]].
+|[[File:FirstSteps.XynaFactoryMainMenu.PNG|thumb|Main Menu]]
+
+Click on the Process Modeller to bring it to the foreground.
+|}
+
+===Process Modeller===
+{|
+|The Process Modeller is used to ''write programs'' called [[Workflow|Workflows]], which can be used later to perform certain tasks in the backend server.  Typically, there will be a browser based GUI frontend developed for a customer which will call various Workflows on the backend server.  A Workflow (or service) can receive data objects from the GUI and return data objects to the GUI.
+
+For example, a typical Workflow might be called "Add New Car".  The user would input information about this car in the browser GUI and press "Add" to send it to a backend server Workflow "Add New Car".  The server should make sure this car doesn't already exist in the database and then store it.  If the car already exists, an error will be returned to the browser in the form of an [[Exception Type|Exception]].
+
+The Process Modeller is described in detail under [[Xyna Process Modeller]].  Here all buttons, selections, features, entry fields, etc, are discussed.
+|[[File:FirstSteps-ProcessModellerStart.PNG|thumb|Process Modeller]]
+|-
+|In the next section we will go through the steps to model this "Add New Car" Workflow.
+|}
+{| class="wikitable" style="margin-left: 0px; margin-right: auto;"
+|Next: [[File:FirstStepsIcon.svg|20px|link=]] '''[[Create A Simple Workflow]]'''
+|}
+{| class="wikitable" style="margin-left: 0px; margin-right: auto;"
+|Other Sections: [[File:FirstStepsIcon.svg|20px|link=]] '''[[Testing Workflows]]''' &nbsp;&nbsp; [[File:FirstStepsIcon.svg|20px|link=]] '''[[Debugging Workflows]]'''
+|}

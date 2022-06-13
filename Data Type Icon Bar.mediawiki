@@ -1,0 +1,28 @@
+The Data Type icon bar is the [[Xyna Process Modeller|Xyna Process Modeller's]] specific icon bar for a [[Data Type]]. It is only displayed, if the currently opened document is a Data Type.
+
+{| class="wikitable"
+! Icon !! Action !! Keyboard Shortcut !! Description
+|-
+| [[File:Toolbar_Icon_New.svg|center|32px|Create new]] || ''New ...'' ||
+| Opens a menu to create new [[XMOM Object|XMOM Objects]] (e.g. [[Workflow]], [[Data Type]], [[Coded Service]])
+|-
+| [[File:Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy Data Type'' || <kbd>Ctrl+Shift+D</kbd>
+| Saves and [[Deployment|deploys]] the currently opened Data Type
+|-
+| [[File:Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy Data Type As'' || <kbd>Ctrl+Shift+D</kbd>
+| Saves and [[Deployment|deploys]] the currently opened Data Type by opening a popup for new label and path
+|-
+| [[File:Toolbar_Icon_DownloadTemplate.svg|center|32px]] || ''Download Template'' ||
+| Offers to save a [[Java Template]] to implement the modeled [[Instance Service|Instance Services]] (cf. [[Create a Service Group#Download a Java Template|Download a Java Template]])
+|-
+||| ''Print Data Type'' ||
+| Prints the currently opened Data Type ('''Hint: Not supported, yet''')
+|}
+
+See also the complete list of [[Keyboard Shortcuts]].
+
+==See Also==
+*[[Icon Bar]]
+*[[Data Type]]
+*[[Xyna Process Modeller]]
+*[[Keyboard Shortcuts]]

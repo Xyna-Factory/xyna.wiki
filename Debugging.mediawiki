@@ -1,0 +1,28 @@
+There are several tools included in [[Xyna Factory|Xyna Factory]] that can be used to debug problems.
+
+===Java Debugging===
+It is possible to remote debug code running in Xyna Factory using an [https://en.wikipedia.org/wiki/Integrated_development_environment Integrated development environment (IDE)] like [[Eclipse]]. Therefore start the Xyna Factory with [[CLI]] parameters <code>-d <port></code>.
+Example: The command <code>./xynafactory.sh -d 4000 start</code> opens the [https://en.wikipedia.org/w/index.php?title=Java_virtual_machine&oldid=697126602 Java Virtual Machine (JVM)] debugging port. 
+
+Example in Eclipse:
+* Choose ''Run'' in the Menu
+* -> ''Debug Configurations''
+* Double click ''Remote Java Application''
+* Set host and port.
+* Click ''Debug''
+
+===Logging===
+The Xyna Factory uses [http://logging.apache.org/log4j/2.x/ Apache Log4j2] for logging.
+
+===Workflow Debugging===
+It is recommended to use the graphical [[Audit|Audits]] of [[Workflow|Workflows]]. Audits can be configured by setting the corresponding [[Monitoring Level]].
+
+===CLI===
+* The Xyna Factory's CLI provides many tools for monitoring. See [[CLI Monitoring]] for details.
+* The installed [[Java]] distribution may provide many tools as well. Look for executables such as <code>jstat</code> in <code>$JAVA_HOME/bin</code>
+
+==See Also==
+* [[SNMP Monitoring]]
+* [http://logging.apache.org/log4j/2.x/ Apache Log4j2]
+
+[[Category:Development]]

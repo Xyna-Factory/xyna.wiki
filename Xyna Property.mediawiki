@@ -1,0 +1,658 @@
+''Xyna Properties'' are the central configuration parameters of a [[Xyna Factory]] instance. They rule important settings like IP adresses used by Xyna Factory interfaces, global timeouts, etc. It is also possible to define custom Xyna Properties. 
+
+A Xyna Property can have different types of values:
+* String
+* Integer
+* Real number
+* Boolean: <code>true</code>, <code>false</code>
+* Duration: A duration consists of an amount of time of a certain time unit separated with a space, e.g. <code>1 s</code> for 1 second. A combination of more than one time unit is not allowed. Possible time units are:
+** ''ns'': Nanosecond
+** ''µs'': Microsecond
+** ''ms'': Millisecond
+** ''s'': Second
+** ''min'': Minute
+** ''h'': Hour
+** ''d'': Day
+* Domain name: IP address or domain name
+* Path name: Expression like <code>path/subpath</code> or starting with an absolut path like <code>/opt/xyna/...</code>
+* File name: File name expression like <code>filename.extension</code> or with additional path name, e.g. <code>path/subpath/filename.extension</code>
+* Regular expression
+* Fully qualified Service name: Combination of a [[Service]] name and a [[Runtime Context|Runtime Context's]] name and version separated with <code>@</code> and <code>/</code><br/>Example: <code>xfmg.xfctrl.appmgmt.ListApplications@GlobalApplicationMgmt/1.0</code>
+
+The values of properties can be retrieved or changed by different means:
+* Using the [[Xyna Property Management in the Factory Manager|''Xyna Properties'' section]] in Xyna Factory Manager
+* In [[Workflow|Workflows]] using [[Mapping|Mappings]] and the [[Data Type|Data Types]] in the path ''xfmg.ods.configuration'' provided by the [[Standard Applications|Standard Application]] ''XynaPropertyMgmt''. Call the get() operation of a ''Xyna Property'' Data Type instance to retrieve its value.
+* Inside of [[Coded Service|Coded Services]] by using the ''com.gip.xyna.xfmg.xods.configuration.XynaPropertyUtils.XynaProperty<X>'' [[Java]] classes.
+* Using the [[RMI]] interface
+* Using the [[Xyna Property Management via CLI|CLI]]
+
+The following list contains all Xyna Properties, possible values and implicit default values, which are used by the Xyna Factory itself: 
+
+{| class="wikitable" style="width:100%"
+|+Xyna Properties
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>com.gip.xyna.xprc.XynaExecutor.Planning.<wbr/>CronLikeScheduler</code> || Integer ≥1 || <code>75</code> || Maximum number of threads in planning thread pool for source 'CronLikeScheduler'
+|-
+| <code>com.gip.xyna.xprc.XynaExecutor.Planning.<wbr/>XynaFactoryCommandLineInterface</code> || Integer ≥1 || <code>75</code> || Maximum number of threads in planning thread pool for source 'XynaFactoryCommandLineInterface'
+|-
+| <code>shutdown.timeout.activeoperations</code> || Duration || <code>10 s</code> || Maximum waiting time for running orders during shutdown of the Xyna Factory
+|-
+| <code>shutdown.timeout.cleanup</code> || Duration || <code>5 s</code> || Maximum waiting time for orders with [[Order State]] ''[[Cleanup]]'' after the Scheduler was stopped
+|-
+| <code>shutdown.timeout.planning</code> || Duration || <code>5 s</code> || Maximum waiting time for orders with Order State ''[[Planning]]'' after the Scheduler was stopped
+|-
+| <code>xact.trigger.stop.timeout</code> || Duration || <code>25000 ms</code> || Maximum time to wait for each triggerinstance that is to be stopped
+|-
+| <code>xdev.xlibdev.buildmdmjar.includewfs</code> || <code>true</code>, <code>false</code> || <code>false</code> || If Workflow classes should be included in ''mdm.jar'', set this property to <code>true</code>. If this isn't necessary, select <code>false</code>. It may contain them anyway.
+|-
+| <code>xdev.xlibdev.codeaccess.globalfilter</code> || String || <code>class(GenerationBase)<wbr/>.map(isFactoryComponent)<wbr/>.filter(WhiteList("false"))<wbr/>.allMatch()</code> || Global Code Access filter. See <code>./xynafactory.sh '''explainclassmapfilters'''</code> for a syntax definition
+|-
+| <code>xdev.xlibdev.codeaccess.mdmjar.compress</code> || <code>true</code>, <code>false</code> || <code>false</code> || If Code Access is used, this flag decides if the checked-in ''mdm.jar'' will be compressed or not. To deactivate compression may be helpful for less memory consumption in a repository type that stores each change (e.g. [[SVN Access|SVN]]).
+|-
+| <code>xdev.xtestfactory.infrastructure.testcase.orderinputsource.prefix</code> || String || <code>Order Input Source for Test Case&nbsp;</code> || Default prefix for [[Order Input Source]] names of Test Cases inside the [[Test Factory]]
+
+Example: <code>Order Input Source for Test Case </code>&nbsp;leads to names in the form <code>Order Input Source for Test Case TESTCASENAME</code>
+|-
+| <code>xfmg.xfctrl.appmgmt.appdetails.cache.size</code> || Integer ≥1 || <code>200</code> || Size of LRU Cache for Application Details. Needs restart of Xyna Factory for changes to be activated
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>applications</code> || String || - || Comma-separated list of Application names to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>applications.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of Application names to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>filterinstances</code> || String || - || Comma-separated list of [[Filter]] instance names to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>filterinstances.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of Filter instance names to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>filters</code> || String || - || Comma-separated list of filter names to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>filters.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of filter names to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>sharedlibs</code> || String || - || Comma-separated list of shared libs to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>sharedlibs.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of shared libs to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>triggerinstances</code> || String || - || Comma-separated list of trigger instance names to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>triggerinstances.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of trigger instance names to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>triggers</code> || String || - || Comma-separated list of fully qualified XMOM names (path and name) to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>triggers.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of trigger names to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>xmomobjects</code> || String || - || Comma-separated list of fully qualified XMOM names (path and name) to be excluded when clearing the ''default workspace''
+|-
+| <code>xfmg.xfctrl.appmgmt.clearworkingset.blacklist.<wbr/>xmomobjects.<wbr/><WORKSPACE></code> || String || - || Comma-separated list of fully qualified XMOM names (path and name) to be excluded when clearing workspace <code><WORKSPACE></code>
+|-
+| <code>xfmg.xfctrl.appmgmt.DeployApplications.Destination</code> || Fully qualified Service name || <code>xfmg.xfctrl.appmgmt.<wbr/>DeployApplications<wbr/>@GlobalApplicationMgmt<wbr/>/1.0</code> || Defines the Service, which is used to deploy an Application on another Xyna Factory instance
+|-
+| <code>xfmg.xfctrl.appmgmt.excludedsubtypesof</code> || String || <code>xnwh.persistence.Storable</code> || Comma-separated list of base types whose subtypes are taken into a new application version (parent Workspace ''default workspace'') only when they are directly needed
+|-
+| <code>xfmg.xfctrl.appmgmt.excludedsubtypesof.<WORKSPACE></code> || String || <code>xnwh.persistence.Storable</code> || Comma-separated list of base types whose subtypes are taken into a new application version (parent Workspace <WORKSPACE>) only when they are directly needed
+|-
+| <code>xfmg.xfctrl.appmgmt.ListApplications.Destination</code> || Fully qualified Service name || <code>xfmg.xfctrl.appmgmt.<wbr/>ListApplications<wbr/>@GlobalApplicationMgmt<wbr/>/1.0</code> || Defines the Service, which is used to retrieve a list of all existing Applications
+|-
+| <code>xfmg.xfctrl.appmgmt.RemoveApplications.Destination</code> || Fully qualified Service name || <code>xfmg.xfctrl.appmgmt.<wbr/>RemoveApplications<wbr/>@GlobalApplicationMgmt<wbr/>/1.0</code> || Defines the Service, which is used to remove an Application
+|-
+| <code>xfmg.xfctrl.appmgmt.StartApplications.Destination</code> || Fully qualified Service name || <code>xfmg.xfctrl.appmgmt.<wbr/>StartApplications<wbr/>@GlobalApplicationMgmt<wbr/>/1.0</code> || Defines the Service, which is used to start an Application
+|-
+| <code>xfmg.xfctrl.appmgmt.StopApplications.Destination</code> || Fully qualified Service name || <code>xfmg.xfctrl.appmgmt.<wbr/>StopApplications<wbr/>@GlobalApplicationMgmt<wbr/>/1.0</code> || Defines the Service, which is used to stop an Application
+|-
+| <code>xfmg.xfctrl.datamodel.xsd.store_in_typemapping</code> || <code>true</code>, <code>false</code> || <code>false</code> || Imported types can be optionally stored in typemapping table for compatibility with XynaTypeGeneration Service
+|-
+| <code>xfmg.xfctrl.nodemgmt.node_name</code> || String || - || Name of own Xyna Factory node. Used by the [[Remote Destination]] feature at the remote Xyna Factory node to correlate waiting responses.
+
+Please note: Do not change while Remote Calls are still active.
+|-
+| <code>xfmg.xfctrl.rcdependencies.change.orders.<wbr/>active.<wbr/>behavior</code> || <code>ABORT</code>, <code>IGNORE</code>, <code>MIGRATE</code> || <code>ABORT</code> || Handling of active Xyna Orders when Runtime Context [[Requirement|Requirements]] are changed. Possible values are:
+* <code>ABORT</code>: Abort change
+* <code>IGNORE</code>: Continue change
+* <code>MIGRATE</code>: Try migration of active orders; orders may get corrupted and have to be killed
+|-
+| <code>xmcp.xfcli.thread.nonpooled.number</code> || Integer ≥0 || <code>0</code> || Sets the number of CLI commands to be executed with a non pooled thread
+|-
+| <code>xnwh.persistence.concurrency.retries</code> || Integer ≥0 || <code>3</code> || The amount of retries on concurrent access
+|-
+| <code>xnwh.persistence.concurrency.timeout</code> || Duration || <code>30 s</code> || Duration before aborting the persistence operation after repeated collisions
+|-
+| <code>xnwh.persistence.xml.cache.default</code> || String || - || Persistence layer instance name. Default value for the persistence layer to be used as cache for Xml persistence layers. It not set, an anonymous persistence layer will be used.
+|-
+| <code>xnwh.persistence.xml.journal.maxlength</code> || Integer ≥0 || <code>10485760</code> || Maximum length of journal files in bytes
+|-
+| <code>xnwh.persistence.xmom.<wbr/>defaultalternativepersistencelayerid</code> || Integer ≥-1 || <code>-1</code> || Alternative persistence layer id used as default for additional xmom storables. <code>-1</code> means that no specific persistence layer is used.
+|-
+| <code>xnwh.persistence.xmom.<wbr/>defaulthistorypersistencelayerid</code> || Integer ≥-1 || <code>-1</code> || History persistence layer id used as default for additional xmom storables. <code>-1</code> means that no specific persistence layer is used.
+|-
+| <code>xnwh.persistence.xmom.defaultpersistencelayerid</code> || Integer ≥-1 || <code>-1</code> || Persistence layer id used as default for additional xmom storables. <code>-1</code> means that no specific persistence layer is used.
+|-
+| <code>xprc.veto.algorithm</code> || <code>SeparateThread</code>, <code>Storable</code>, <code>Cache</code>, <code>CachedStorable</code> || <code>SeparateThread</code> || Veto management algorithm. The follwing algorithms are supported:
+* <code>SeparateThread</code>: Separation of costly Veto treatment from Scheduler thread
+* <code>Storable</code>: Usage of Veto storable only; legacy implementation
+* <code>Cache</code>: Usage of Veto cache only; not persistent
+* <code>CachedStorable</code>: Usage of Veto cache and storable
+|-
+| <code>xprc.xfractwfe.deployment.specialdependencies.<wbr/>deploymentstate.use</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xprc.xfractwfe.deployment.specialdependencies.<wbr/>storables.use</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xprc.xfractwfe.deployment.specialdependencies.<wbr/>subtypes.use</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xprc.xfractwfe.deployment_timeout</code> || Duration || <code>15 s</code> || 
+|-
+| <code>xprc.xfractwfe.workflow.childorder.context.<wbr/>inheritfromparent</code> || <code>true</code>, <code>false</code> || <code>false</code> || If set to <code>true</code>, a childorder will inherit its Runtime Context from its parent order instead of its [[Order Type]]
+|-
+| <code>xprc.xpce.cleanup.capacities.free.late.thread.maximum</code> || Integer ≥1 || <code>100</code> || Maximum number of order Execution threads executing Cleanup and Finish phases concurrently without the limitation of Capacities. Orders exceeding this number will free their Capacities and [[Veto|Vetoes]] only after they have been archived and have notified their response listener.
+|-
+| <code>xprc.xprcods.orderarchive.archiving.memoryprotection.threshold</code> || Integer ≥1 || <code>52428800</code> || During [[Order Archive|order archiving]] a partial batch commit of a subset of child orders will be triggered if the sum of their Audit Xml sizes exceeds this threshold
+|-
+| <code>xprc.xprcods.orderarchive.archiving.parallelism.max</code> || Integer ≥1 || <code>20</code> || Maximum number of [[Root Order|Root Orders]] doing archiving in parallel. Change needs restart of Xyna Factory.
+|-
+| <code>xprc.xprcods.orderarchive.count.use</code> || <code>true</code>, <code>false</code> || <code>false</code> || Configures if Order Archive searches use count queries to retrieve the exact counts of filtered orders
+|-
+| <code>xprc.xprcods.orderarchive.count.uselastupdatecondition</code> || <code>true</code>, <code>false</code> || <code>true</code> || If a count query to Order Archive has no filter, an additional filter on ''lastudpate'' column will be used
+|-
+| <code>xprc.xprcods.orderarchive.repository.closefiletoflush</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.concurrencycalls.listcapacityinfo</code> || Integer ≥1 || <code>1</code> || Maximum number of concurrent queries for [[Capacity|Capacities]]
+|-
+| <code>xyna.concurrencycalls.listorderseriesinfo</code> || Integer ≥1 || <code>1</code> || Maximum number of concurrent queries for [[Order Series]]
+|-
+| <code>xyna.concurrencycalls.listschedulerinfo</code> || Integer ≥1 || <code>1</code> || Maximum number of concurrent queries for Scheduler information
+|-
+| <code>xyna.concurrencycalls.searchorderarchive</code> || Integer ≥1 || <code>10</code> || Maximum number of concurrent queries for [[Order Archive]]
+|-
+| <code>xyna.create.diag.cont</code> || <code>true</code>, <code>false</code> || <code>false</code> || Enables pushing the Order ID into [http://logging.apache.org/log4j Log4j] context to show Order IDs in certain log entries
+|-
+| <code>xyna.default.monitoringlevel</code> || <code>0</code>, <code>5</code>, <code>10</code>, <code>15</code>, <code>17</code>, <code>18</code>, <code>20</code> || <code>5</code> || This sets the default [[Monitoring Level]] that is used if nothing else is configured. The following levels exist:
+*<code>0</code>: No data is stored, the order is not visible
+*<code>5</code>: The order is visible if it fails and the Order Archive contains the stacktraces of the error(s).
+*<code>10</code>: The order is always visible but does not differentiate between different [[Order State|Order States]].
+*<code>15</code>: The order is always visible and all Order State changes are stored.
+*<code>17</code>: The order is visible at runtime with all [[Audit|Audit data]], but the data is fully deleted when the order finishes successfully. The full Audit data is kept if it fails.
+*<code>18</code>: The same as 17 but only the Audit data is deleted if it finishes successfully, so that the entry is still visible in all cases, e.g. in the ''[[Order Overview]]'' section of the [[Xyna Process Monitor]].
+*<code>20</code>: Full Audit data is stored in all cases.
+|-
+| <code>xyna.default.priority</code> || <code>1</code> to <code>10</code> and <code>-1</code> || <code>-1</code> || Sets the default [[Priority]] that is used if nothing else is configured. The lowest Priority is <code>1</code>, the highest Priority is <code>10</code>. Every other value is mapped to <code>7</code>.
+|-
+| <code>xyna.disable.xsd.validation</code> || <code>true</code>, <code>false</code> || <code>true</code> || Enables/disables the [https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 XSD] validation of the XMOM Objects
+|-
+| <code>xyna.exceptions.codegroup.extension.automatic</code> || <code>true</code>, <code>false</code> || <code>true</code> || Allows automatic creation of new CodeGroups when no proper CodeGroups exist
+|-
+| <code>xyna.exceptions.codegroup.extension.defaultpadding</code> || Integer ≥0 || <code>5</code> || Number of digits of the ExceptionCode during the automatic creation of new CodeGroups
+|-
+| <code>xyna.exceptions.codegroup.extension.defaultpattern</code> || String || <code>DEVEL-[[]]</code> || Naming pattern at the automatic creation of new CodeGroups
+|-
+| <code>xyna.exceptions.codegroup.storage.reload</code> || <code>true</code>, <code>false</code> || <code>true</code> || Enables complete reloading of the tables ''codegroup'' and ''codepattern'' on every usage
+|-
+| <code>xyna.global.set.ordercontext</code> || <code>true</code>, <code>false</code> || <code>false</code> || Enables the opening of the order context for all Order Types. By opening the order context all objects of the same thread are able to retrieve the order context, e.g. by requesting it from Xyna Processing using the method <code>XynaProcessing.getOrderContext()</code>.
+
+Please note: The opening of a single Order Type's order context can be done via CLI <code>./xynafactory.sh '''configureordercontextmapping'''</code>
+|-
+| <code>xyna.idgen.prefetcher.timeout</code> || Duration || <code>30 s</code> || Maximum time the application waits for the Id Generation Prefetcher Thread to produce the next Id Block.
+|-
+| <code>xyna.logging.ordertimings.count</code> || Integer ≥0 || <code>0</code> || 
+|-
+| <code>xyna.messagebus.request.timeout.millis</code> || Duration || <code>10 s</code> || Configures the maximum time a message bus request will be hold open before a response. If a message bus event happens the response will return immediately.
+|-
+| <code>xyna.ordersuspension.workflowstep.timeout</code> || Duration || <code>5 s</code> || Maximum waiting time for long-running Service calls. After half of the waiting time threads will be interrupted. After another half of the waiting time threads will be killed.
+|-
+| <code>xyna.persistence.xml.cache.writeInterval</code> || Duration || <code>30000 ms</code> || Time interval in which the cache of xml persistencelayers is written to the xml file.
+|-
+| <code>xyna.properties.persistence</code> || <code>true</code>, <code>false</code> || <code>true</code> || Defines the persistance mode:
+* <code>true</code>: persist every change
+* <code>false</code>: only persist on Xyna Factory shutdown
+|-
+| <code>xyna.rmi.hostname.registry</code> || String || <code>localhost</code> || Hostname of the [[RMI]] registry
+|-
+| <code>xyna.rmi.interlink.port.communication</code> || Integer between 0 and 65535 || <code>0</code> || Communication port of the RMI interlink between instances of Xyna Factories
+|-
+| <code>xyna.rmi.interlink.ssl.keystore.file</code> || File name || - || 
+|-
+| <code>xyna.rmi.interlink.ssl.keystore.passphrase</code> || String || - || 
+|-
+| <code>xyna.rmi.interlink.ssl.keystore.type</code> || String || <code>JKS</code> || Type of a Java Keystore. Possible values are the by Java supported Keystore type names.
+|-
+| <code>xyna.rmi.interlink.ssl.truststore.file</code> || File name || - || 
+|-
+| <code>xyna.rmi.interlink.ssl.truststore.passphrase</code> || String || - || 
+|-
+| <code>xyna.rmi.interlink.ssl.truststore.type</code> || String || <code>JKS</code> || Type of a Java Truststore. Possible values are the by Java supported Truststore type names.
+|-
+| <code>xyna.rmi.interlink.timeout</code> || Duration || <code>15 s</code> || 
+|-
+| <code>xyna.rmi.port.communication</code> || Integer between 0 and 65535 || <code>0</code> || RMI communication port
+|-
+| <code>xyna.rmi.port.registry</code> || Integer between 0 and 65535 || <code>1099</code> || Port of the RMI registry
+|-
+| <code>xyna.rmi.ssl.keystore.file</code> || File name || - || 
+|-
+| <code>xyna.rmi.ssl.keystore.passphrase</code> || String || - || 
+|-
+| <code>xyna.rmi.ssl.truststore.passphrase</code> || String || - || 
+|-
+| <code>xyna.rmi.timeout</code> || Duration || <code>15</code> || Maximum waiting time of a client for answers via RMI. Technically this is a TCP Socket timeout typically happening on connections not closed properly.
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>15</code> means <code>15 s</code>.
+|-
+| <code>xyna.scheduler.orderbackup.duringcronlikescheduling</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xyna.scheduler.orderbackupwaitingforscheduling</code> || <code>true</code>, <code>false</code> || <code>false</code> || Enables earlier Order backup. If set to <code>true</code> orders will be saved before the scheduling phase. Otherwise orders in the scheduling phase might get lost in case of a Xyna Factory failure.
+|-
+| <code>xyna.scheduler.stop.timeout.offset</code> || Duration  || <code>0 ms</code> || This property causes orders to run into a timeout at server shutdown, if the time till the regular Scheduler timeout is less then the given offset value
+|-
+| <code>xyna.target.mdm.jar.javaversion</code> || <code>Java<n></code> with ''n''≥5 || <code>Java5</code> || 
+|-
+| <code>xyna.java.compile.tryproceedonerror</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xyna.threadpool.cleanup.keepalive.seconds</code> || Duration || <code>30 s</code> || 
+|-
+| <code>xyna.threadpool.cleanup.max</code> || Integer ≥1 || <code>500</code> || Maximum number of threads available for the [[Cleanup]]
+|-
+| <code>xyna.threadpool.cleanup.min</code> || Integer ≥0 || <code>10</code> || Minimum number of threads available for the Cleanup
+|-
+| <code>xyna.threadpool.cleanup.queuesize</code> || Integer ≥0 || <code>0</code> || Maximum queue size for queuing orders marked erroneous by the Scheduler, e.g. after running into a timeout
+|-
+| <code>xyna.threadpool.deployment.keepalive.seconds</code> || <code>Integer ≥0</code> || <code>60</code> || Keep alive time in seconds
+
+Please note: Due to technical reasons this value is an integer and no duration.
+|-
+| <code>xyna.threadpool.deployment.max</code> || Integer ≥1 || <code>200</code> || 
+|-
+| <code>xyna.threadpool.execution.keepalive.seconds</code> || Duration || <code>60 s</code> || 
+|-
+| <code>xyna.threadpool.execution.max</code> || Integer ≥1 || <code>2000</code> || Maximum number of threads available for the Execution
+|-
+| <code>xyna.threadpool.execution.min</code> || Integer ≥0 || <code>0</code> || Minimum number of threads available for the Execution
+|-
+| <code>xyna.threadpool.planning.keepalive.seconds</code> || Duration || <code>30 s</code> || 
+|-
+| <code>xyna.threadpool.planning.max</code> || Integer ≥1 || <code>100</code> || Maximum number of threads available for the Planning
+|-
+| <code>xyna.threadpool.planning.min</code> || Integer ≥0 || <code>10</code> || Minimum number of threads available for the Planning
+|-
+| <code>xyna.threadpool.planning.pool_size_strategy</code> || <code>eager</code>, <code>default</code> or <code>lazy_<n></code> with ''n''≥1 || <code>eager</code> || Configures the behaviour if the thread pool is nearly used to capacity. Possible values are:
+* <code>eager</code>: Every new task optains a thread at once
+* <code>lazy_<n></code>: A new thread will be startes for every ''n'' tasks waintg in the queue. Example: <code>lazy_2</code>
+* <code>default</code>: New tasks will be added to the queue
+|-
+| <code>xyna.threadpool.planning.queuesize</code> || Integer ≥0 || <code>1000</code> || Maximum queue size for queuing orders without insufficient number of threads available during Planning
+|-
+| <code>xyna.threadpool.planning.useringbuffer</code> || <code>true</code>, <code>false</code> || <code>false</code> || Enables an overfill protection at Planning entry by removing the oldest order when adding a new one into a already full buffer (ring buffer)
+|-
+| <code>xyna.threadpool.threadlocalcleanup.skip</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.wf.poolsize</code> || Integer ≥1 || <code>100</code> || Maximum pool size of Workflows
+|-
+| <code>xyna.xdev.topology.persistence.alternative.file.location</code> || File name || - || File for persisting of the [[Xyna Topology Modeller]
+
+Example: <code>storage/alternativeXS/topologies.xml</code>
+|-
+| <code>xyna.xdev.xfractmod.xmdm.deploymenthandler.timeout</code> || Duration || <code>5 min</code> || 
+|-
+| <code>xyna.xdev.xlibdev.codeaccess.svn.hooklistener.ip</code> || Domain name || <code>localhost</code> || IP address or hostname, where the Hook Listener should listen to
+|-
+| <code>xyna.xdev.xlibdev.codeaccess.svn.hooklistener.port</code> || Integer between 0 and 65535 || <code>1239</code> || Port, where the Hook Listener should listen to
+|-
+| <code>xyna.xfmg.max_further_information</code> || Integer ≥0 || <code>1000</code> || Maximum number of further informations on startup kept for each topic
+|-
+| <code>xyna.xfmg.xcs.rmi_retry_attempts</code> || Integer ≥0 || <code>1</code> || 
+|-
+| <code>xyna.xfmg.xcs.rmi_retry_wait</code> || Integer ≥0 || <code>10</code> || RMI waiting time in seconds
+
+Please note: Due to technical reasons this value is an integer and no duration.
+|-
+| <code>xyna.xfmg.xfctrl.appmgmt.deploymentstate.check</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xyna.xfmg.xfctrl.appmgmt.openfiles.safetymargin</code> || Integer ≥0 || <code>100</code> || Number of open files that can still be opened after an Application is imported or built.
+|-
+| <code>xyna.xfmg.xfctrl.appmgmt.permgen.classfactor</code> || Real number || <code>2.2</code> || Predicting the permgen space of an additional Application, the multiplier used on the size of XMOM class files
+|-
+| <code>xyna.xfmg.xfctrl.appmgmt.permgen.jarfactor</code> || Real number || <code>0.2</code> || Predicting the permgen space of an additional Application, the multiplier used on the size of jar files
+|-
+| <code>xyna.xfmg.xfctrl.appmgmt.permgen.safetymargin</code> || Integer ≥0 || <code>20000000</code> || Predicting the permgen space of an additional Application, the safety margin in bytes
+|-
+| <code>xyna.xfmg.xfctrl.deploymentmarker.tags</code> || String || <code>root workflow, used for tests, has errors, untested, verified</code> || Set of allowed Deployment Item [[Tag|Tags]]
+|-
+| <code>xyna.xfmg.xfctrl.deploymentstate.used_object_impl_check</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xfmg.xfctrl.deploystate.<wbr/>service_impl_inconsistency_time_lag</code> || Duration || <code>10 s</code> || Maximum allowed difference between saving an Impl Jar file and saving and deploying of a [[Service Group]] or used objects. If the Impl Jar file is older, the [[Deployment State]] of the Service Group will change to ''INVALID''.
+|-
+| <code>xyna.xfmg.xfctrl.filemgmt.default_timeout</code> || Duration || <code>30 min</code> || Default timeout for uploaded files
+|-
+| <code>xyna.xfmg.xfctrl.filemgmt.temp_dir</code> || Path name || <code>/tmp/filemgmt</code> || Directory for temporary files from file management
+|-
+| <code>xyna.xfmg.xfctrl.filemgmt.transition_retries</code> || Integer ≥1 or <code>-1</code> || <code>100</code> || Amount of retries for a state transition. Should be adjusted according to the expected concurrent access. <code>-1</code> for unlimited retries.
+|-
+| <code>xyna.xfmg.xfctrl.nodemgmt.ssh_script</code> || File name || <code>deploy_remote_workflow.sh</code> || 
+|-
+| <code>xyna.xfmg.xfctrl.nodemgmt.ssh_script_dir</code> || Path name || <code>scripts</code> || 
+|-
+| <code>xyna.xfmg.xfctrl.xmomdatabase.discovery_on_startup</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xfmg.xfmon.frunstats.async_persistence_interval</code> || Duration || <code>30 s</code> || 
+|-
+| <code>xyna.xfmg.xopctrl.managedsessions.sessiondeletioninterval</code> || Duration || <code>1800</code> || Maximum duration sessions can persist if they don't get interacted with
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>1800</code> means <code>1800 s</code>.
+|-
+| <code>xyna.xfmg.xopctrl.managedsessions.timeout</code> || Duration || <code>900</code> || Lifetime of a session
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>900</code> means <code>900 s</code>.
+|-
+| <code>xfmg.xopctrl.managedsessions.createMultipleSessionsIfAllowed</code> || <code>true</code>, <code>false</code> || <code>false</code> || When true, users having a role with the right ''MULTIPLE_SESSION_CREATION'' can have multiple concurrent sessions, see [[Multi Session Login]].
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.defaultdomains</code> || String || - || Comma-separated list of domains set during creation of every new user without explicitly set domain
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.globaloverwrite</code> || String || - || Comma-separated list of domains used for authentificate users instead of their explicitly set domains
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.login.hashalgorithm</code> || <code>MD5</code>, <code>SHA265</code>, <code>BCRYPT</code> || <code>MD5</code> || Hash algorithm used for encryption during login
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.login.rounds</code> || Integer ≥0 || <code>0</code> || Number of rounds for encryption during login
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.login.staticsalt</code> || String || - || Static salt for encryption during login
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.<wbr/>password.<wbr/>expiration.<wbr/>changeallowed.<wbr/>duration.<wbr/>days</code> ||Integer ≥-1 || <code>0</code> || Period (in days) in which an expired password can still be changed. <code>-1</code> means that passwords can be changed always.
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.passwordrestrictions</code> || Regulärer Ausdruck ||  || Restrictions for setting a password, e.g. "at least 10 characters and at least one of each kind a/A/1/$".
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.password.expiration.days</code> || Integer ≥1 or <code>-1</code> || <code>-1</code> || Number of days after which a password has to be renewed. <code>-1</code> means no expiry date.
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.password.expiration<wbr/>.exception<wbr/>.unique</code> || <code>true</code>, <code>false</code> || <code>true</code> || Determines whether a unique exception is thrown if an attempt is made to change an expired password.
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.password.history.size</code> || Integer ≥0 || <code>0</code> || Number of old passwords which must not be reused
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.password.setbyadmin.invalid</code> || <code>true</code>, <code>false</code> || <code>false</code> || Determines whether a password must be changed by the user, if it was set by an admin
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.password.stored.<wbr/>history.<wbr/>size</code> || Integer ≥-1 || <code>-1</code> || Number of stored old passwords. <code>-1</code> means infinite history.
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.passwordrestrictions</code> || Regular expression || - || Optional setting for password restrictions
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.persistence.hashalgorithm</code> || <code>MD5</code>, <code>SHA256</code>, <code>BCRYPT</code> or not set || - || Hash algorithm used for encryption during persistence.
+
+Please note: For <code>BCRYPT</code> the column ''password'' in table ''userarchive'' must have a length of 60.
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.persistence.recalculate</code> || <code>never</code>, <code>on_every_store</code>, <code>on_algorithm_change</code> || <code>never</code> || Determines if a new hash is to be calculated on storage
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.persistence.rounds</code> || Integer ≥0 || <code>10</code> || Number of rounds for encryption during persistence
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.persistence.salt.length</code> || Integer ≥0 || <code>16</code> || Salt length for encryption during persistence
+|-
+| <code>xyna.xfmg.xopctrl.usermanagement.scopedrights.cachesize</code> || Integer ≥0 || <code>10</code> || 
+|-
+| <code>xyna.xfqctrl.rate.threadsleep.minvalue</code> || Duration || <code>30 ms</code> || Sets the minimum time interval length for using the normal waiting behaviour during processing a [[Frequency-Controlled Task]]. If the waiting time falls bellow this value the behaviour configured with property <code>xyna.xfqctrl.rate.threadsleep.type</code> will be adopted instead.
+|-
+| <code>xyna.xfqctrl.rate.threadsleep.type</code> || <code>NORMALSLEEP</code>, <code>DIVISIBLE10</code>, <code>DIVISIBLE15</code>, <code>DIVISIBLE30</code>, <code>ACTIVEWAIT</code> || <code>NORMALSLEEP</code> || 
+
+Configures the waiting behaviour during processing a Frequency-Controlled Task.
+
+The rate control works like this:
+ while (test running)
+   Start Event
+   Thread.sleep(<depending on rate>)
+ end
+The <code>Thread.sleep()</code> ensures the abidance of the given rate. Very short waiting times may lead to inaccuracies as a result of a Java bug with the standard implementation of <code>Thread.sleep()</code> (mainly under Windows OS). Use this property to configure alternative type of waiting mechanisms to avoid those problems (the length of those time intervals can be set by the property <code>xyna.xfqctrl.rate.threadsleep.minvalue</code>). Possible types are:
+* <code>NORMALSLEEP</code>: Directly uses <code>Thread.sleep()</code> 
+* <code>DIVISIBLE<n></code>: Uses <code>Thread.sleep()</code>, but rounds the number of milliseconds to wait up to a value divisable throught ''n''
+* <code>ACTIVEWAIT</code>: The thread waits actively with an empty while-loop until the waiting time is over. 
+
+This option <code>ACTIVEWAIT</code> gives the most accurate results, but costs processing time. <code>DIVISIBLE<n></code> can be useful in special environments. In most environments and cases <code>NORMALSLEEP</code> is the best choice.
+|-
+| <code>xyna.xmcp.xfcli.language_preference</code> || <code>EN</code>, <code>DE</code> || <code>DE</code> || Language preference when using the CLI
+|-
+| <code>xyna.xmcp.xopctrl.authentication.<wbr/>exceptionhandling.<wbr/>userlocked.<wbr/>differs</code> || <code>true</code>, <code>false</code> || <code>false</code> || If this property is set to true a different exception is thrown when authentication fails because the user is locked.
+|-
+| <code>xyna.xnwh.persistence.dbmodifytable.defaultSize</code> || Integer ≥1 || <code>128</code> || Default size for size dependent database columns generated from storables
+|-
+| <code>xyna.xnwh.persistence.xmlshell.greppath</code> || Path name || - || Path to and including grep (for XynaXMLShellLayer), e.g. <code>/bin/grep</code>
+|-
+| <code>xyna.xnwh.persistence.xmom.flattening.auto.simpletypes</code> || <code>true</code>, <code>false</code> || <code>false</code> || For all substructures of [[Storable|XMOM Storables]] which consist of a complex Data Type with only one simple Member Variable, this property decides if these are automatically flattened
+|-
+| <code>xyna.xnwh.xcs.timeout.capacity.migration</code> || Duration || <code>10000</code> || During cluster failover handling this value configures the time to wait till the migration of Capacities will start
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>10000</code> means <code>10000 s</code>.
+|-
+| <code>xyna.xnwh.xcs.timeout.order.migration</code> || Duration  || <code>10000</code> || During cluster failover handling this value configures the time to wait till the migration of orders will start
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>10000</code> means <code>10000 s</code>.
+|-
+| <code>xyna.xprc.orderstartupmode</code> || <code>UNSAFE</code>, <code>SAFE_ABORT_ORDER_<wbr/>WITH_COMPENSATION</code>, <code>SAFE_ABORT_ORDER_<wbr/>WITHOUT_COMPENSATION</code> || <code>UNSAFE</code> || 
+|-
+| <code>xyna.xprc.synchronization.activewait.timeout</code> || Duration || <code>0</code> || Configures how long the [[Await]] thread will wait for the [[Notify]] before it will suspend its thread
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>120</code> means <code>120 s</code>.
+|-
+| <code>xyna.xprc.synchronization.answer.default_timeout</code> || Duration || <code>120</code> || Configures how long Notify answers will be kept in Synchronization Management, when there was no requesting Await yet
+
+Please note: If the time unit is not specified it is presumed to seconds. Example: <code>120</code> means <code>120 s</code>.
+|-
+| <code>xyna.xprc.xbatchmgmt.cancel_wait_timeout</code> || Duration || <code>5 s</code> || Sets the timeout for waiting for running slaves while canceling a [[Time-Controlled Order]]. After the timeout running slaves will be stopped. If there is no Execution timeout set for the slaves this timeout will be applied.
+|-
+| <code>xyna.xprc.xbatchmgmt.default_master</code> || String || <code>xprc.xbatchmgmt.<wbr/>DefaultEmptyMasterWorkflow</code> || Default Workflow that will be used as master of the Time-Controlled Order, if no one else is applied to the Time-Controlled Order.
+|-
+| <code>xyna.xprc.xbatchmgmt.input_max_rows</code> || Integer ≥0 || <code>100</code> || Maximum number of cached objects from the OnTheFly-input generator
+|-
+| <code>xyna.xprc.xbatchmgmt.max_parallelism</code> || Integer ≥1 || <code>10</code> || Maximum number of parallel executable slaves in one Scheduler run
+|-
+| <code>xyna.xprc.xbatchmgmt.reaction_on_missing_limitation</code> || <code>SlowDown</code>, <code>Fail</code>, <code>Unlimited</code> || <code>SlowDown</code> || Configures the reaction on missing limitation (no SlaveExecutionPeriod, no Capacities for slaves). Possible values are:
+* <code>SlowDown</code>: Slaves will be slowed down via a SlaveExecutionPeriod
+* <code>Fail</code>: Time-Controlled Order will be rejectected with an exception
+* <code>Unlimited</code>: Time-Controlled Order will be started unlimited
+|-
+| <code>xyna.xprc.xfractwfe.inmemorycompile</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xprc.xfractwfe.invalidate_wf_execution</code> || <code>true</code>, <code>false</code> || <code>true</code> || 
+|-
+| <code>xyna.xprc.xfractwfe.objectversioning.mode</code> || <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code> || <code>4</code> || Configures versioning of runtime values. Possible values are:
+* <code>0</code>: Versioning is always active
+* <code>1</code>, <code>2</code>: Not supported, but reserved for per Order Type or per order configuration<br/>Please note: With this configuration the whole object instance hierarchy has to support versioning. Otherwise changes can get lost.
+* <code>3</code>: Versioning is inactive; generated code will evaluate this property's value
+* <code>4</code>: Versioning is active; generated code will evaluate this property's value
+* <code>5</code>: Versioning is always inactive
+
+If this property is <code>3</code> or <code>4</code> the generated code will check this property's value during runtime. If this property was changed from <code>0</code> or <code>5</code> to any other value or back, all XMOM objects have to be redeployed to add or remove this code, respectivelly.
+
+Please note: Versioning at Monitoring Levels smaller or equal to 15 costs performance. On the other hand it saves performance with a Monitoring Level higher than 15. Internally used objects always use versioning.
+|-
+| <code>xyna.xprc.xfractwfe.<wbr/>xynaobject_has_generated_tostring_method</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xprc.xpce.cleanup_workflow_before_freeing_cap_and_veto</code> || <code>true</code>, <code>false</code> || <code>false</code> || Cleanup workflow will be called before freeing Capacities and Vetos
+|-
+| <code>xyna.xprc.xpce.manualinteraction.customworkflows</code> || <code>true</code>, <code>false</code> || <code>false</code> || Comma-separated list of fully qualified Workflow names (path and name) used as custom [[Manual Interaction]] Workflows. These Workflows extend the already existing Manual Interaction Service. Custom Manual Interaction Workflows have to be mentioned inside this list in order to enable the Manual Interaction's retry functionality.
+|-
+| <code>xyna.xprc.xpce.ordersuspension.backup_failed_action</code> || <code>KeepRunning</code>, <code>Abort</code> || <code>KeepRunning</code> || Action when backup for suspension can not be written
+|-
+| <code>xyna.xprc.xpce.ordersuspension.<wbr/>show_srinformation_lock_info</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xprc.xpce.resume_retry_delay</code> || Duration || <code>10 s</code> || 
+|-
+| <code>xyna.xprc.xprcods.orderarchive.auditxml.binary</code> || <code>true</code>, <code>false</code> || <code>false</code> || Configures the Audit persistency to binary data. Use this property to enable data compression for Audit data.
+|-
+| <code>xyna.xprc.xprcods.xyna_backup_read_retries</code> || Integer ≥-1 || <code>-1</code> || Number of retries for reading from Order backup (e.g. for resuming suspended orders) after connection loss. <code>-1</code> means no limit
+|-
+| <code>xyna.xprc.xprcods.xyna_backup_read_retry_wait</code> || Duration || <code>2 s</code> || Waiting time between two retry attemps for reading from Order backup
+|-
+| <code>xyna.xprc.xprcods.xyna_backup_store_retries</code> || Integer ≥-1 || <code>-1</code> || Number of retries for writing the Order backup after connection loss. <code>-1</code> means no limit
+|-
+| <code>xyna.xprc.xprcods.xyna_backup_store_retry_wait</code> || Duration || <code>2 s</code> || Waiting time between two retry attemps for writing to Order backup
+|-
+| <code>xyna.xprc.xsched.capacity.demand.foreign.penalty</code> || Integer ≥0 || <code>0</code> || While in clustering mode using the Xyna Clustering Services Capacity needs will be communicated between the nodes during Scheduling. Therefore urgencies will be taken into account. By defining this property to a value uneven <code>0</code>, request from the other node will be rated more (<0) or less (>0) urgent. This value is kind of a penalty, e.g. to reduce continuous exchange of Capacities.
+|-
+| <code>xyna.xprc.xsched.capacity.demand.max.percent</code> || Integer between 0 and 100 || <code>10</code> || While in clustering mode using the Xyna Clustering Services Capacity can be moved between the nodes depending on their Capacity needs. This property defines the maximum percentage of Capacities allowed to be moved (<code>max*percentage+1</code> Capacities). If the foreign node needs more Capacities it has to wait for the next Scheduler run to repeat its request.
+|-
+| <code>xyna.xprc.xsched.capacitydemand_ignore_percentage</code> || Real number || <code>0.05</code> || Capacity demand will be ignored with this probability
+|-
+| <code>xyna.xprc.xsched.enforceurgency</code> || <code>true</code>, <code>false</code> || <code>true</code> || If set to true running backups will not lead to conflicting lower urgency orders being scheduled before the backupping order.
+|-
+| <code>xyna.xprc.xsched.max_retries</code> || Integer ≥0 || <code>10</code> || Maximum number of retries for an order during a single scheduling loop - after reaching the maximum retry number the scheduling loop continues with the subsequent orders.
+|-
+| <code>xyna.xprc.xsched.orderabortion.compensate</code> || <code>true</code>, <code>false</code> || <code>true</code> || If this property is set to <code>true</code> an order's Compensation will run even after the order was killed, e.g. with <code>./xynafactory.sh '''killprocess'''</code>.
+|-
+| <code>xyna.xprc.xsched.orders.memory.max</code> || Integer ≥1 || <code>10000</code> || Maximum number of orders to hold in memory
+|-
+| <code>xyna.xprc.xsched.queue.max</code> || Integer ≥1 || <code>250</code> || Limits the Cron-like timer queue
+|-
+| <code>xyna.xprc.xsched.reaction.on.general.exception</code> || <code>HaltScheduler</code>, <code>LogOnlyAndRetry</code>, <code>ShutdownFactory</code>, <code>WaitForFreeMemory</code> || <code>HaltScheduler</code> || Configures the Scheduler behaviour on unexpected errors. Possible values are:
+* <code>HaltScheduler</code>: Stops the Scheduler
+* <code>LogOnlyAndRetry</code>: Logs the problem and tries to continue the Scheduler
+* <code>ShutdownFactory</code>: Shutdown the Xyna Factroy instance
+* <code>WaitForFreeMemory</code>: Waits for free memory
+|-
+| <code>xyna.xprc.xsched.reaction.on.oom.error</code> || <code>HaltScheduler</code>, <code>LogOnlyAndRetry</code>, <code>ShutdownFactory</code>, <code>WaitForFreeMemory</code> || <code>HaltScheduler</code> || Configures the Scheduler behaviour on out-of-memory errors. Possible values are:
+* <code>HaltScheduler</code>: Stops the Scheduler
+* <code>LogOnlyAndRetry</code>: Logs the problem and tries to continue the Scheduler
+* <code>ShutdownFactory</code>: Shutdown the Xyna Factroy instance
+* <code>WaitForFreeMemory</code>: Waits for free memory
+|-
+| <code>xyna.xprc.xsched.reaction.on.order.with.too.high.<wbr/>capacity.<wbr/>cardinality</code> || <code>Wait</code>, <code>Fail</code>, <code>Schedule</code> || <code>Wait</code> || Configures the Scheduler behaviour when orders request a too high Capacity's cardinality. Possible values are:
+* <code>Wait</code>: Order remains in the Scheduler until enough of the Capacity's cardinality is available.
+* <code>Fail</code>: Order fails with an exception
+* <code>Schedule</code>: Order is scheduled immediately anyway
+|-
+| <code>xyna.xprc.xsched.reaction.on.order.with.undefined.capacity</code> || <code>Wait</code>, <code>Fail</code>, <code>Schedule</code> || <code>Wait</code> || Configures the Scheduler behaviour when orders request not-existing Capacities. Possible values are:
+* <code>Wait</code>: Order remains in the Scheduler until the capacity was defined
+* <code>Fail</code>: Order fails with an exception
+* <code>Schedule</code>: Order is scheduled immediately anyway
+|-
+| <code>xyna.xprc.xsched.reaction.on.order.with.undefined.timewindow</code> || <code>Wait</code>, <code>Fail</code>, <code>Schedule</code> || <code>Wait</code> || Reaction on undefined time window. Possible values are:
+* <code>Wait</code>: Order remains in the Scheduler until time window problem is resolved
+* <code>Fail</code>: Order fails with a XynaException
+* <code>Schedule</code>: Order is scheduled immediately anyway
+|-
+| <code>xyna.xprc.xsched.series.clean.database</code> || <code>true</code>, <code>false</code> || <code>false</code> || 
+|-
+| <code>xyna.xprc.xsched.series.lock.parallelism</code> || Integer ≥1 || <code>32</code> || 
+|-
+| <code>xyna.xprc.xsched.series.max.pre.trees.in.cache</code> || Integer ≥1 || <code>5000</code> || 
+|-
+| <code>xyna.xprc.xsched.series.max.si.storables.in.cache</code> || Integer ≥1 || <code>1000</code> || 
+|-
+| <code>xyna.xprc.xsched.series.queue.size</code> || Integer ≥1 || <code>1000</code> || 
+|-
+| <code>xyna.xprc.xsched.<wbr/>timeduration_before_remove_waiting_order_from_scheduling</code> || Duration || <code>0 ms</code> || Orders waiting for their start time are temporarily removed from the scheduling procedure and reinserted when their start time has come. This property defines a time offset how long a waiting order will remain in the scheduling procedure before being swapped.
+|-
+| <code>xyna.xprc.xsched.wait_for_stable_time_windows</code> || <code>true</code>, <code>false</code> || <code>true</code> || This property determines for cluster mode, whether orders waiting in the scheduler needing a time window will wait until time windows are present in a stable state (i.e. time windows cannot be changed by the other node without the local node getting notice of it) (<code>true</code>) or if time windows will be reconstructed temporarily with the risk that the other node can make changes to the time windows that are not recognized by the local node (<code>false</code>).
+|}
+
+==Xyna Modeller==
+The following Xyna Properties are used by the Xyna Modeller:
+{| class="wikitable" style="width:100%"
+|+Xyna Process Modeller
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xyna.processmodeller.query.debug</code> ||  <code>true</code>, <code>false</code> || <code>false</code>  || If set to true the hidden Mappings for [[Query Storable|Queries]] are displayed in the Workflow
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Process Monitor
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xyna.processmonitor.defaultfiltering.application</code> || String || - || Pre-assignment of the filter by Applications in the Xyna Process Monitor
+|-
+| <code>xyna.processmonitor.defaultfiltering.version</code> || String || - ||  Pre-assignment of the filter by Versions in the Xyna Process Monitor
+|-
+| <code>xyna.processmonitor.defaultfiltering.workspace</code> || String || - || Pre-assignment of the filter by Workspaces in the Xyna Process Monitor
+|-
+| <code>xyna.processmonitor.lazyloading.iterationlimit</code> || Integer ≥ -1  || 100 || Number of iterations (e.g. with nested [[Foreach]]) that are transmitted to the GUI at once. <code>-1</code> for unlimited iterations
+|-
+| <code>xyna.processmonitor.customColumn0.enabled</code> || <code>true</code>, <code>false</code> || <code>false</code> || Controls whether the 1st Custom Column is shown in Order Overview, using the label defined by xyna.processmonitor.customColumn0.label
+|-
+| <code>xyna.processmonitor.customColumn0.label</code> || String || Custom 1 || The label to show for 1st Custom Column in Order Overview in case xyna.processmonitor.customColumn0.enabled is set to true
+|-
+| <code>xyna.processmonitor.customColumn1.enabled</code> || <code>true</code>, <code>false</code> || <code>false</code> || Controls whether the 2st Custom Column is shown in Order Overview, using the label defined by xyna.processmonitor.customColumn1.label
+|-
+| <code>xyna.processmonitor.customColumn1.label</code> || String || Custom 2 || The label to show for 2st Custom Column in Order Overview in case xyna.processmonitor.customColumn1.enabled is set to true
+|-
+| <code>xyna.processmonitor.customColumn2.enabled</code> || <code>true</code>, <code>false</code> || <code>false</code> || Controls whether the 3st Custom Column is shown in Order Overview, using the label defined by xyna.processmonitor.customColumn2.label
+|-
+| <code>xyna.processmonitor.customColumn2.label</code> || String || Custom 3 || The label to show for 3st Custom Column in Order Overview in case xyna.processmonitor.customColumn2.enabled is set to true
+|-
+| <code>xyna.processmonitor.customColumn3.enabled</code> || <code>true</code>, <code>false</code> || <code>false</code> || Controls whether the 4st Custom Column is shown in Order Overview, using the label defined by xyna.processmonitor.customColumn3.label
+|-
+| <code>xyna.processmonitor.customColumn3.label</code> || String || Custom 4 || The label to show for 4st Custom Column in Order Overview in case xyna.processmonitor.customColumn3.enabled is set to true
+|-
+| <code>xyna.processmonitor.orderoverview.limit</code> || Integer ≥ 0 || 100 || The maximum number of table entries to be returned for the Order Overview
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Factory Manager
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xfmg.xfctrl.appmgmt.showGlobalApplicationManagement</code> ||  <code>true</code>, <code>false</code> || <code>false</code>  || If set to true the Application ''GlobalApplicationMgmt'' is displayed
+|}
+
+{| class="wikitable" style="width:100%"
+|+Zeta Framework
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>zeta.table.limit</code> ||  Integer ≥ 0 || 100 || The maximum number of table entries to be returned
+|-
+| <code>zeta.compatibility.startorder.withmeta</code> ||  <code>true</code>, <code>false</code> || <code>false</code> || If set to true the <code>StartOrderResponse</code> is provided with $meta- information
+|}
+
+==Module-Specific Xyna Properties==
+{| class="wikitable" style="width:100%"
+|+Xyna Properties (Connection)
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xact.connection.RuleBasedDeviceType.rules.reload</code> || <code>true</code>, <code>false</code> || <code>false</code> || Change property to reload rules from file
+|-
+| <code>xfmg.xfmon.protocolmsg.enablestorage</code> || <code>true</code>, <code>false</code> || <code>false</code> || Enable in memory storage of protocol messages
+|-
+| <code>xfmg.xfmon.protocolmsg.messagetimeout</code> || Duration || <code>180 s</code> || The amount of time messages are kept alive
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Properties (Http)
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xact.http.default_connect_timeout</code> || Duration || <code>10 s</code> || Default connect timeout. This timeout will be used if the ''Connect'' Service doesn't provide a timeout.
+|-
+| <code>xact.http.default_send_timeout</code> || Duration || <code>10 s</code> || Default send timeout. This timeout will be used if the ''Send'' Service doesn't provide a timeout.
+|-
+| <code>xact.http.default_user_agent</code> || String || <code>XynaFactory HTTP-Service</code> || Default user agent
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Properties (Json)
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xfmg.xfctrl.datamodel.<wbr/>json.<wbr/>createjson.<wbr/>includenulls</code> || <code>true</code>, <code>false</code> || <code>false</code> || Determines whether JSON strings created from XMOM Data Types include null values for all Member Variables that are not set.
+
+Example: <code>{"name": "XYZ", "address": null}</code> vs. <code>{"name": "XYZ"}</code>
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Properties (SNMP)
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xact.snmp.exceptionmapping.file</code> || File name || - || Xml file with exception mappings
+|-
+| <code>xact.snmp.service.engineid.application.<APPLICATION></code> || String, 2 bytes in hexadecimal representation with <code>:</code> as delimiter || - || For Application <code>APPLICATION</code> this value will be integrated into the engine Id if <code>xact.snmp.service.engineid.version</code> is set to <code>set_per_application</code>
+|-
+| <code>xact.snmp.service.engineid.constant</code> || String, max. 27 bytes in hexadecimal representation with <code>:</code> as delimiter || - || Constant that is used for the last (max. 27) bytes of the engine Id if <code>xact.snmp.service.engineid.version</code> is set to <code>set_globally</code>
+|-
+| <code>xact.snmp.service.engineid.currentvalue.<APPLICATION>.<VERSION>.readonly</code> || String, readonly || - || The currently used engineId for Application <code>APPLICATION</code> with version <code>VERSION</code>. Please do not edit this property.
+|-
+| <code>xact.snmp.service.engineid.ip</code> || String || - || Name of a registered IP address that is used to generate the engine Id
+|-
+| <code>xact.snmp.service.engineid.version</code> || <code>generate_per_revision</code>, <code>set_per_application</code>, <code>set_globally</code> || <code>set_globally</code> || Version of engine Id generation of the last (max 27) bytes (the first five bytes are constant). Possible values are:
+* <code>generate_per_revision</code>: Generates an unique engine Id for each revision
+* <code>set_per_application</code>: The engine Id is created per application or workspace by including the Xyna Property <code>xact.snmp.service.engineid.application.<APPLICATION></code> or <code>xact.snmp.service.engineid.workspace.<WORKSPACE></code>
+* <code>set_globally</code>: The last bytes of the engine Id will be set to the value of the Xyna Property <code>xact.snmp.service.engineid.constant</code>
+|-
+| <code>xact.snmp.service.engineid.workspace.<WORKSPACE></code> || String, 2 bytes in hexadecimal representation with <code>:</code> as delimiter || - || For Workspace <code>WORKSPACE</code> this value will be integrated into the engine Id if <code>xact.snmp.service.engineid.version</code> is set to <code>set_per_application</code>
+|}
+
+{| class="wikitable" style="width:100%"
+|+Xyna Properties (Network Availability Daemon)
+! style="width:25%" | Property !! style="width:10%" | Possible Values !! style="width:10%" | Default Value !! Description
+|-
+| <code>xyna.xcs.networkavailability</code> || <code>ERROR</code>, <code>OK</code> || <code>ERROR</code> || Global status variable of the Xyna Clustering Service:
+* <code>OK</code>: The other cluster node is available
+* <code>ERROR</code>: The other cluster node is not available
+|}
+
+==See Also==
+*[[Xyna Factory Manager]]
+
+[[Category:Managing & Configuration]]

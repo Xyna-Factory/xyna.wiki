@@ -1,0 +1,33 @@
+Quality control in the [[Xyna Factory]] takes place in different domains.
+
+===Workflows===
+To check the quality of [[Workflow|Workflows]], there is the [[Test Factory]] to do this in a comfortable environment.
+
+For smaller tests or [[Debugging|debugging]] purposes, there is the [[Workflow Tester]] with the possibility to [[Audit|audit]] the data flow during the Workflow's execution.
+
+To check the quality during [[Modeling|modeling]] a Workflow, the [[Issues|issues counter]] [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]] inside of the [[Workflow Icon Bar|icon bar]] shows if there exist errors like missing [[Input Parameter|Input Parameters]]. As long as there are any issues, the Workflow can only be saved but not be [[Deployment|deployed]].
+
+Please note: To eliminate frequently done mistakes during modeling, see the [[Modeling Hints]] first.
+
+===Coded Services===
+To control the quality of a [[Coded Service]], you can [[Debugging|debug]] it with an [https://en.wikipedia.org/wiki/Integrated_development_environment Integrated development environment (IDE)] like [[Eclipse]].
+
+===Deployment Items===
+Each [[Deployment Item]] has a ''State'' property which is shown both in the ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section of [[Xyna Factory Manager]] and, as [[Deployment State]], inside of the details of a Deployment Item. For any erroneous state, the Deployment State contains information about the problems and hints on how to fix them.
+
+Furthermore the invalid deployment items are shown as Issues inside the details of a [[Workspace]] in the [[Workspace Management in the Factory Manager|Workspaces]] section of Xyna Factory manager.
+
+===Runtime Contexts===
+To control the quality of a [[Runtime Context]] you can [[Workspace Management in the Factory Manager#Manage Workspaces#Monitor Problems Inside a Workspace|monitor problems inside a Workspace]] and [[Application Management in the Factory Manager#Show Application Details|monitor problems of an Application]] in the Xyna Factory Manager.
+For any erroneous state, the details of a Runtime Context show some information about the problems and hints on how to fix them.
+
+In the Factory Navigation in the Xyna Process Modeller conflicting objects  of different Runtime Contexts are marked with a red exclamation point.
+
+==See Also==
+*[[Error Handling]]
+*[[Modeling Hints]]
+*[[Test Factory]]
+*[[Xyna Factory Manager]]
+*[https://en.wikipedia.org/wiki/Integrated_development_environment Wikipedia:Integrated development environment]
+
+[[Category:Development]]

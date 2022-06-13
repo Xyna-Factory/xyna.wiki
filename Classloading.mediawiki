@@ -1,0 +1,32 @@
+Classloading is the means by which the [https://en.wikipedia.org/w/index.php?title=Java_virtual_machine&oldid=697126602 Java Virtual Machine (JVM)] creates new class objects and how it is possible to switch class objects in a running [[Java]] application. It also enables the possibility of having loaded multiple classes with the same fully qualified name in parallel (used by different independent [[Runtime Context|Runtime Contexts]]). It is important to understand the Classloading policies in [[Xyna Factory]] to be able to fully understand how [[Shared Library|Shared Libraries]] or other plugins ([[Service Group|Service Groups]], [[Trigger|Triggers]], [[Filter|Filters]], etc.) interact.
+
+==Classloader==
+All classes that may be switched during runtime have their own classloaders:
+* Trigger
+* Filter
+* [[XMOM Object|XMOM Objects]], such as [[Data Type|Data Types]], especially [[Coded Service|Coded Services]]
+* Shared Libraries
+* [[Persistence Layer]]
+* Types of [[Data Model|Data Models]]
+* etc.
+
+Classloader will only look for classes inside the context of the corresponding object. That means, it is not possible to load a class defined in the implementation of Service Group B from Service Group A, when it is not defined in a Shared Library used by both Service Groups.
+
+The classloading context contains:
+* Global class path (all JAR files in <code>$XYNA_HOME/server/lib</code> and <code>$XYNA_HOME/server/userlib</code>)
+* Class files in the implementation JAR files
+* Shared Libraries used by the object
+* If Filter or Coded Service: All XMOM Objects
+* If Filter: Context of corresponding Trigger 
+* Classloading context inherited by type inheritance
+
+Please note: Shared Libraries can not access XMOM Objects.
+
+==Reloading of Classes==
+When a class has changed (by reloading it with a new classloader), all other objects that know this class (dependent objects) have to be reloaded by a new classloader as well. If that would not happen, the dependent objects will get LinkageErrors, because the classes don't know the properties of this class as it is currently defined. For example a method that is called by the dependent object may not exist any more.
+
+Because of the class reloading, Coded Services can implement the methods ''onDeployment'' and ''onUndeployment''. They can be used to initialize or clean up state that was valid only for one state of a classloader. These are called by the infrastructure whenever the classloader has to be switched (typically triggered by a [[Deployment|deployment]] of this or a related object).
+
+==See Also==
+*[https://en.wikipedia.org/w/index.php?title=Java_Classloader&oldid=692968198 Wikipedia:Java Classloader]
+*[https://en.wikipedia.org/w/index.php?title=Java_virtual_machine&oldid=697126602 Wikipedia:Java Virtual Machine]

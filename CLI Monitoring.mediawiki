@@ -1,0 +1,66 @@
+The [[CLI]] provides many tools to monitor properties of the [[Xyna Factory]].
+
+===Order Monitoring===
+Just like the ''[[Order Overview]]'' section in [[Xyna Process Monitor]] the CLI provides functionality to monitor [[Xyna Order|Xyna Orders]]:
+
+ ''# List all active Orders of a given [[Workspace]] or [[Application]]''
+ ./xynafactory.sh '''listactiveorders''' [-applicationName <arg>] [-versionName <arg>] [-workspaceName <arg>]
+     [-g] [-vf] [-vo] [-vt]
+ 
+ ''# List the last updated Orders''
+ ./xynafactory.sh '''listorders''' [-count <arg>] [-offset <arg>]
+ 
+ ''# Show detailed information on the Order with a given Order ID''
+ ./xynafactory.sh '''showorderdetails''' -id <arg> [-v]
+ 
+ ''# Lists all available call and error statistics''
+ ./xynafactory.sh '''listcallstats''' [-v]
+ 
+ ''# Shows detailed information about the state of the Xyna [[Order Series]] Management''
+ ./xynafactory.sh '''listorderseriesinfo''' [-v] [-vv]
+
+====Orders in Special States====
+ ''# Lists all pending [[Manual Interaction|Manual Interactions]]''
+ ./xynafactory.sh '''listmanualinteractions''' [-v]
+ 
+ ''# List all suspended Orders''
+ ./xynafactory.sh '''listsuspendedorders'''
+
+===Trigger Monitoring===
+ ''# Show [[Trigger]]-specific configurations set by command'' configuretriggermaxevents
+ ./xynafactory.sh '''listconfigtriggermaxevents'''
+
+===Statistics===
+ ''# Lists all available statistics''
+ ./xynafactory.sh '''liststatistics''' [-c] [-path <arg>] [-v] [-vv]
+ 
+ ''# Returns information on the system''
+ ./xynafactory.sh '''listsysteminfo''' [-r]
+
+===Scheduler===
+ ''# Lists all defined [[Capacity|Capacities]] and their status''
+ ./xynafactory.sh '''listcapacities''' [-v]
+ 
+ ''# Lists all [[Veto|Vetoes]] currently occupied by any Orders''
+ ./xynafactory.sh '''listvetos'''
+ 
+ ''# Shows detailed information about the state of the [[Scheduler]]''
+ ./xynafactory.sh '''listschedulerinfo''' [-h] [-v] [-vv]
+
+===Threads===
+ ''# List information on the current and previous thread pool exhaustion''
+ ./xynafactory.sh '''listthreadpoolinfo'''
+
+===Connection Pool Usage===
+ ''# Shows statistics overview about connection pools''
+ ./xynafactory.sh '''listconnectionpools''' [-t]
+ 
+ ''# Shows statistics details about connection pools''
+ ./xynafactory.sh '''listconnectionpoolstatistics''' [-name <arg>] [-s] [-t]
+
+==See Also==
+* [[SNMP Monitoring]]
+* [[Debugging]]
+* [[Xyna Process Monitor]]
+
+[[Category:Monitoring]]

@@ -1,0 +1,13 @@
+===Order Monitoring===
+The ''[[Order Overview]]'' section in [[Xyna Process Monitor]] allows to monitor [[Xyna Order|Xyna Orders]] and provides detailed [[Audit|audit information]] of their processing.
+
+===Factory Monitoring===
+Another way to monitor the [[Xyna Factory]] is to access the SNMP interface or the [[CLI]]:
+*[[SNMP Monitoring]]
+*[[CLI Monitoring]]
+
+==See Also==
+*[[Xyna Process Monitor]]
+*[[Monitoring Level]]
+
+[[Category:Getting Started]]

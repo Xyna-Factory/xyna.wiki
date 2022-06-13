@@ -1,0 +1,7 @@
+A ''Cron-like Order'' allows to plan [[Xyna Order|Xyna Orders]] of certain [[Order Type]] to be started at a specific time. It supports frequency-controlled repetitions, e.g. for daily backup tasks. The ''Cron-like Orders'' can be managed from within the [[Cron-like Order Management in the Factory Manager|''Cron-like Orders'' section]] in the Xyna Factory Manager or by [[Cron-like Order Management via CLI|using the CLI]].
+
+Please note: [[Time-Controlled Order|Time-Controlled Orders]] share some features. In comparison Cron-like Orders are easier to use but have reduced parameter complexity. However, if Cron-like Orders' features fit the requirements in an appropriate way, it is recommended to use Cron-like Orders instead of Time-Controlled Orders.
+
+==See Also==
+*[[Time-Controlled Order]]
+*[[Xyna Factory Manager]]

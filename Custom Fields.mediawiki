@@ -1,0 +1,17 @@
+Up to four different ''custom fields'' can be applied to every [[Xyna Order]]. They can be set directly when an Order is started, e.g. via [[CLI]] or [[Workflow Tester]], or can be changed during runtime. The ''[[Order Overview]]'' section in [[Xyna Process Monitor]] can show those custom fields and also allows to filter on each of them.
+
+Please note: Each of the custom fields can be customized in name and visibility via [[Xyna Property|Xyna Properties]]. Using them the right way they can have a highly functional meaning.
+
+
+===Configuration of Custom Fields===
+Following Xyna Properties allow the configuration of custom fields:
+
+*xyna.processmonitor.customColumn''INDEX''.enabled=[true, false]
+*xyna.processmonitor.customColumn''INDEX''.label=...
+
+where ''INDEX'' is the number of the custom field (0-3).
+
+
+==See Also==
+*[[Order Overview]]
+*[[Xyna Property|Xyna Properties]]
