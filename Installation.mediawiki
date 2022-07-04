@@ -18,7 +18,7 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 | ApplicationServer || Tomcat 8.x
 |}
 
-The best way, to start with the installation is to install the Xyna Prerequisits package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to asure, the system is ready for the installation of the Xyna Factory Server.
+The best way to start with the installation is to install the Xyna Prerequisits package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to asure, the system is ready for the installation of the Xyna Factory Server.
 Here are the options of the prerequisits package
  ./install_prerequisites.sh                                                                                                          
   usage: install_prerequisites.sh -nacfgjstuACFGIJSTU -i instance
