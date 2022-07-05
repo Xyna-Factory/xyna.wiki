@@ -5,7 +5,7 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 |+Prerequisits
 ! What !! Version
 |-
-| OS || Oracle Linux or RHEL 6.x and 7.x, Ubuntu 16.x 64bit
+| OS || Oracle Linux or RHEL 7.x, Ubuntu 20.x 64bit
 |- 
 | RAM || 1024 MB is minimum
 |-
@@ -15,7 +15,7 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 |-
 | Apache Ant || 1.9
 |-
-| ApplicationServer || Tomcat 8.x
+| WebServer || Apache 2.4.x
 |}
 
 The best way to start with the installation is to install the Xyna Prerequisits package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to asure, the system is ready for the installation of the Xyna Factory Server.
