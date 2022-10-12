@@ -18,7 +18,7 @@ To remove the handling for one of the thrown exceptions, select the exception la
 If an exception is handled without [[Throw|rethrowing]] a new one, the Workflow will proceed to execute with the following steps. Therefore the [[Output Parameter|Output Parameters]] hidden by the thrown exception must be set differently. By clicking on the caught Exception Type it changes the focus (visually marked blue) to the corresponding lane and enables [[Workflow#Set Constants|setting it constantly]] or resolving ambiguities.
 
 ===Accessing the Caught Exception===
-The caught Exception Type can be used like an [[Input Parameter]] of the Catch lane. That means it can be used as a normal Workflow Parameter in subsequent steps.
+The caught Exception Type can be used like an [[Parameter|Input Parameter]] of the Catch lane. That means it can be used as a normal Workflow Parameter in subsequent steps.
 
 ===Catch Inside of a Service Step===
 Service Steps provide a Catch area to handle the exceptions that are thrown by the Service.

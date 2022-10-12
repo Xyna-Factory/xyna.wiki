@@ -12,7 +12,7 @@ Whenever a Trigger Instance creates a new event, it is given to all Filter Insta
 *Accept the event and create a new Xyna Order. No other Filter Instance is notified of the event.
 *Accept the event and don't create a Xyna Order. No other Filter Instance is notified of the event.
 *Do not accept the event. The next Filter Instance will be tried.
-When a Xyna Order has been started the Filter Instance is notified on the end of the [[Master Workflow]] of the Order with the corresponding [[Output Parameter]] of the [[Execution]] [[Destination]].
+When a Xyna Order has been started the Filter Instance is notified on the end of the [[Master Workflow]] of the Order with the corresponding [[Parameter|Output Parameter]] of the [[Execution]] [[Destination]].
 
 ==Management==
 Management of Filters is mainly done on the [[CLI]]:

@@ -12,7 +12,7 @@ Please note: The ''Correlation ID'' must be unique. It is not possible to execut
 The second Input Parameter called ''Timeout'' determines a timeout in seconds, after which the process terminates with a ''Timeout During Synchronization'' error in case no notification arrives.
 
 ===Output of an Await===
-The [[Output Parameter]] called ''Synchronization Answer'' contains a message, transferred with the notification of the other process. The original [[Data Type]] of this parameter is the [[Any Type]] and ''xprc.synchronization.SynchronizationAnswer'' is its [[Expected Type#Default Type|Default Type]]. Instead of using the Default Type, you may change or remove the [[Expected Type]] to transfer different types of messages.
+The [[Parameter|Output Parameter]] called ''Synchronization Answer'' contains a message, transferred with the notification of the other process. The original [[Data Type]] of this parameter is the [[Any Type]] and ''xprc.synchronization.SynchronizationAnswer'' is its [[Expected Type#Default Type|Default Type]]. Instead of using the Default Type, you may change or remove the [[Expected Type]] to transfer different types of messages.
 
 Please note: Whatever Expected Type is used for the ''Synchronization Answer'', the corresponding Notify should use the same one to avoid a type mismatch.
 

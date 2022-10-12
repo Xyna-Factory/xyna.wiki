@@ -13,7 +13,7 @@ Define the configuration parameter for the new Order Input Source:
 :Target Order Type.
 ;Source Type
 :*''Constant'': Always take the same values as an input of the target Order Type.
-:**''[[Input Parameter]]s'': Manually specified input values.
+:**''[[Parameter|Input Parameter]]s'': Manually specified input values.
 :**''[[Custom Fields]]'': Define up to four custom fields. The custom fields can be reviewed in ''[[Order Overview]]'' section in the [[Xyna Process Monitor]].
 :**''[[Priority]]'': Integer between 1 and 10. 10 is the highest priority.
 :**''[[Monitoring Level]]'': Level of information stored for each Order of this Order Type.

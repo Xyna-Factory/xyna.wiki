@@ -28,7 +28,7 @@ The listing of Deployment Items can be very useful if it comes to the deployment
 ===Common Problems with Deployment Items===
 The following list provides the most common problems resulting in a problematic Deployment State:
 *A Workflow has one or more issues, e.g. one of the following:
-**Unconnected [[Input Parameter|Input]] or [[Output Parameter]] of [[Process Step|Process Steps]]
+**Unconnected [[Input Parameter|Input]] or [[Parameter|Output Parameter]] of [[Process Step|Process Steps]]
 **Invalid [[Mapping]] assignments or any other invalid [[Formula Modeling]] term
 **Still existing [[Prototype Service|Prototype Services]] or [[Prototype Data Type|Prototype Data Types]]
 *A deployed item has inconsistencies and thus causes problems with other objects. These problems can be fixed by a deployment

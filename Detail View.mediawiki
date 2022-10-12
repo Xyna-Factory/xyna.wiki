@@ -21,9 +21,9 @@ Following information can be provided according to the XMOM Object corresponding
 *''[[Task|Tasks]]'': Use this area to deposit short hints about this XMOM Object. These hints should tell about the degree of operational readiness and the deployability of this object. These Tasks can also be reviewed in Deployment Items overview in Factory Manager.
 *''[[Tag|Tags]]'': Use this area to place several Tags on this XMOM Object. These tags describe the ''nature'' of this object in viewpoint of the whole Workspace. These Tags can also be reviewed in Deployment Items overview in Factory Manager.
 *''Relations'': Lists relations of this XMOM Object compared to other XMOM Objects. The result is sorted by the specific types of relation.
-**''Input of'': Services, this [[Data Type]] is used by an [[Input Parameter]]
-**''Output of'': Services, this Data Type is used by an [[Output Parameter]]
-**''Thrown by'': Services, this [[Exception Type]] is used by a [[Throws Parameter]]
+**''Input of'': Services, this [[Data Type]] is used by an [[Parameter|Input Parameter]]
+**''Output of'': Services, this Data Type is used by an [[Parameter|Output Parameter]]
+**''Thrown by'': Services, this [[Exception Type]] is used by a [[Parameter|Throws Parameter]]
 **''Member of'': Data Types, this Data Type is used as a [[Member Variable]]
 **''Extended by'': Data Types, this Data Type is extended by
 **''Called by'': [[Workflow|Workflows]] using this Workflow as [[Subworkflow]]

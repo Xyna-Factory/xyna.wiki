@@ -1,6 +1,6 @@
 ''Scheduler Information'' (''xprc.xsched.SchedulerInformation'' in [[Standard Applications|Standard Application]] ''Processing'') is a special [[Data Type]] that is used as the interface between [[Planning Workflow|Planning Workflows]] and the [[Scheduler]]. It contains the [[Capacity|Capacities]] and [[Veto|Vetoes]] that are to be allocated by the [[Xyna Order]] that is executed.
 
-All [[Workflow|Workflows]] to be used as Planning Workflows must have this Data Type as [[Output Parameter]].
+All [[Workflow|Workflows]] to be used as Planning Workflows must have this Data Type as [[Parameter|Output Parameter]].
 
 Planning Workflows may either have empty input or the input must match the input of the corresponding [[Execution]] [[Destination]].
 

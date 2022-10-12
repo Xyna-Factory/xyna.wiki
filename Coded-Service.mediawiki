@@ -20,7 +20,7 @@ In the header region of the new Coded Service, you can set the ''Label'' of the 
 Arbitrary [[Parameter|Parameters]] can be assigned to the Service by dragging them into the ''[[Parameter|Input Parameter]]'' or ''[[Parameter|Output Parameter]]'' box. If you need a Parameter to be a list, open its [[Context Menu|context menu]] (double or right click on it) and select ''Convert into list'' (''Convert into single'', respectively).
 
 ===Add Throws Parameter===
-Existing modeled Exception Types can be assigned to the Service by dragging them into the [[Throws Parameter|''Throws Parameter'']] box. By doing so the modeling user expresses that this kind of ''Exception'' might occur during [[Execution|execution]] of this Coded Service. This provides an opportunity for [[Error Handling]] if this Coded Service is used as Modeling Block inside a Workflow. Therefore these exceptions can be [[Catch|catched]] and handled by an separate process.
+Existing modeled Exception Types can be assigned to the Service by dragging them into the [[Parameter|''Throws Parameter'']] box. By doing so the modeling user expresses that this kind of ''Exception'' might occur during [[Execution|execution]] of this Coded Service. This provides an opportunity for [[Error Handling]] if this Coded Service is used as Modeling Block inside a Workflow. Therefore these exceptions can be [[Catch|catched]] and handled by an separate process.
 
 ===Specify a Code Snippet===
 The Code Snippet specifies the behavior of the Service during runtime.

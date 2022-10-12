@@ -9,7 +9,7 @@ Please note: The Wait object is not designed to wait for external events or anot
 To insert a Wait object, drag the ''Wait'' symbol [[File:Toolbar_Icon_InsertWait.svg|32px]] from the [[Workflow Icon Bar|icon bar]] into the Workflow.
 
 ===Configure a Wait===
-The Wait object expects the duration of the latency as its [[Input Parameter]]. Latencies can be indicated as ''relative'' time periods (e.g. wait for five minutes) or as ''absolute'' time designations (e.g. wait until ''31.12.{{CURRENTYEAR}}, 23:59:59'').
+The Wait object expects the duration of the latency as its [[Parameter|Input Parameter]]. Latencies can be indicated as ''relative'' time periods (e.g. wait for five minutes) or as ''absolute'' time designations (e.g. wait until ''31.12.{{CURRENTYEAR}}, 23:59:59'').
 
 ===Example===
 The execution of a firmware update is limited to a maintenance window, but requires time-uncritical preliminary work (e.g. compiling a list of network elements to update). In order to integrate this into one process, the continuation of the Workflow can be interrupted by the Wait object right after the preliminary work has been done and resumed within the maintenance window.
