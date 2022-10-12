@@ -3,7 +3,7 @@ The ''icon bar'' is the bar on the left side of the [[Xyna Process Modeller]]. I
 {| class="wikitable"
 ! Icon !! Action !! Keyboard Shortcut !! Description
 |-
-| [[images/Toolbar_Icon_New 2.svg|Create new]] || ''New ...'' ||
+| [[images/Toolbar_Icon_New 2.svg|center|32px|Create new]] || ''New ...'' ||
 | Opens a menu to create new [[XMOM Object|XMOM Objects]] (e.g. [[Workflow]], [[Data Type]], [[Service Group]])
 |-
 | [[images/Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy ...'' || <kbd>Ctrl+Shift+D</kbd>
