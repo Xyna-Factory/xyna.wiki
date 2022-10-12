@@ -1,4 +1,4 @@
-[[images/XynaFactory_Structure 2.svg|border|40px|THE XYNA FACTORY]]
+[[images/XynaFactory_Structure 2.svg|center|40px|THE XYNA FACTORY]]
 <!-- [[File:XynaFactory_Structure.svg|thumbnail|right|400px|<strong>THE XYNA FACTORY</strong>]] -->
 
 The architecture of Xyna Factory is inspired by the principles of service production based on networks: The process-oriented automation of technical business processes.
