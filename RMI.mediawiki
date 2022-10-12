@@ -4,4 +4,4 @@ The ''Remote Method Invocation'' (RMI) interface of the [[Xyna Factory]] allows 
 *[https://en.wikipedia.org/wiki/Java_remote_method_invocation Wikipedia: Java Remote Method Invocation]
 *[[CLI]]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

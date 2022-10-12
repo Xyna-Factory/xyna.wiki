@@ -10,4 +10,4 @@
  ./xynafactory.sh '''removeadminveto''' -name <arg>
 
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

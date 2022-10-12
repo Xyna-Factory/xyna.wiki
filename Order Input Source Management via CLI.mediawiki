@@ -13,4 +13,4 @@
  ''# Register an additional Order Input Source type implementation''
  ./xynafactory.sh '''registerorderinputsourcetype''' -fqClassName <arg> -name <arg>
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

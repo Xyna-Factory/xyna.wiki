@@ -47,4 +47,4 @@ Finally start the Time-Controlled Order with the ''Start'' button. A unique ''ID
 ===Modify a Time-Controlled Order===
 Open the ''Time-Controlled Order Details'' by selecting a Time-Controlled Order. Apart from the generated ID, all parameters can be changed. Click the ''Save'' button to apply the changes. Archived Time-Controlled orders could not be changed.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

@@ -25,4 +25,4 @@ The following roundtrip illustrates the reusability of an Application.
 *[[Application Management in the Factory Manager]]
 *[[Modularization]]
 
-[[Category:Getting Started]]
+<!-- [[Category:Getting Started]] -->

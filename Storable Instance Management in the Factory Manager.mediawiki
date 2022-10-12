@@ -12,4 +12,4 @@ Open the ''Storable Instance Details'' by selecting a Storable Instance. The com
 ===Delete a Storable Instance===
 Delete a Storable Instance by clicking the ''Delete'' button at the end of the Storable Instance table entry. Confirm the deletion with ''Yes''.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

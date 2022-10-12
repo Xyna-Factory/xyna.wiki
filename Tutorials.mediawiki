@@ -7,4 +7,4 @@ The following subjects introduce the various actions that can be taken to develo
 
 ==See Also==
 *[[Modeling Hints]]
-[[Category:Getting Started]]
+<!-- [[Category:Getting Started]] -->

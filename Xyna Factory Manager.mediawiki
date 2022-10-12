@@ -48,4 +48,4 @@ The [[Xyna Property Management in the Factory Manager|''Xyna Properties'' sectio
 *[[Xyna Process Monitor]]
 *[[Xyna Modeller]]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

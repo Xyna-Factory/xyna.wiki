@@ -17,4 +17,4 @@ The ''Live Reporting'' section allows monitoring of running and finished [[Frequ
 *[[Xyna Factory Manager]]
 *[[Xyna Modeller]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

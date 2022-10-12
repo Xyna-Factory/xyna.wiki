@@ -13,4 +13,4 @@ Please note: A prerequisite for having the option to retry is the existence of a
 *[[Manual Interaction]]
 *[[Xyna Process Monitor]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

@@ -11,4 +11,4 @@
  ''# Evaluate'' SELECT/DESCRIBE ''statements on warehouse tables''
  ./xynafactory.sh '''sql''' [-ConnectionType <arg>] -Statement <arg>
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

@@ -52,4 +52,4 @@
  ./xynafactory.sh '''removeinheritancerule''' [-applicationName <arg>] [-childFilter <arg>] -orderType <arg>
      -parameterType <arg> [-versionName <arg>] [-workspaceName <arg>]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

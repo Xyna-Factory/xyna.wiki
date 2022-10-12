@@ -4,4 +4,4 @@
  ./xynafactory.sh showdeploymentitemdetails [-applicationName <arg>] -objectName <arg> [-v]
      [-versionName <arg>] [-workspaceName <arg>]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

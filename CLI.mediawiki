@@ -1095,4 +1095,4 @@ The following sections list the available CLI commands by cathegory.
  ''# Set a Xyna Property's documentation''
  ./xynafactory.sh '''setpropertydocumentation''' -key <arg> -documentation <arg> [-language <arg>]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

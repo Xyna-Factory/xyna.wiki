@@ -8,4 +8,4 @@ The management and configuration of the [[Xyna Factory]] can be done with the fo
 ;[[HTTP Trigger]]
 : The HTTP Trigger allows file up- and downloads towards the Xyna Factory. It is used by the Xyna Modeller.
 
-[[Category:Getting Started]]
+<!-- [[Category:Getting Started]] -->

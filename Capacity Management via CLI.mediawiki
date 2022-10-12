@@ -36,4 +36,4 @@
  ''# Require the specified Capacity for the given Workflow''
  ./xynafactory.sh '''requirecapacityforwf''' -capacityName <arg> -cardinality <arg> -workflowName <arg>
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

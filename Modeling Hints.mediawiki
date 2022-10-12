@@ -30,4 +30,4 @@ If actions like e.g. the [[Deployment]] of a [[Service Group]] fail, you should 
 ==See Also==
 *[[Modeling]]
 *[[Quality Control]]
-[[Category:Getting Started]]
+<!-- [[Category:Getting Started]] -->

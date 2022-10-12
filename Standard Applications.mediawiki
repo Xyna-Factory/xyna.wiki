@@ -111,4 +111,4 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 | ''XynaPropertyMgmt'' || ''Base'' || <code>xfmg.xods.configuration.*</code> || [[Xyna Property]] Management
 |}
 
-[[Category:Project Design]]
+<!-- [[Category:Project Design]] -->

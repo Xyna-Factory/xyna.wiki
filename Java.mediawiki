@@ -8,4 +8,4 @@ Xyna Factory should be executed with the Java 11 Runtime.
 ==See Also==
 *[https://en.wikipedia.org/wiki/Java_%28programming_language%29 Wikipedia:Java]
 
-[[Category:Development]]
+<!-- [[Category:Development]] -->

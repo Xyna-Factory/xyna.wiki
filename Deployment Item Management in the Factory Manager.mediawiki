@@ -38,4 +38,4 @@ To deploy a Deployment Item select it and click ''Deploy'' below the table. Conf
 ====Test a Workflow====
 If the Deployment Item is a Workflow, the ''Test'' button below the table opens the [[Workflow Tester]].
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

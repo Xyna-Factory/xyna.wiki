@@ -90,4 +90,4 @@ The state of the [[CLI]] and the [[RMI]] interface belonging to an Application c
 *[[Modularization]]
 *[[Roundtrip]]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

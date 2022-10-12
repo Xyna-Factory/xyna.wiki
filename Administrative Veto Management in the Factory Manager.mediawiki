@@ -21,4 +21,4 @@ Open the ''Administrative Veto Details'' by selecting an Administrative Veto. Th
 Remove an Administrative Veto by clicking the ''Delete'' button at the end of the Administrative Veto table entry. Confirm the deletion with ''Yes''.
 
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

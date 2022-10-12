@@ -156,4 +156,4 @@ The mouse can help to move a source or a target parameter inside of a term by dr
 *[[Mapping]]
 *[[Control Structures]]
 
-[[Category:Development]]
+<!-- [[Category:Development]] -->

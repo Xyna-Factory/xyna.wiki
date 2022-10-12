@@ -102,5 +102,5 @@ After:
 *[https://en.wikipedia.org/w/index.php?title=TR-069&oldid=695643567 Wikipedia: TR-069]
 *[https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 Wikipedia: XSD]
 
-[[Category:Project Design]]
-[[Category:Managing & Configuration]]
+<!-- [[Category:Project Design]] -->
+<!-- [[Category:Managing & Configuration]] -->

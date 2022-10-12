@@ -40,4 +40,4 @@ It is not recommended to use imported copies of Xyna Factory feature or use even
 *[[Workspace Management in the Factory Manager]]
 *[[Application Management in the Factory Manager]]
 
-[[Category:Project Design]]
+<!-- [[Category:Project Design]] -->

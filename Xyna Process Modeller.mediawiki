@@ -40,4 +40,4 @@ The icon bar on the right side allows to toggle the following panels:
 *[[Xyna Factory Manager]]
 *[[Xyna Modeller]]
 
-[[Category:Development]]
+<!-- [[Category:Development]] -->

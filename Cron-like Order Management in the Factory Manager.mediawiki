@@ -38,4 +38,4 @@ Open the ''Cron-like Order Details'' by selecting a Cron-like Order. Apart from 
 ===Remove a Cron-like Order===
 Remove a Cron-like Order by clicking the ''Delete'' button at the end of the Cron-like Order table entry. Confirm the deletion with ''Yes''.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

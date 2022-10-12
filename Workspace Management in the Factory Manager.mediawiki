@@ -126,4 +126,4 @@ Alternatively a new Application [[Application Management in the Factory Manager#
 *[[Modularization]]
 *[[Roundtrip]]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

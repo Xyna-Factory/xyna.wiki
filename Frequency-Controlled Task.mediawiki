@@ -5,4 +5,4 @@ Frequency-Controlled Tasks can be started by using the [[CLI]] or the ''[[Order 
 ==See Also==
 *[[Xyna Process Monitor]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

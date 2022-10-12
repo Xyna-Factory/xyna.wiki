@@ -44,4 +44,4 @@ Remote Destinations can only be created, viewed, changed or deleted via [[CLI]].
 * Configure Remote Destinations on remote executable [[Process Step|Process Steps]] like mentioned above
 
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

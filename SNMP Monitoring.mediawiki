@@ -12,4 +12,4 @@ Statistics that can be monitored include
 * [https://en.wikipedia.org/w/index.php?title=Simple_Network_Management_Protocol&oldid=699153672 Wikipedia:SNMP]
 * [[CLI Monitoring]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

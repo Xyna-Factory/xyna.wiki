@@ -22,4 +22,4 @@ Open the ''Capacity Details'' by selecting a Capacity. The cardinality and the s
 ===Remove a Capacity===
 Remove a Capacity by clicking the ''Delete'' button at the end of the Capacity table entry. Confirm the deletion with ''Yes''.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

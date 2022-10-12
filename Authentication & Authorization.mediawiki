@@ -12,4 +12,4 @@ Xyna can be configured to support multiple sessions for the same user, see [[Mul
 ==See Also==
 *[[Xyna Access Control]]
 
-[[Category:Managing Users]]
+<!-- [[Category:Managing Users]] -->

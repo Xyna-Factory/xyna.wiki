@@ -18,4 +18,4 @@ The [[Service Operator]] ''[[Free Capacities]]'' can be attached to a [[Wait]] o
 *[[Order Type]]
 *[[Free Capacities|Free Capacities operator]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

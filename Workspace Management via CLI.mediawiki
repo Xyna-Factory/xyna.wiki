@@ -73,4 +73,4 @@ CLI commands corresponding to the Application Definition-based management operat
  ./xynafactory.sh '''removeruntimecontextdependency''' -ownerWorkspaceName <arg> -ownerApplicationName <arg>
      [-requirementApplicationName <arg>] [-requirementVersionName <arg>] [-requirementWorkspaceName <arg>]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

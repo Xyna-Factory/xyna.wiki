@@ -36,4 +36,4 @@ Open the ''Order Type Details'' by selecting an Order Type. Apart from the name 
 ===Remove an Order Type===
 Remove an Order Type by clicking the ''Delete'' button at the end of the Order Type table entry. Confirm the deletion with ''Yes''.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

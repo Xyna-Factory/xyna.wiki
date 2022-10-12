@@ -63,4 +63,4 @@ Just like the ''[[Order Overview]]'' section in [[Xyna Process Monitor]] the CLI
 * [[Debugging]]
 * [[Xyna Process Monitor]]
 
-[[Category:Monitoring]]
+<!-- [[Category:Monitoring]] -->

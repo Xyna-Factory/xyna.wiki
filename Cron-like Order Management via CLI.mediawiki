@@ -35,4 +35,4 @@
  ./xynafactory.sh '''copycronlikeorders''' -applicationName <arg> [-g] [-id <arg>] [-m] [-ordertype <args>]
      -sourceVersion <arg> -targetVersion <arg> [-v]
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

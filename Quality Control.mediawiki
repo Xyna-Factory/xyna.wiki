@@ -30,4 +30,4 @@ In the Factory Navigation in the Xyna Process Modeller conflicting objects  of d
 *[[Xyna Factory Manager]]
 *[https://en.wikipedia.org/wiki/Integrated_development_environment Wikipedia:Integrated development environment]
 
-[[Category:Development]]
+<!-- [[Category:Development]] -->

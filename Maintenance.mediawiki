@@ -13,4 +13,4 @@ Therefore it has to be checked (especially if the operational situation changes)
 
 The monitoring and release of allocated resources (disc space, databases, etc.), especially in respect to the usage of data tables (like e.g. management of finished [[Xyna Order|Xyna Orders]] in [[Order Archive]]) can be accomplished by managing the persistence, e.g. periodic removal or copying of contents.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

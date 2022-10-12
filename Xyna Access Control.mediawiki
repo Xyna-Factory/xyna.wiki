@@ -14,4 +14,4 @@ Open the ''Rights'' section on the left navigation bar. Inside of this view, you
 *[[Xyna Modeller]]
 *[[Authentication & Authorization]]
 
-[[Category:Managing Users]]
+<!-- [[Category:Managing Users]] -->

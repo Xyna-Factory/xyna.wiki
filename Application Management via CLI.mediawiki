@@ -57,4 +57,4 @@ CLI commands corresponding to the Application-based management operations:
  ./xynafactory.sh '''stopapplication''' -applicationName <arg> -versionName <arg> [-disableOrderEntrance <args>] [-g]
 
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

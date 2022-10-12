@@ -44,4 +44,4 @@ Start the Frequency-Controlled Task by clicking the ''Start Task'' button. The r
 ===Remove an Order Input Source===
 Remove an Order Input Source by clicking the ''Delete'' button at the end of the Order Input Source table entry. Confirm the deletion with ''Yes''.
 
-[[Category:Managing & Configuration]]
+<!-- [[Category:Managing & Configuration]] -->

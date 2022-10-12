@@ -10,4 +10,4 @@ Another way to monitor the [[Xyna Factory]] is to access the SNMP interface or t
 *[[Xyna Process Monitor]]
 *[[Monitoring Level]]
 
-[[Category:Getting Started]]
+<!-- [[Category:Getting Started]] -->
