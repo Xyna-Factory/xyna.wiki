@@ -2,7 +2,7 @@
 
 An ''Application'' is a [[Runtime Context]] whose content is not supposed to change and is thus suited to be used in runtime environments. Each Application has a ''Name'' and a ''Version'' property. This combination uniquely identifies an Application build, which can be exported as a deliverable and imported into another [[Xyna Factory]] instance. It is possible to keep several versions of an Application and switch the currently active version.
 
-Mainly an Application consists of a set of [[XMOM Object|XMOM Objects]] including several [[Workflow|Workflows]]. It has a so called [[Order Entry]], which listens to external events and starts [[Xyna Order|Xyna Orders]] according to the particular event. Typical Order Entry points are the [[CLI]], the [[RMI]] interface and the [[Trigger|Triggers]] and [[Filter|Filters]] belonging to an Application.
+Mainly an Application consists of a set of [[XMOM Object|XMOM Objects]] including several [[Workflow|Workflows]]. It has a so called ''[[Order Entry]]'', which listens to external events and starts [[Xyna Order|Xyna Orders]] according to the particular event. Typical Order Entry points are the [[CLI]], the [[RMI]] interface and the [[Trigger|Triggers]] and [[Filter|Filters]] belonging to an Application.
 
 In detail an Application may contain objects of the following types:
 *[[Capacity|Capacities]]
