@@ -17,7 +17,7 @@ Inside the Service Group Modeller, a new Coded Service is created by clicking th
 In the header region of the new Coded Service, you can set the ''Label'' of the service. The label should be given as an user-friendly and functional name.
 
 ===Add Input and Output Parameters===
-Arbitrary [[Parameter|Parameters]] can be assigned to the Service by dragging them into the ''[[Input Parameter]]'' or ''[[Output Parameter]]'' box. If you need a Parameter to be a list, open its [[Context Menu|context menu]] (double or right click on it) and select ''Convert into list'' (''Convert into single'', respectively).
+Arbitrary [[Parameter|Parameters]] can be assigned to the Service by dragging them into the ''[[Parameter|Input Parameter]]'' or ''[[Parameter|Output Parameter]]'' box. If you need a Parameter to be a list, open its [[Context Menu|context menu]] (double or right click on it) and select ''Convert into list'' (''Convert into single'', respectively).
 
 ===Add Throws Parameter===
 Existing modeled Exception Types can be assigned to the Service by dragging them into the [[Throws Parameter|''Throws Parameter'']] box. By doing so the modeling user expresses that this kind of ''Exception'' might occur during [[Execution|execution]] of this Coded Service. This provides an opportunity for [[Error Handling]] if this Coded Service is used as Modeling Block inside a Workflow. Therefore these exceptions can be [[Catch|catched]] and handled by an separate process.
