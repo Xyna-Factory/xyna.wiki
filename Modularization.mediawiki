@@ -1,5 +1,5 @@
-[[File:Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Hierarchical Requirements]]
-[[File:Requirement_conflict2.svg|thumbnail|right|600px|<strong>Figure 2: </strong> Conflicting Applciations with nearly identical items]]
+[[images/Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Hierarchical Requirements]]
+[[images/Requirement_conflict2.svg|thumbnail|right|600px|<strong>Figure 2: </strong> Conflicting Applciations with nearly identical items]]
 
 ''Modularization'' allows [[Runtime Context|Runtime Contexts]] to partition the project into separate Runtime Contexts, which are called ''required'' Runtime Contexts or ''[[Requirement|Requirements]]''. By defining a Requirement towards another Runtime Context the given [[Workspace]] or [[Application]] is allowed to use the required Runtime Context's content, e.g. [[XMOM Object|XMOM Objects]] and [[Order Type|Order Types]] (cf. fig. 1). An [[Application Definition]] is a blueprint of a future Application and can also define Requirements, which will become the new Application's Requirements. In terms of [[Modeling|modeling]] all of the XMOM Objects provided by required Runtime Contexts may be used to build new XMOM Objects, e.g. Workflows. The objects foreign to the workspace currently opened are  write-protected.
 
@@ -20,7 +20,7 @@ Problems like those mentioned above are also monitored in this section:
 *[[Application Management in the Factory Manager#Show Application Details|Monitor problems of an Application]]
 
 ===Prepare Existing Applications for Requirements===
-[[File:Requirement_conflict1.svg|thumbnail|right|400px|<strong>Figure 4: </strong> Merging Applications which use or not use Requirements, respectively]]
+[[images/Requirement_conflict1.svg|thumbnail|right|400px|<strong>Figure 4: </strong> Merging Applications which use or not use Requirements, respectively]]
 An Application, which didn't make use of Requirements yet, needs a litle care, before it is ready for including other Requirements. Normally an Application, which uses Requirements, has to require at least the Application ''Base'' in version 1.0 or higher. This can happen by having an explicit Requirement towards Base or requirering another Application, which requires Base (in)directly. The Problem with requiring Base for the first time is that nearly all of those older Application consists of XMOM Objects, which can than be found in Base (which again was the main idea in including them in a separate Application) (cf. fig. 4). In most cases there is no problem in simply delete those duplicates from the old Application.
 
 The following process illustrates the preparations in detail:

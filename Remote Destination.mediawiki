@@ -1,4 +1,4 @@
-[[File:RemoteDestination_Modeling.png|thumb|right|250px|<strong>Figure 1: </strong>Remote Destination configuration]]
+[[images/RemoteDestination_Modeling.png|thumb|right|250px|<strong>Figure 1: </strong>Remote Destination configuration]]
 
 A ''Remote Destination'' is a sort of dispatching rule, which discribes a way to execute a [[Workflow|Workflow's]] [[Process Step]] remotely on other [[Xyna Factory]] instances. This description may point to one or more instances or even a cluster of Xyna Factory instances. It also describes the way how to choose these destinations during runtime. The procedure of executing a Process Step on another Xyna Factory instance is also called ''Remote Call''.
 
@@ -14,9 +14,9 @@ Every Remote Destination is an instance of a certain ''Remote Destination Type''
 ===Modeling===
 To enable the [[Modeling]] of Remote Destinations there needs to be at least one configured Remote Destination. 
 
-To configure a [[Subworkflow]] step inside a [[Workflow]] to use a Remote Destination as target for a later execution open the Service's configuration area for Remote Destinations (cf. fig. 1) by filling the [[File:RemoteDestination_Area.png|22px|Remote Destination are]]. Select a Remote Destination from the drop-down list. If the chosen Remote Destination takes Destination Parameters, connect them with fitting source parameter like any other common Input Parameter. The Remote Destination's documentation will be displayed behind the ''i'' icon.
+To configure a [[Subworkflow]] step inside a [[Workflow]] to use a Remote Destination as target for a later execution open the Service's configuration area for Remote Destinations (cf. fig. 1) by filling the [[images/RemoteDestination_Area.png|22px|Remote Destination are]]. Select a Remote Destination from the drop-down list. If the chosen Remote Destination takes Destination Parameters, connect them with fitting source parameter like any other common Input Parameter. The Remote Destination's documentation will be displayed behind the ''i'' icon.
 
-Please note: Configuring a Remote Destination is only possible for Workflows from Applications or Application Definitions. If the Workflow is not part of such an Application or Application Definition, the [[File:RemoteDestination_Area.png|22px|Remote Destination area]] is not available.
+Please note: Configuring a Remote Destination is only possible for Workflows from Applications or Application Definitions. If the Workflow is not part of such an Application or Application Definition, the [[images/RemoteDestination_Area.png|22px|Remote Destination area]] is not available.
 
 ===Management===
 Remote Destinations can only be created, viewed, changed or deleted via [[CLI]].

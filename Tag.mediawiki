@@ -1,4 +1,4 @@
-[[File:Tags.png|thumbnail|right|314px|<strong>Figure 1: </strong>Detail View of the Xyna Process Modeller]]
+[[images/Tags.png|thumbnail|right|314px|<strong>Figure 1: </strong>Detail View of the Xyna Process Modeller]]
 
 ''Tags'' describe the ''nature'' of a [[Deployment Item]] related to its whole [[Runtime Context]]. The Tags of an [[XMOM Object]] can be reviewed in the [[Deployment State#Deployment Items in Xyna Factory Manager|Deployment Items overview]] in [[Xyna Factory Manager]].
 

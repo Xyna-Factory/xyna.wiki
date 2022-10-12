@@ -1,4 +1,4 @@
-[[File:Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Application with [[Requirement|Requirements]]]]
+[[images/Requirement.svg|thumbnail|right|600px|<strong>Figure 1: </strong> Application with [[Requirement|Requirements]]]]
 
 An ''Application'' is a [[Runtime Context]] whose content is not supposed to change and is thus suited to be used in runtime environments. Each Application has a ''Name'' and a ''Version'' property. This combination uniquely identifies an Application build, which can be exported as a deliverable and imported into another [[Xyna Factory]] instance. It is possible to keep several versions of an Application and switch the currently active version.
 

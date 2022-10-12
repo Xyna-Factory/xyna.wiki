@@ -8,7 +8,7 @@ Modeled objects are:
 : are special Data Types that only contain [[Coded Service|Coded Services]], coded in Java, either inline or by referencing an external jar file.
 
 ===Create===
-[[File:XPM_Overview_marks.png|thumb|right|<strong>Figure 1: </strong>Xyna Process Modeller<br/><strong>(A)</strong> Modeling Area, <strong>(B)</strong> Tab Bar, <strong>(C)</strong> Icon Bar, <strong>(D)</strong> Side Panels]]
+[[images/XPM_Overview_marks.png|thumb|right|<strong>Figure 1: </strong>Xyna Process Modeller<br/><strong>(A)</strong> Modeling Area, <strong>(B)</strong> Tab Bar, <strong>(C)</strong> Icon Bar, <strong>(D)</strong> Side Panels]]
 
 With the [[Xyna Process Modeller]], you are able to model all kinds of XMOM Objects. Opening the Xyna Process Modeller provides an empty Workflow to get started. For more details on how to create Workflows, see [[Workflow#Create a Workflow|Create a Workflow]].
 
@@ -21,7 +21,7 @@ It is also possible to copy and paste objects via <kbd>Ctrl+C</kbd> and <kbd>Ctr
 Most of the Modeling Blocks provide a labeling area, where the user is invited to change the given label to a functional and user-friendly description of the used Modeling Block: Double click on the label to modify it. To finalize the editing press <kbd>Enter</kbd> or click outside the text input field.
 
 ===Detail Level===
-[[File:View_Options_menu.png|thumb|<strong>Show/Hide details in modelling view]]
+[[images/View_Options_menu.png|thumb|<strong>Show/Hide details in modelling view]]
 You can show full paths of objects by toggling ''Show/Hide Paths inside Workflow'' in the [[Context Menu|context menu]] on the top right of the Workflow label.
 
 ===Undo and Redo===

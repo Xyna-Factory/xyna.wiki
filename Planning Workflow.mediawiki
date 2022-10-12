@@ -23,7 +23,7 @@ The Planning Destination can be set via this [[CLI]]-Command:
 |}
 
 Alternatively, you can set the Planning Workflow in the [[Factory Manager|Xyna Factory Manager]] in the section "Order Types" in the details view of an Order Type:
-[[File:PlanningWorkflow.PNG|thumb|none|500px|<strong>Set Planning Workflow</strong>]]
+[[images/PlanningWorkflow.PNG|thumb|none|500px|<strong>Set Planning Workflow</strong>]]
 
 ==See Also==
 *[[Cleanup|Cleanup]]

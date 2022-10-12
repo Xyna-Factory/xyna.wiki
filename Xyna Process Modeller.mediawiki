@@ -5,7 +5,7 @@ The Xyna Process Modeller is one of the main constituents of the [[Xyna Modeller
 When the Xyna Process Modeller is started, a new empty Workflow is opened by default (cf. [[Workflow#Create a Workflow|how to create a Workflow]]).
 
 ==Structure==
-[[File:XPM_Overview_marks.png|thumb|right|<strong>(A)</strong> Modeling Area, <strong>(B)</strong> Tab Bar, <strong>(C)</strong> [[Icon Bar]], <strong>(D)</strong> Side Panels]]
+[[images/XPM_Overview_marks.png|thumb|right|<strong>(A)</strong> Modeling Area, <strong>(B)</strong> Tab Bar, <strong>(C)</strong> [[Icon Bar]], <strong>(D)</strong> Side Panels]]
 ===Modeling Area===
 The modeling area is the center of all modeling action in which every XMOM Object can be changed as a separate modeling document. Documents can be created by using the ''New Document'' icon in the left [[Icon Bar|icon bar]] (see [[Xyna Process Modeller#Icon Bar|below]]) or by opening an existing XMOM Object, e.g. via [[Factory Navigation]] (see [[Xyna Process Modeller#Side Panels|below]]). The possibilities of modeling are described in the [[Modeling|Modeling article]], while the following articles describe how to create different kinds of XMOM Objects:
 *[[Workflow#Create a Workflow|Workflows]]

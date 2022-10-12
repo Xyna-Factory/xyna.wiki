@@ -12,7 +12,7 @@ As the graphical modeling is focused on subject-matter knowledge, it is also pos
 Modeling technical Exception Types, which can be thrown by Services, takes place analogously to [[Data Type#Create a Data Type|modeling Data Types]].
 
 ===Create an Empty Exception Type===
-Open a new Exception Type via the ''New Document'' symbol [[File:Toolbar_Icon_New.svg|24px|Create new]] in the left [[Exception Type Icon Bar|icon bar]].
+Open a new Exception Type via the ''New Document'' symbol [[images/Toolbar_Icon_New.svg|24px|Create new]] in the left [[Exception Type Icon Bar|icon bar]].
 
 ===Change the Base Type===
 By default, Exception Types always extend the Exception Type ''core.exception.XynaExceptionBase''.

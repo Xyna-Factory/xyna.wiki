@@ -1,8 +1,8 @@
-[[File:ModelingBlock_QueryStorable_Details.png|thumbnail|right|309px|<strong>Figure 1: </strong> Query Storable]]
+[[images/ModelingBlock_QueryStorable_Details.png|thumbnail|right|309px|<strong>Figure 1: </strong> Query Storable]]
 The ''Query Storable'' object is a [[Modeling Blocks|Modeling Block]] to retrieve [[Storable]] instances. Dragging a Query Storable into a [[Workflow]] you can configure it to query [[Data Type]] instances inheriting from ''xnwh.persistence.Storable''. The query's result can be narrowed down by additional filter criteria or formated by additional sort criteria.
 
 ===Add a Query to the Workflow===
-To insert a Query Storable into a Workflow, drag the ''Query Storable'' symbol [[File:Toolbar_Icon_QueryStorable.svg|24px|Insert Query Storable|link=]] out of the [[Workflow Icon Bar|icon bar]].
+To insert a Query Storable into a Workflow, drag the ''Query Storable'' symbol [[images/Toolbar_Icon_QueryStorable.svg|24px|Insert Query Storable|link=]] out of the [[Workflow Icon Bar|icon bar]].
 
 ===Output of a Query===
 The [[Parameter|Output Parameter]] of the Query Storable specifies the Data Type of the instances to be queried. You can drag all kinds of Data Types onto the Output Parameter, as long as they inherit from ''xnwh.persistence.Storable''. To remove a set Storable Data Type, just click onto ''Remove Dynamic Type'' in its [[Context Menu]]. Without a specialization, all instances of the general Data Type ''xnwh.persistence.Storable'' are queried.

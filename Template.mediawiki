@@ -1,4 +1,4 @@
-[[File:ModelingBlock_Template.png|thumbnail|right|400px|<strong>Figure 1: </strong> Template]]
+[[images/ModelingBlock_Template.png|thumbnail|right|400px|<strong>Figure 1: </strong> Template]]
 
 To create documents with a mixture of text and configuration parameters, the [[Xyna Process Modeller]] provides ''Templates''. Templates are [[Modeling Blocks]] that can be dragged into a [[Workflow]]. These may be filled with arbitrary text. Additionally [[Data Type|Data Types]] can be dragged into the Template text area to serve as wildcards for specific values during runtime. The Data Type usage can be extended by calculations and function calls via [[Formula Modeling]].
 
@@ -7,11 +7,11 @@ Templates define the content of a Template-based text document. Consecutive Temp
 Templates can also be used in [[Subworkflow|Subworkflows]], as long as the calling Workflow contains a Begin Document.
 
 ===Add a Template to a Workflow===
-To insert a Template into a Workflow, drag the ''Template'' symbol [[File:Toolbar_Icon_InsertTemplate.svg|24px|Insert Template|link=]] out of the [[Workflow Icon Bar|icon bar]]. Now start writing plain text. Drag [[Parameter|parameters]] from above this Template into the text. At runtime, their values will be inserted at that position.
+To insert a Template into a Workflow, drag the ''Template'' symbol [[images/Toolbar_Icon_InsertTemplate.svg|24px|Insert Template|link=]] out of the [[Workflow Icon Bar|icon bar]]. Now start writing plain text. Drag [[Parameter|parameters]] from above this Template into the text. At runtime, their values will be inserted at that position.
 
 Each parameter inside of the text has to have a simple type, e.g. <code>String</code> or <code>Integer</code>. If there is a parameter with a complex Data Type, choose one of its [[Member Variable|Member Variables]] having a simple type by using the techniques of [[Formula Modeling]]. Via Formula Modeling the term can be enhanced by additional calculations and function calls.
 
-[[File:ModelingBlock_Template_Example.png|thumbnail|right|300px|<strong>Figure 2: </strong>Creating a JSON message]]
+[[images/ModelingBlock_Template_Example.png|thumbnail|right|300px|<strong>Figure 2: </strong>Creating a JSON message]]
 
 ===Example===
 Templates can be used for a lot of use cases, e.g. building XMLs, HTML pages, JSON requests/responses, or any sort of configuration data. Figure 2 displays an example for creating a JSON message.

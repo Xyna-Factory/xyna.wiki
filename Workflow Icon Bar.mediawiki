@@ -3,73 +3,73 @@ The Workflow icon bar is the [[Xyna Process Modeller|Xyna Process Modeller's]] s
 {| class="wikitable"
 ! Icon !! Action !! Keyboard Shortcut !! Description
 |-
-| [[File:Toolbar_Icon_New.svg|center|32px|Create new|link=]] || ''New ...'' ||
+| [[images/Toolbar_Icon_New.svg|center|32px|Create new|link=]] || ''New ...'' ||
 | Opens a menu to create new [[XMOM Object|XMOM Objects]] (e.g. [[Workflow]], [[Data Type]], [[Coded Service]])
 |-
-| [[File:Toolbar_Icon_Save.svg|center|32px|Save Workflow|link=]] || ''Save'' || <kbd>Ctrl+Shift+S</kbd>
+| [[images/Toolbar_Icon_Save.svg|center|32px|Save Workflow|link=]] || ''Save'' || <kbd>Ctrl+Shift+S</kbd>
 | Saves the currently opened Workflow (without deploying it)
 |-
-| [[File:Toolbar_Icon_Save.svg|center|32px|Save Workflow|link=]] || ''Save As...'' || <kbd>Ctrl+Shift+S</kbd>
+| [[images/Toolbar_Icon_Save.svg|center|32px|Save Workflow|link=]] || ''Save As...'' || <kbd>Ctrl+Shift+S</kbd>
 | Opens a menu to save the currently opened Workflow under a new name
 |-
-| [[File:Toolbar_Icon_Deploy.svg|center|32px|Deploy|link=]] || ''Deploy'' || <kbd>Ctrl+Shift+D</kbd>
+| [[images/Toolbar_Icon_Deploy.svg|center|32px|Deploy|link=]] || ''Deploy'' || <kbd>Ctrl+Shift+D</kbd>
 | [[Deployment|Deploys]] the currently opened Workflow
 |-
-| [[File:Toolbar_Icon_Print.svg|center|32px|Print|link=]] || ''Print...'' ||
+| [[images/Toolbar_Icon_Print.svg|center|32px|Print|link=]] || ''Print...'' ||
 | Shows the Workflow in printable mode ('''Hint: Not supported, yet''')
 |-
-| [[File:Toolbar_Icon_InsertPrototypeService.svg|center|32px|Insert Prototype Service|link=]] || ''Service'' ||
+| [[images/Toolbar_Icon_InsertPrototypeService.svg|center|32px|Insert Prototype Service|link=]] || ''Service'' ||
 | Inserts a [[Prototype Service]]
 |-
-| [[File:Toolbar_Icon_InsertPrototypeDataType.svg|center|32px|Insert Prototype Data Type|link=]] || ''Parameter'' ||
+| [[images/Toolbar_Icon_InsertPrototypeDataType.svg|center|32px|Insert Prototype Data Type|link=]] || ''Parameter'' ||
 | Inserts a [[Prototype Data Type]]
 |-
-| [[File:Toolbar_Icon_InsertChoice.svg|center|32px|Insert Type Choice|link=]] || ''Type Choice'' ||
+| [[images/Toolbar_Icon_InsertChoice.svg|center|32px|Insert Type Choice|link=]] || ''Type Choice'' ||
 | Inserts a [[Type Choice]] control structure to distinguish between the characteristics (all subtypes) of a Data Type
 |-
-| [[File:Toolbar_Icon_InsertConditionalChoice.svg|center|32px|Insert Conditional Choice|link=]] || ''Conditional Choice'' || 
+| [[images/Toolbar_Icon_InsertConditionalChoice.svg|center|32px|Insert Conditional Choice|link=]] || ''Conditional Choice'' || 
 | Inserts a [[Conditional Choice]] to model different processes depending on a boolean condition
 |-
-| [[File:Toolbar_Icon_InsertConditionalBranching.svg|center|32px|Insert Conditional Branching|link=]] || ''Conditional Branching'' ||
+| [[images/Toolbar_Icon_InsertConditionalBranching.svg|center|32px|Insert Conditional Branching|link=]] || ''Conditional Branching'' ||
 | Inserts a [[Conditional Branching]] to model different processes depending on a complex condition with more than two result types
 |-
-| [[File:Toolbar_Icon_InsertWait.svg|center|32px|Insert Wait|link=]] || ''Wait'' ||
+| [[images/Toolbar_Icon_InsertWait.svg|center|32px|Insert Wait|link=]] || ''Wait'' ||
 | Inserts a [[Wait]] to model a latency during the Workflow execution
 |-
-| [[File:Toolbar_Icon_InsertAwait.svg|center|32px|Insert Await|link=]] || ''Await'' ||
+| [[images/Toolbar_Icon_InsertAwait.svg|center|32px|Insert Await|link=]] || ''Await'' ||
 | Inserts an [[Await]] to link the execution of the further process with the notification of another Workflow
 |-
-| [[File:Toolbar_Icon_InsertNotify.svg|center|32px|Insert Notify|link=]] || ''Notify'' ||
+| [[images/Toolbar_Icon_InsertNotify.svg|center|32px|Insert Notify|link=]] || ''Notify'' ||
 | Inserts a [[Notify]] to notify corresponding Awaits
 |-
-| [[File:Toolbar_Icon_ManualInteraction.svg|center|32px|Insert Manual Interaction|link=]] || ''Manual Interaction'' ||
+| [[images/Toolbar_Icon_ManualInteraction.svg|center|32px|Insert Manual Interaction|link=]] || ''Manual Interaction'' ||
 | Inserts a [[Manual Interaction]] to pause the further execution of the process until this [[Process Step]] has been executed manually
 |-
-| [[File:Toolbar_Icon_InsertThrow.svg|center|32px|Insert Throw|link=]] || ''Throw'' ||
+| [[images/Toolbar_Icon_InsertThrow.svg|center|32px|Insert Throw|link=]] || ''Throw'' ||
 |  Drag an Exception Type into the Workflow to create a [[Throw]] step.
 |-
-| [[File:Toolbar_Icon_InsertRetry.svg|center|32px|Insert Retry|link=]] || ''Retry'' ||
+| [[images/Toolbar_Icon_InsertRetry.svg|center|32px|Insert Retry|link=]] || ''Retry'' ||
 | Inserts a [[Retry]] to the [[Catch|Catch area]] of a [[Service]] to repeat its execution in case of an error
 |-
-| [[File:Toolbar_Icon_InsertTemplate.svg|center|32px|Insert Template|link=]] || ''Template'' ||
+| [[images/Toolbar_Icon_InsertTemplate.svg|center|32px|Insert Template|link=]] || ''Template'' ||
 | Inserts a [[Template]] to define the content of a modeled Template-based text document
 |-
-| [[File:Toolbar_Icon_BeginDocument.svg|center|32px|Begin Document|link=]] || ''Begin Document'' ||
+| [[images/Toolbar_Icon_BeginDocument.svg|center|32px|Begin Document|link=]] || ''Begin Document'' ||
 | Inserts a [[Begin Document]] to indicate the beginning of a Template-based text document
 |-
-| [[File:Toolbar_Icon_RetrieveDocument.svg|center|32px|Retrieve Document|link=]] || ''Retrieve Document'' ||
+| [[images/Toolbar_Icon_RetrieveDocument.svg|center|32px|Retrieve Document|link=]] || ''Retrieve Document'' ||
 | Inserts a [[Retrieve Document]] to retrieve the current text document
 |-
-| [[File:Toolbar_Icon_EndDocument.svg|center|32px|End Document|link=]] || ''End Document'' ||
+| [[images/Toolbar_Icon_EndDocument.svg|center|32px|End Document|link=]] || ''End Document'' ||
 | Inserts an [[End Document]] to indicate the end of a Template-based text document
 |-
-| [[File:Toolbar_Icon_QueryStorable.svg|center|32px|Query Storable|link=]] || ''Query Storable'' || 
+| [[images/Toolbar_Icon_QueryStorable.svg|center|32px|Query Storable|link=]] || ''Query Storable'' || 
 | Inserts a [[Query Storable]] to retrieve [[Storable]] instances from [[Xyna Factory]]
 |-
-| [[File:Toolbar_Icon_StoreStorable.svg|center|32px|Store Storable|link=]] || ''Store Storable'' || 
+| [[images/Toolbar_Icon_StoreStorable.svg|center|32px|Store Storable|link=]] || ''Store Storable'' || 
 | Inserts a [[Store Storable]] to store a [[Storable]] instance on the Xyna Factory
 |-
-| [[File:Toolbar_Icon_DeleteStorable.svg|center|32px|Delete Storable|link=]] || ''Delete Storable'' || 
+| [[images/Toolbar_Icon_DeleteStorable.svg|center|32px|Delete Storable|link=]] || ''Delete Storable'' || 
 | Inserts a [[Delete Storable]] to delete a [[Storable]] instance on the Xyna Factory
 |}
 

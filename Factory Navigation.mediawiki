@@ -1,4 +1,4 @@
-[[File:Panel_FactoryNavigation_marks.svg|thumbnail|right|314px|<strong>Figure 1 <br>(A)</strong> Select Runtime Context, <strong>(B)</strong> Image of Xyna Factory, <strong>(C)</strong> Filter, <strong>(D)</strong> Directory, <strong>(E)</strong> List of XMOM Objects]]
+[[images/Panel_FactoryNavigation_marks.svg|thumbnail|right|314px|<strong>Figure 1 <br>(A)</strong> Select Runtime Context, <strong>(B)</strong> Image of Xyna Factory, <strong>(C)</strong> Filter, <strong>(D)</strong> Directory, <strong>(E)</strong> List of XMOM Objects]]
 
 ''Factory Navigation'' is part of the [[Xyna Process Modeller]] and provides access to all [[XMOM Object|XMOM Objects]] inside a certain [[XMOM]] (later on identified with a certain [[Runtime Context]]). It is possible to list the XMOM Objects inside the current [[Workspace]] or switch the view to any other [[Runtime Context]]. The XMOM Objects are organized in [[Department|Departments]], [[Section|Sections]] and [[Function Group|Function Groups]], which can be browsed via a hierarchical directory.
 
@@ -17,10 +17,10 @@ There are more interaction possibilities via [[Context Menu|context menu]] (cf. 
 *''Move/Rename'': Refactors the name of the selected XMOM Object.
 *''Delete from XMOM'': Deletes the selected XMOM Object from the current Workspace.
 
-[[File:XPM_List_ContextMenu.png|thumbnail|125px|<strong>Figure 3</strong><br>Context menu]]
+[[images/XPM_List_ContextMenu.png|thumbnail|125px|<strong>Figure 3</strong><br>Context menu]]
 
 ===Foreign Runtime Contexts===
-If the active Workspace [[Requirement|requires]] other Runtime Contexts and there exist XMOM Objects in the list that originate from those required Runtime Contexts, they are showing a ''lock'' icon [[File:Icon_Lock.svg|16px]] on them and are write-protected in the scope of the active Workspace. If the selected Runtime Context (by drop-down menu) is not the active Workspace, all XMOM Object inside the list are showing this icon and are write-protected.
+If the active Workspace [[Requirement|requires]] other Runtime Contexts and there exist XMOM Objects in the list that originate from those required Runtime Contexts, they are showing a ''lock'' icon [[images/Icon_Lock.svg|16px]] on them and are write-protected in the scope of the active Workspace. If the selected Runtime Context (by drop-down menu) is not the active Workspace, all XMOM Object inside the list are showing this icon and are write-protected.
 
 ===Conflicts===
 When looking at a certain Runtime Context and its hierarchy of required Runtime Contexts, a ''conflict'' is a situation in which an XMOM Objects originates from more than one of those Runtime Contexts. These conflicting objects are marked red inside the list of XMOM Objects.

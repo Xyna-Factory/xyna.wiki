@@ -1,5 +1,5 @@
 {| class="wikitable" style="margin-left: auto; margin-right: 0px;"
-|Main page: [[File:FirstStepsIcon.svg|text-bottom|20px]] [[First Steps]]
+|Main page: [[images/FirstStepsIcon.svg|text-bottom|20px]] [[First Steps]]
 |}
 Here we will learn a bit about how to debug [[Workflow|Workflows]] using both the [[Xyna Process Modeller]] and the [[Xyna Process Monitor]].
 
@@ -22,31 +22,31 @@ Let's see how to debug our Workflow.
 
 Click on the "Launch and wait" button.  You can see in the results that the input "Car" values were returned, but it should have been a null "Car" Data Type.
 
-|[[File:FirstSteps-WorkflowLauncherWrongReturnValues.PNG|thumb]]
+|[[images/FirstSteps-WorkflowLauncherWrongReturnValues.PNG|thumb]]
 |-
 |In order to see what happened as our Workflow ran, we can click on the Order ID which takes us into the Process Monitor application with the Workflow we just ran open for inspection.
 
 Here we see our Workflow similar to what we see in the modeler.  The paths that the Workflow took for this execution are dark and where it did not go is greyed out.  So we can see that the Workflow did indeed go through the step where we set "Car" to null.
 
-|[[File:FirstSteps-ProcessMonitorOrderWorkflow.PNG|thumb]]
+|[[images/FirstSteps-ProcessMonitorOrderWorkflow.PNG|thumb]]
 |-
 |So why wasn't our returned "Car" null?  To find out what an output data object is taken from, we can click on it.  This shows us the connection link for the output came directly from the input and not from the Mapping where we set a "Car" to null. Here's why...
 
 Each Mapping, Service, or Sub-Workflow has input and output data objects.  The output is not directly linked to any previous input.  To allow our Workflow to return either the input "Car" or the null "Car", we need to change the "Store new car" output from Storable to "Car" so that both the true and the false branches of the Conditional Choice have a "Car" at the bottom. Then we can return this bottom "Car" - thus picking up the end result of whichever branch the execution took.
-|[[File:FirstSteps-ProcessMonitorCarOutputLink.PNG|thumb]]
+|[[images/FirstSteps-ProcessMonitorCarOutputLink.PNG|thumb]]
 |-
 |To do this return to the Process Modeller. Then simply drag a "Car" Data Type onto the input and output Storables. This is possible because Storable is the base type of "Car".
 
 Notice that there is now a "Car" data object at the bottom of our main Conditional Choice.  This means that no matter which path the Workflow takes, the end result will have a "Car" which we can return.
-|[[File:FirstSteps-NewPassthroughMapping.PNG|thumb]]
+|[[images/FirstSteps-NewPassthroughMapping.PNG|thumb]]
 |-
 |
-|[[File:FirstSteps-DrawLineCarToCar.PNG|thumb]]
-[[File:FirstSteps-FlatCarToCar.PNG|thumb]]
+|[[images/FirstSteps-DrawLineCarToCar.PNG|thumb]]
+[[images/FirstSteps-FlatCarToCar.PNG|thumb]]
 |-
 |Note that our whole Workflow output "Car" is now yellow.  This is because there are now two choices for where this output comes from: either direct from the input "Car" or from the "Car" at the bottom of the main Conditional Choice.
 
-Also note that in the right sidebar, there is now a red dot at the issues [[File:Sidebar_Icon_Issues.svg|24px|link=]] button. The number in the red dot tells us how many things in our Workflow need to be fixed or resolved before we can deploy the Workflow.
+Also note that in the right sidebar, there is now a red dot at the issues [[images/Sidebar_Icon_Issues.svg|24px|link=]] button. The number in the red dot tells us how many things in our Workflow need to be fixed or resolved before we can deploy the Workflow.
 
 We already know that we need to link our output "Car" data object to the correct "Car" at the bottom of the main Conditional Choice. Click on it to link it there.  Notice that the red dot is no longer there since there are no more problems.
 
@@ -54,17 +54,17 @@ Click on the save and then deploy buttons in the left sidebar.
 
 Our Workflow is now fixed and ready for testing.  Click on "Test Workflow" in the context menu, type in some values but leave one of Make, Model, or VIN blank or undefined.  Click on "Launch and wait" to test execute the Workflow.
 
-|[[File:FirstSteps-AddNewCarWorkflowFixed.PNG|thumb]]
+|[[images/FirstSteps-AddNewCarWorkflowFixed.PNG|thumb]]
 |-
 |Looking at the results of our execution, we find no output. We can use the Process Monitor to try to figure out where or why.
 
 Click on the Order ID to switch us into the Process Monitor application with this Workflow as it was just executed. 
-|[[File:FirstSteps-NullPointerException.PNG|thumb]]
+|[[images/FirstSteps-NullPointerException.PNG|thumb]]
 |-
 |By looking at the Workflow, we see that the false branch was taken and the "Set Car to null" Mapping was executed.
 
 If we click on the bottom of the whole Workflow, we can see that it has input values, but it's output values are missing.  We can guess that trying to return a null "Car" is causing a problem.  So we can not return a null "Car" as originally planned.
-|[[File:FirstSteps-MonitorNullException.PNG|thumb]]
+|[[images/FirstSteps-MonitorNullException.PNG|thumb]]
 |-
 |After talking to the front-end developer, we decided to return a null or blank "Car.Model" member variable instead.  This will allow us to communicate this "missing data" error to the caller.
 
@@ -73,11 +73,11 @@ Our fixed mapping in the false branch should now look like this.
 Don't forget to change the Workflow documentation at the top of the Workflow to document this minor design change.
 
 Now we can test our Workflow with various input values to make sure all logic possibilities are tested. When all tests are successful, we can hand over the Workflow to the front-end for integration and further testing.
-|[[File:FirstSteps-FixedCarModelNull.PNG|thumb]]
+|[[images/FirstSteps-FixedCarModelNull.PNG|thumb]]
 |}
 
 This marks the end of the '''First Steps''' set of tutorial pages.
 
 {| class="wikitable" style="margin-left: 0px; margin-right: auto;"
-|Main page: [[File:FirstStepsIcon.svg|text-bottom|20px]] '''[[First Steps]]'''
+|Main page: [[images/FirstStepsIcon.svg|text-bottom|20px]] '''[[First Steps]]'''
 |}

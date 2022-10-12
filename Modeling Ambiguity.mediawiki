@@ -1,9 +1,9 @@
-[[File:Autosnapping_ambiguity.png|thumb|right|<strong>Figure 1: </strong>Parameter with unsolved ambiguity]]
-[[File:Autosnapping_ambiguitySolved.png|thumb|right|<strong>Figure 2: </strong>Parameter with solved ambiguity]]
-A ''modeling ambiguity'' occurs during the [[Modeling|modeling]] of a [[Workflow]], whenever there is more than one possible source [[Parameter]] available to connect to an [[Parameter|Input Parameter]] of a [[Modeling Blocks|Modeling Block]]. This is a common situation, which causes the parameter to be marked by a yellow dot and an [[Issues|issue]] to be displayed in the [[Workflow Icon Bar|icon bar]] [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]].
+[[images/Autosnapping_ambiguity.png|thumb|right|<strong>Figure 1: </strong>Parameter with unsolved ambiguity]]
+[[images/Autosnapping_ambiguitySolved.png|thumb|right|<strong>Figure 2: </strong>Parameter with solved ambiguity]]
+A ''modeling ambiguity'' occurs during the [[Modeling|modeling]] of a [[Workflow]], whenever there is more than one possible source [[Parameter]] available to connect to an [[Parameter|Input Parameter]] of a [[Modeling Blocks|Modeling Block]]. This is a common situation, which causes the parameter to be marked by a yellow dot and an [[Issues|issue]] to be displayed in the [[Workflow Icon Bar|icon bar]] [[images/Sidebar_Icon_Issues.svg|24px|Issues|link=]].
 
 ===Resolve an Ambiguity===
-To resolve an ambiguity, select the Parameter with the ambiguity [[File:XMOMObject_Parameter_Ambiguity.svg|90px|Parameter with ambiguity|link=]] to display all possible connections (cf. fig. 1). Click on the desired connection and press the shown ''add'' button [[File:Ambiguity_Solve.svg|24px|Solve ambiguity]] to connect the Parameter with the source Parameter the connection line is pointing to. To revise the decision, select the Parameter, the connection line and then press the ''remove'' button [[File:Ambiguity_Unsolve.svg|24px|Unsolve ambiguity]] (cf. fig. 2).
+To resolve an ambiguity, select the Parameter with the ambiguity [[images/XMOMObject_Parameter_Ambiguity.svg|90px|Parameter with ambiguity|link=]] to display all possible connections (cf. fig. 1). Click on the desired connection and press the shown ''add'' button [[images/Ambiguity_Solve.svg|24px|Solve ambiguity]] to connect the Parameter with the source Parameter the connection line is pointing to. To revise the decision, select the Parameter, the connection line and then press the ''remove'' button [[images/Ambiguity_Unsolve.svg|24px|Unsolve ambiguity]] (cf. fig. 2).
 
 ==See Also==
 *[[Modeling]]

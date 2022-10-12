@@ -1,6 +1,6 @@
-[[File:Panel_Details.png|thumbnail|right|314px|Details Panel]]
+[[images/Panel_Details.png|thumbnail|right|314px|Details Panel]]
 
-The ''Detail View'' provides detailed information about the active document inside the [[Xyna Process Modeller]]. To show the Detail View, click on the ''Details'' icon on the right icon bar [[File:Sidebar_Icon_Details.svg|24px|Details|link=]] or select ''Show Details'' in an [[XMOM Object|XMOM Object's]] [[Context Menu|context menu]].
+The ''Detail View'' provides detailed information about the active document inside the [[Xyna Process Modeller]]. To show the Detail View, click on the ''Details'' icon on the right icon bar [[images/Sidebar_Icon_Details.svg|24px|Details|link=]] or select ''Show Details'' in an [[XMOM Object|XMOM Object's]] [[Context Menu|context menu]].
 
 Following information can be provided according to the XMOM Object corresponding to the active document:
 *''Name'': Name-part of the fully qualified name

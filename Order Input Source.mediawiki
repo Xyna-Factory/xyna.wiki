@@ -16,14 +16,14 @@ Hint: Order Input Sources provide an easy way to load test a Workflow by using F
 
 ==Types of Usage==
 ===Inside a Workflow===
-[[File:Order Input Source 1.PNG|thumb|right|<strong>Figure 1: </strong> Comparison of a Subworkflow using an Order Input Source (up) and standard XMOM Object Input (down).]]
+[[images/Order Input Source 1.PNG|thumb|right|<strong>Figure 1: </strong> Comparison of a Subworkflow using an Order Input Source (up) and standard XMOM Object Input (down).]]
 Configure a [[Subworkflow]] step inside a [[Workflow]] to use a matching Order Input Source instead of linking the [[Input Parameter|Input Parameters]] with other Parameters:
 * Select "Show/Hide Order Input Source Area" in the options menu of the Subworkflow step (three vertical dots).
 * Select the appropriate Order Input Source in the drop down menu.
 
 ===In the Xyna Factory Manager===
 
-[[File:Order Input Source 3.PNG|thumb|right|<strong>Figure 3: </strong> Order Input Source in the Factory Manager.]]
+[[images/Order Input Source 3.PNG|thumb|right|<strong>Figure 3: </strong> Order Input Source in the Factory Manager.]]
 The ''Order Input Sources'' section of the [[Xyna Factory Manager]] allows to use an existing Order Input Source. Here it is also possible to start a [[Frequency-Controlled Task]].
 
 ==See Also==

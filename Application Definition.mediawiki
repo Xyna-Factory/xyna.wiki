@@ -18,7 +18,7 @@ An Application Definition may contain objects of the following types:
 The content of an Application is evaluated at the time it is created. All objects that are part of the Application Definition as well as all their dependent objects are then included. Thus the content of the Application Definition is called partially explicit and partially implicit (cf. fig. 1).
 Typically the only explicit content needed for an Application Definition are its Root Workflows or its Root Order Types.
 
-[[File:ApplicationDefinition_Content.png|thumb|center|700px|<strong>Figure 1: </strong> Show an Application Definition's details (left panel) and change its content (right panel)]]
+[[images/ApplicationDefinition_Content.png|thumb|center|700px|<strong>Figure 1: </strong> Show an Application Definition's details (left panel) and change its content (right panel)]]
 
 ===Life Cycle===
 Applications are created from inside of a Workspace by defining their content via an Application Definition and afterwards building the specific version of an Application. To modify an Application, it has first to be copied into a Workspace again, which automatically creates a fitting Application Definition.

@@ -1,4 +1,4 @@
-[[File:OrderOverview.png|thumb|right|<strong>Firgure 1:</strong> Order Overview]]
+[[images/OrderOverview.png|thumb|right|<strong>Firgure 1:</strong> Order Overview]]
 
 The ''Order Overview'' is a section of the [[Xyna Process Monitor]], which monitors information about running, finished or failed [[Xyna Order|Xyna Orders]]. Depending on the [[Monitoring Level]] configuration, the Order Overview allows for the detailed analysis up to a per-[[Workflow]]-step-level [[Audit]].
 

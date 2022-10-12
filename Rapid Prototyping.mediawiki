@@ -1,6 +1,6 @@
-[[File:RapidPrototyping_Workflow.png|thumb|right|<strong>Figure 1: </strong>Workflow with Prototype Services and Prototype Data Types]]
-[[File:RapidPrototyping_ConvertService.png|thumb|right|<strong>Figure 2: </strong>Convert Prototype Services into Workflow]]
-[[File:RapidPrototyping_ConvertDataType.png|thumb|right|<strong>Figure 3: </strong>Convert Prototype Data Type into concrete Data Type]]
+[[images/RapidPrototyping_Workflow.png|thumb|right|<strong>Figure 1: </strong>Workflow with Prototype Services and Prototype Data Types]]
+[[images/RapidPrototyping_ConvertService.png|thumb|right|<strong>Figure 2: </strong>Convert Prototype Services into Workflow]]
+[[images/RapidPrototyping_ConvertDataType.png|thumb|right|<strong>Figure 3: </strong>Convert Prototype Data Type into concrete Data Type]]
 
 Rapid Prototyping describes the [[Modeling|modeling]] of a [[Workflow]] using [[Prototype Data Type|Prototype Data Types]] and [[Prototype Service|Prototype Services]] (cf. fig. 1).
 
@@ -14,11 +14,11 @@ Imagine the requirement for a new process that provisions a subscriber. Simplify
 *Activation of the generated configuration
 Since the required [[Service|Services]] and [[Data Type|Data Types]] don't exist, it is a good idea to start using Rapid Prototyping. To do so, proceed as follows:
 *Name the Workflow with a functional and user-friendly label, e.g. "Create Subscriber"
-*Use the icon representing the Prototype Service [[File:Toolbar_Icon_InsertPrototypeService.svg|24px|Insert Prototype Service|link=]] in the [[Workflow Icon Bar|icon bar]] and drag it into the [[Xyna Process Modeller#Modeling Area|modeling area]]. Once part of the Workflow, the new Prototype Service has to be given a meaningful ''Label''. In the regarded example, the Services ''Generate Subscriber Configurations'' and ''Activate Configuration'' are created.
-*Drag the ''Data Type'' symbol [[File:Toolbar_Icon_InsertPrototypeDataType.svg|24px|Insert Prototype Data Type|link=]]  into the Input or Output Parameter area of a Prototype Service to add Input and Output Parameters and also set their labels.
-*Save the Workflow [[File:Toolbar_Icon_Save.svg|24px|Save Workflow|link=]]. Remark that the Workflow can merely be saved and cannot be deployed, as it is not executable because of Prototype Services or Prototype Data Types.
+*Use the icon representing the Prototype Service [[images/Toolbar_Icon_InsertPrototypeService.svg|24px|Insert Prototype Service|link=]] in the [[Workflow Icon Bar|icon bar]] and drag it into the [[Xyna Process Modeller#Modeling Area|modeling area]]. Once part of the Workflow, the new Prototype Service has to be given a meaningful ''Label''. In the regarded example, the Services ''Generate Subscriber Configurations'' and ''Activate Configuration'' are created.
+*Drag the ''Data Type'' symbol [[images/Toolbar_Icon_InsertPrototypeDataType.svg|24px|Insert Prototype Data Type|link=]]  into the Input or Output Parameter area of a Prototype Service to add Input and Output Parameters and also set their labels.
+*Save the Workflow [[images/Toolbar_Icon_Save.svg|24px|Save Workflow|link=]]. Remark that the Workflow can merely be saved and cannot be deployed, as it is not executable because of Prototype Services or Prototype Data Types.
 *The next step is to convert all Prototypes into concrete objects to make the Workflow executable (see [[Prototype Data Type#Convert into Data Type|Convert Prototype Data Type]] and [[Prototype Service#Convert into a Workflow or Coded Service|Convert Prototype Service]]).
-*If there are no Prototypes left inside of the Workflow (and no other [[Issues|issues]] occurred), [[Deployment|deploy]] the Workflow [[File:Toolbar_Icon_Deploy.svg|24px|Deploy|link=]].
+*If there are no Prototypes left inside of the Workflow (and no other [[Issues|issues]] occurred), [[Deployment|deploy]] the Workflow [[images/Toolbar_Icon_Deploy.svg|24px|Deploy|link=]].
 
 ==See Also==
 *[[Prototype Data Type#Convert into a Data Type|How to convert a Prototype Data Type into a concrete Data Type]]

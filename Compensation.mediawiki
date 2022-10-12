@@ -1,8 +1,8 @@
-[[File:ControlStructure_Compensation.png|thumbnail|right|283px|<strong>Figure 1</strong>: Compensation Area of ''SFTP Upload'' Service call containing a single Process Step.]]
+[[images/ControlStructure_Compensation.png|thumbnail|right|283px|<strong>Figure 1</strong>: Compensation Area of ''SFTP Upload'' Service call containing a single Process Step.]]
 ''Compensation'' is the process of executing the [[Process Step|Process Steps]] defined in Compensation areas in [[Workflow|Workflows]]. Compensation areas can be modeled for all [[Service]] invocations and may contain arbitrary [[Modeling Blocks]]. The Compensation process is initiated whenever a Workflow fails. All Process Steps that executed successfully previously to the failed Step(s) are then compensated in opposite order of their previous execution. That means the order in which the Compensation areas are executed is exactly opposite to the order of normal execution. The Process Steps inside of each Compensation area are executed in normal order.
 
 ==Modeling==
-*Open the block via the corresponding ''Compensation'' symbol [[File:Icon_Compensation.svg|24px|link=]]. Prior to [[Modeling|modeling]] the required Compensation, the block has to be activated by clicking the ''Override internal Compensation'' or ''Enable Compensation'' field, respectively. 
+*Open the block via the corresponding ''Compensation'' symbol [[images/Icon_Compensation.svg|24px|link=]]. Prior to [[Modeling|modeling]] the required Compensation, the block has to be activated by clicking the ''Override internal Compensation'' or ''Enable Compensation'' field, respectively. 
 *Model the Compensation in the activated block as usual.
 
 Please note: To delete a Compensation, click the respective field ''Override internal Compensation'' or ''Enable Compensation'' again. Thereby the modeled block is also removed completely. Thus, it is not possible to only temporarily deactivate a Compensation. After each new activation, the properties have to be remodeled as well. If you accidentally deleted a Compensation, you have still the option to undo your changes (<kbd>Ctrl+Z</kbd>, cf. [[Modeling#Undo and Redo|Undo and Redo]]).

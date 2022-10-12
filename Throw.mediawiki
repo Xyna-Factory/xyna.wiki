@@ -1,5 +1,5 @@
-[[File:ModelingBlock_Throw.png|thumbnail|right|351px|<strong>Figure 1: </strong> Throw]]
-[[File:ControlStructure_ConditionalChoice.png|thumbnail|right|530px|<strong>Figure 2: </strong> Conditional Choice with Throw inside the false-case]]
+[[images/ModelingBlock_Throw.png|thumbnail|right|351px|<strong>Figure 1: </strong> Throw]]
+[[images/ControlStructure_ConditionalChoice.png|thumbnail|right|530px|<strong>Figure 2: </strong> Conditional Choice with Throw inside the false-case]]
 
 A ''Throw'' is a [[Modeling Blocks|Modeling Block]] that can be used in the [[Xyna Process Modeller]]. It allows throwing an error from within a [[Workflow]]. This may make sense, for instance, if one lane of a [[Conditional Choice]] may not reasonably happen in the current Workflow's context (cf. fig. 2).
 

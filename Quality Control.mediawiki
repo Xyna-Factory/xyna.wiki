@@ -5,7 +5,7 @@ To check the quality of [[Workflow|Workflows]], there is the [[Test Factory]] to
 
 For smaller tests or [[Debugging|debugging]] purposes, there is the [[Workflow Tester]] with the possibility to [[Audit|audit]] the data flow during the Workflow's execution.
 
-To check the quality during [[Modeling|modeling]] a Workflow, the [[Issues|issues counter]] [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]] inside of the [[Workflow Icon Bar|icon bar]] shows if there exist errors like missing [[Input Parameter|Input Parameters]]. As long as there are any issues, the Workflow can only be saved but not be [[Deployment|deployed]].
+To check the quality during [[Modeling|modeling]] a Workflow, the [[Issues|issues counter]] [[images/Sidebar_Icon_Issues.svg|24px|Issues|link=]] inside of the [[Workflow Icon Bar|icon bar]] shows if there exist errors like missing [[Input Parameter|Input Parameters]]. As long as there are any issues, the Workflow can only be saved but not be [[Deployment|deployed]].
 
 Please note: To eliminate frequently done mistakes during modeling, see the [[Modeling Hints]] first.
 

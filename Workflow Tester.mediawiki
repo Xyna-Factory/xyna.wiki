@@ -1,4 +1,4 @@
-[[File:Panel_WorkflowLauncher.png|thumb|right|<strong>Figure 1:</strong> Modal to launch Workflows from<br /><strong>(A)</strong> section to set Input Parameters of the Workflow, <strong>(B)</strong> section to configure the Workflow's execution, <strong>(C)</strong> execution results]]
+[[images/Panel_WorkflowLauncher.png|thumb|right|<strong>Figure 1:</strong> Modal to launch Workflows from<br /><strong>(A)</strong> section to set Input Parameters of the Workflow, <strong>(B)</strong> section to configure the Workflow's execution, <strong>(C)</strong> execution results]]
 
 The ''Workflow Tester'' is used to launch a [[Workflow]].
 

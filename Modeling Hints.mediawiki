@@ -16,7 +16,7 @@ While modeling a process, Workflows can be started manually in order to test the
 In order to implement [[Coded Service|Coded Services]] preliminary for execution in tests, the Code Snippets can be used.
 
 ===Pay Attention to the Notification of Upcoming Problems===
-During Workflow modeling, the notification for upcoming [[Issues|problems]] [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]] can be used to quickly navigate to the affected part.
+During Workflow modeling, the notification for upcoming [[Issues|problems]] [[images/Sidebar_Icon_Issues.svg|24px|Issues|link=]] can be used to quickly navigate to the affected part.
 
 ===Use Keyboard Navigation===
 The Xyna Modeller offers general keyboard navigation. The necessary [[Keyboard Shortcuts|keyboard shortcuts]] are displayed while the mouse is over the corresponding element. In addition, default navigation can be used (copy and paste using <kbd>Ctrl+C</kbd>, <kbd>Ctrl+V</kbd>, navigation using <kbd>Tab</kbd>, <kbd>Arrow Keys</kbd> and <kbd>Return</kbd>, et cetera). The efficiency can be increased by using keyboard navigation in long term development.

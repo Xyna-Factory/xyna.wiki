@@ -10,9 +10,9 @@ There are three [[Modeling Blocks]] to do these operations from out of a [[Workf
 *[[Delete Storable]]
 
 ==Create a Storable==
-[[File:Storable_MemberVariable_Details.png|thumb|right|<strong>Figure 1</strong><br><strong>(A)</strong> ''xnwh.persistence.Storable'' as base type, <strong>(B)</strong> available Storable Roles, <strong>(C)</strong> Show Data Type Details of Storable, <strong>(D)</strong> enable historization]]
+[[images/Storable_MemberVariable_Details.png|thumb|right|<strong>Figure 1</strong><br><strong>(A)</strong> ''xnwh.persistence.Storable'' as base type, <strong>(B)</strong> available Storable Roles, <strong>(C)</strong> Show Data Type Details of Storable, <strong>(D)</strong> enable historization]]
 
-To create a Storable you need a new Data Type by the ''New Document'' symbol [[File:Toolbar_Icon_New.svg|24px|Create new|link=]] in the left [[Data Type Icon Bar|icon bar]]. As mentioned above, declare ''xnwh.persistence.Storable'' as the Base Type of your Data Type to make it a Storable (fig. 1 (A)). 
+To create a Storable you need a new Data Type by the ''New Document'' symbol [[images/Toolbar_Icon_New.svg|24px|Create new|link=]] in the left [[Data Type Icon Bar|icon bar]]. As mentioned above, declare ''xnwh.persistence.Storable'' as the Base Type of your Data Type to make it a Storable (fig. 1 (A)). 
 
 Please note: Extending a Data Type that extends ''xnwh.persistence.Storable'' is not supported.
 

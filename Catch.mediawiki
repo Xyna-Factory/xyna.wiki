@@ -1,7 +1,7 @@
-[[File:ControlStructure_Catch.png|thumbnail|right|391px|<strong>Figure 1</strong>]]
+[[images/ControlStructure_Catch.png|thumbnail|right|391px|<strong>Figure 1</strong>]]
 Both [[Process Step|Workflow Steps]] and the [[Workflow]] itself each provide a modeled ''Catch'' area to [[Error Handling|handle exceptions]] thrown inside the corresponding context.
 
-The Catch area can be opened via the symbol [[File:Icon_Exception.svg|24px|link=]]. It can contain separate lanes for each [[Exception Type]] thrown.
+The Catch area can be opened via the symbol [[images/Icon_Exception.svg|24px|link=]]. It can contain separate lanes for each [[Exception Type]] thrown.
 
 ===Exception and Server Exception===
 Additional to the exceptions thrown explicitly by the [[Service]], the Catch area always includes the two Exception Types ''Exception'' and ''Server Exception'' by default. They designate occurring ''Java Runtime Exceptions'' (Exception) and/or exceptions originating from the [[Xyna Factory]] infrastructure (Server Exception).

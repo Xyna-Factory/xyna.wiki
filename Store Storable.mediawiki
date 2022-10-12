@@ -1,10 +1,10 @@
-[[File:ModelingBlock_StoreStorable.png|thumb|right|<strong>Figure 1: </strong> Store Storable]]
+[[images/ModelingBlock_StoreStorable.png|thumb|right|<strong>Figure 1: </strong> Store Storable]]
 The ''Store Storable'' object is a [[Modeling Blocks|Modeling Block]] to store a [[Storable]] instance. Dragging a Store Storable into a [[Workflow]] you can configure an instance of [[Data Type]] ''xnwh.persistence.Storable'' that shall be stored during the Workflow's execution.
 
 It is also possible to change existing instances.
 
 ===Add a Store to the Workflow===
-To insert a Store object into a Workflow, drag the ''Store Storable'' symbol [[File:Toolbar_Icon_StoreStorable.svg|24px|Insert Store Storable|link=]] out of the [[Workflow Icon Bar|icon bar]].
+To insert a Store object into a Workflow, drag the ''Store Storable'' symbol [[images/Toolbar_Icon_StoreStorable.svg|24px|Insert Store Storable|link=]] out of the [[Workflow Icon Bar|icon bar]].
 
 ===Configure a Store===
 The Store Storable has two [[Input Parameter|Input Parameters]]:

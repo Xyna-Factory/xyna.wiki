@@ -2,7 +2,7 @@ The architecture of Xyna Factory is inspired by the principles of service produc
 
 [[images/XynaFactory_Structure 2.png|100px|THE XYNA FACTORY]]
 <!-- [[images/XynaFactory_Structure 2.svg|center|40px|THE XYNA FACTORY]] -->
-<!-- [[File:XynaFactory_Structure.svg|thumbnail|right|400px|<strong>THE XYNA FACTORY</strong>]] -->
+<!-- [[images/XynaFactory_Structure.svg|thumbnail|right|400px|<strong>THE XYNA FACTORY</strong>]] -->
 
 ===Structure===
 Xyna Factory is organized into a set of [[Department|Departments]] consisting of multiple [[Section|Sections]]. Those Sections in turn are made up of [[Function Group|Function Groups]]. A Department integrates similar functionality that belongs together. Sections and Function Groups provide a hierarchical system to further organize content and functionality. A provisioning Department, for instance, contains [[Workflow|Workflows]] and [[Service|Services]] concerned with service management and configuration creation. Sections group this content into different service types like DSL or IP VPN.

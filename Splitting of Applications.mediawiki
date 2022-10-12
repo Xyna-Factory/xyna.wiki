@@ -12,7 +12,7 @@ In general, a good starting point for splitting an application is to look at
 * Functional components (e.g. protocol implementations)
 
 
-[[File:Splitting_of_Applications.svg|thumbnail|none| 790px | Illustration of the application splitting procedure]]
+[[images/Splitting_of_Applications.svg|thumbnail|none| 790px | Illustration of the application splitting procedure]]
 
 === Splitting procedure ===
 A typical splitting procedure: (c.f. figure 1)

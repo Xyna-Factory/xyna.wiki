@@ -1,5 +1,5 @@
-[[File:ModelingBlock_CodedService.png|thumbnail|right|312px|<strong>Figure 1: </strong> Coded Service]]
-[[File:Modeling_CodedService.png|thumbnail|right|312px|<strong>Figure 2: </strong> Modeling a Coded Service]]
+[[images/ModelingBlock_CodedService.png|thumbnail|right|312px|<strong>Figure 1: </strong> Coded Service]]
+[[images/Modeling_CodedService.png|thumbnail|right|312px|<strong>Figure 2: </strong> Modeling a Coded Service]]
 
 A ''Coded Service'' is an [[XMOM Object]] and can be used as a [[Modeling Blocks|Modeling Block]] of a [[Workflow]]. It is part of a [[Service Group]] and is a [[Java]] implementation of a [[Service]] in contrast to a realization as a [[Workflow]].
 
@@ -34,7 +34,7 @@ Please note: For minimalistic Services or for testing and demonstration purposes
 The check mark at ''Is abortable'' marks a Coded Service as abortable. This means that the [[Create a Service Group#Download a Java Template|downloaded Java Template]] for implementing the Service includes a method to define the behavior of the Service when aborted during runtime.
 
 ===Deploy the Service===
-To store the Coded Service and to make changes taking effect, deploy the Service using the ''Deployment'' symbol [[File:Toolbar_Icon_Deploy.svg|24px|Deploy|link=]] in the left icon bar. The Deployment can only be executed successfully, if the library used in the Code Snippet of the Service was [[Create a Service Group#Upload Libraries|uploaded to the Service Group]].
+To store the Coded Service and to make changes taking effect, deploy the Service using the ''Deployment'' symbol [[images/Toolbar_Icon_Deploy.svg|24px|Deploy|link=]] in the left icon bar. The Deployment can only be executed successfully, if the library used in the Code Snippet of the Service was [[Create a Service Group#Upload Libraries|uploaded to the Service Group]].
 
 Please note: Deploying a single Coded Service actually deploys the whole Service Group, the Coded Service is defined in.
 
@@ -52,7 +52,7 @@ A Coded Service can be renamed from inside the Factory Navigation by using the S
 With this action, all references to the moved object will be adjusted.
 
 ==Remove a Coded Service==
-To remove a Coded Service, you have to open its service group and press the [[File:Button_Delete.svg|24px|Delete|link=]] icon next to it.
+To remove a Coded Service, you have to open its service group and press the [[images/Button_Delete.svg|24px|Delete|link=]] icon next to it.
 
 
 ==See Also==

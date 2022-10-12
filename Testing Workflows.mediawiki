@@ -1,5 +1,5 @@
 {| class="wikitable" style="margin-left: auto; margin-right: 0px;"
-|Main page: [[File:FirstStepsIcon.svg|text-bottom|20px]] [[First Steps]]
+|Main page: [[images/FirstStepsIcon.svg|text-bottom|20px]] [[First Steps]]
 |}
 In this section we will learn the basics about how to test Workflows.  There are a different ways one can test Workflows:
 
@@ -16,17 +16,17 @@ To test our "Add New Car" Workflow, first search for and open the Workflow or cl
 To enter multiple values for the "Options" list, click on the plus icon to the right of it each time you want to add another member to the list.
 
 Do not change the value of the "Unique Identifier" member variable if one exists.  This value is set automatically when the record is first stored in the database.
-|[[File:FirstSteps-WorkflowLauncher.PNG|thumb]]
+|[[images/FirstSteps-WorkflowLauncher.PNG|thumb]]
 |-
 |When you are ready to execute the Workflow, click on the "Launch" or "Launch and wait" button.  The difference between the two start buttons is that the "Launch and wait" shows you the output results of the Workflow execution.  Typically, this is more useful for testing, but if one has a Workflow which runs for a long time then "Launch" will get it started and allow you to continue working in the modeller.
-|[[File:FirstSteps-WorkflowLauncherReadyToRun.PNG|thumb]]
+|[[images/FirstSteps-WorkflowLauncherReadyToRun.PNG|thumb]]
 |-
 |Click "Launch and wait".  Under the start buttons you will now see the internal factory "Order ID" and the output results of the execution.  If there had been an exception, then the error message and a stack backtrace would be shown instead.
 
 Because our Workflow does not allow someone to add a car with a VIN number already in the database, we can see what an exception looks like by clicking the "Launch and wait" button again to try to add the same car a second time.  You will see "Error" with the error message "Car already exists", from the Exception Type we already created, and a following stack backtrace.
 
 The Workflow Tester is described in more detail under [[Workflow Tester]].
-|[[File:FirstSteps-WorkflowLauncherResults.PNG|thumb]]
+|[[images/FirstSteps-WorkflowLauncherResults.PNG|thumb]]
 |}
 
 ====Factory Manager====
@@ -44,7 +44,7 @@ Click on the "Test" button.  This brings up a Workflow Tester window which is li
 Type in some values for a new car and click "Launch and wait".  You can see that it works the same way as in the Xyna Process Modeller.
 
 The Factory Manager is described in more detail under [[Factory Manager]].
-|[[File:FirstSteps-FactoryManagerSearch.PNG|thumb]]
+|[[images/FirstSteps-FactoryManagerSearch.PNG|thumb]]
 |}
 
 ====External Processes====
@@ -58,5 +58,5 @@ More information about external process interfaces can be found under [[Trigger|
 In the next section we will learn how to use the Xyna Process Monitor to debug Workflows.
 |}
 {| class="wikitable" style="margin-left: 0px; margin-right: auto;"
-|Next: [[File:FirstStepsIcon.svg|text-bottom|20px]] '''[[Debugging Workflows]]'''
+|Next: [[images/FirstStepsIcon.svg|text-bottom|20px]] '''[[Debugging Workflows]]'''
 |}

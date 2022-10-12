@@ -1,4 +1,4 @@
-[[File:ModelingBlock_DetachedOperator.png|thumbnail|right|333px|<strong>Figure 1: </strong> Detached firmware upload process]]
+[[images/ModelingBlock_DetachedOperator.png|thumbnail|right|333px|<strong>Figure 1: </strong> Detached firmware upload process]]
 The [[Service Operator]] ''Detached'' can by used during [[Modeling|modeling]] in the [[Xyna Process Modeller]] to specify a [[Service]] to be executed as an independent [[Xyna Order]]: ''Detached Execution''. The consequence is that the [[Workflow]] itself proceeds without waiting for the Service to finish; however, the resulting [[Output Parameter|Output Parameters]] of this Service cannot be used in subsequent [[Process Step|Process Steps]].
 
 Please note: The Detached operator can't be attached to an [[Await]], a [[Notify]] or a [[Wait]] object.

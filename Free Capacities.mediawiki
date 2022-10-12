@@ -1,4 +1,4 @@
-[[File:ModelingBlock_FreeCapacity.png|thumbnail|right|290px|<strong>Figure 1: </strong> Free Capacities while awaiting a Notifiy]]
+[[images/ModelingBlock_FreeCapacity.png|thumbnail|right|290px|<strong>Figure 1: </strong> Free Capacities while awaiting a Notifiy]]
 
 ''Free Capacities'' is a [[Service Operator]] that can be attached to specific [[Service|Services]] in the [[Xyna Process Modeller]].
 

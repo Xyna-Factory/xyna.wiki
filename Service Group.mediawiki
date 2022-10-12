@@ -3,7 +3,7 @@ A ''Service Group'' is a clustering of functionally associated [[Coded Service|C
 All Coded Services contained in one Service Group will be implemented within the same [[Eclipse]] project when downloading as Template.
 
 ==Create an Empty Service Group==
-Create a new Service Group in [[Xyna Process Modeller]] using the ''New Document'' symbol [[File:Toolbar_Icon_New.svg|32px]] in the left [[Service Group Icon Bar|icon bar]] and select ''Service Group''. The details of new tab contains the newly created Service Group with its Label, Path and the section for its grouped Coded Services.
+Create a new Service Group in [[Xyna Process Modeller]] using the ''New Document'' symbol [[images/Toolbar_Icon_New.svg|32px]] in the left [[Service Group Icon Bar|icon bar]] and select ''Service Group''. The details of new tab contains the newly created Service Group with its Label, Path and the section for its grouped Coded Services.
 
 ==Name the Service Group==
 The location of the Service Group is defined by its ''Label'' as well as its ''Path'' (the structure ''Department.Section.FunctionGroup'' is only used for orientation). The given label should be user-friendly and functional. The ''Name'' of the Service Group is automatically derived from the label. It is possible to use libraries within the implementation of the Service Group, which can be uploaded in the section (''Java Libraries'' and ''[[Shared Library|Java Shared Libraries]]'') (see [[Service Group#Upload Libraries|below]]).
@@ -18,10 +18,10 @@ Please note: It is not possible to assign Workflows as Service to a Service Grou
 To remove a Coded Service, click the bin-symbol next to it or use the <kbd>Del</kbd> key on any selected Coded Service.
 
 ==Deploy==
-Using the ''Deployment'' symbol [[File:Toolbar_Icon_Deploy.svg|32px]] in the left icon bar (<kbd>Ctrl+Shift+D</kbd>), the Service Group is saved and made available. During this process all Services contained in the Service Group are getting [[Deployment|deployed]]. If a Deployment of a contained Service fails, a corresponding ''error message'' is displayed.
+Using the ''Deployment'' symbol [[images/Toolbar_Icon_Deploy.svg|32px]] in the left icon bar (<kbd>Ctrl+Shift+D</kbd>), the Service Group is saved and made available. During this process all Services contained in the Service Group are getting [[Deployment|deployed]]. If a Deployment of a contained Service fails, a corresponding ''error message'' is displayed.
 
 ==Download a Java Template==
-In order to implement the modeled Services of a Service Group, a [[Java Template]] can be generated and downloaded using the ''Download Template'' symbol [[File:Toolbar_Icon_DownloadTemplate.svg|32px]] in the left icon bar. The created zip file in this process (wait for the download, since the process might take up to a minute) contains a Java Project ready to be edited and implemented in an external [https://en.wikipedia.org/wiki/Integrated_development_environment Integrated development environment (IDE)] e.g. [[Eclipse]] ([[Eclipse#Import Java Template|Import Java Template into Eclipse]]).
+In order to implement the modeled Services of a Service Group, a [[Java Template]] can be generated and downloaded using the ''Download Template'' symbol [[images/Toolbar_Icon_DownloadTemplate.svg|32px]] in the left icon bar. The created zip file in this process (wait for the download, since the process might take up to a minute) contains a Java Project ready to be edited and implemented in an external [https://en.wikipedia.org/wiki/Integrated_development_environment Integrated development environment (IDE)] e.g. [[Eclipse]] ([[Eclipse#Import Java Template|Import Java Template into Eclipse]]).
 
 The Template contains predefined Java classes, which already contain all signatures of the existing Services in the Service Group.
 

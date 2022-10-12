@@ -1,4 +1,4 @@
-[[File:ModelingBlock_ManualInteraction_Example.png|thumbnail|right|356px|<strong>Figure 1: </strong> Example Workflow<br/><strong>(A)</strong> Cancel, <strong>(B)</strong> Continue, <strong>(C)</strong> Retry]]
+[[images/ModelingBlock_ManualInteraction_Example.png|thumbnail|right|356px|<strong>Figure 1: </strong> Example Workflow<br/><strong>(A)</strong> Cancel, <strong>(B)</strong> Continue, <strong>(C)</strong> Retry]]
 
 The ''MI Monitor'' is a section of the [[Xyna Process Monitor]] that displays [[Xyna Order|Xyna Orders]] that are paused with [[Order State]] ''Manual Interaction'' (also called ''MIs'') and lets the user interact with them. 
 

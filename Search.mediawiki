@@ -1,8 +1,8 @@
-[[File:Panel_Search.png|thumb|right|<strong>Figure 1: </strong>Search Panel]]
+[[images/Panel_Search.png|thumb|right|<strong>Figure 1: </strong>Search Panel]]
 
 The ''Search area'' in the [[Xyna Process Modeller]] allows to search for [[XMOM Object|XMOM Objects]] inside of a selected [[Runtime Context]].
 
-To show the search panel, click on the ''Search'' icon [[File:Sidebar_Icon_Search.svg|24px|link=]] in the [[Xyna Process Modeller#Side Panels|right icon bar]].
+To show the search panel, click on the ''Search'' icon [[images/Sidebar_Icon_Search.svg|24px|link=]] in the [[Xyna Process Modeller#Side Panels|right icon bar]].
 Then use the text input to enter a search word. All XMOM Objects containing the search word inside of their label or their fully qualified name match the search. To change the Runtime Context to search in, use the drop-down menu to select another one. By default the current [[Workspace]] is preselected. The search results will be listed below the drop-down menu. If there are too many resulting XMOM Objects, the search can be filtered to specific kinds of objects, e.g. [[Workflow|Workflows]], by (un)checking the checkboxes below the Runtime Context menu.
 
 The found XMOM Objects can be used to drag them into the open document, e.g. into a Workflow. There are more interaction possibilities via [[Context Menu|context menu]] (fig. 1 (C)):

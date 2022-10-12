@@ -1,8 +1,8 @@
-[[File:ModelingBlock_Await.svg|thumb|right|255px|<strong>Figure 1: </strong> Await]]
+[[images/ModelingBlock_Await.svg|thumb|right|255px|<strong>Figure 1: </strong> Await]]
 The ''Await [[Service]]'' waits until another process sends a correlated notification. It is a [[Modeling Blocks|Modeling Block]] inside of the [[Xyna Process Modeller]]. The Await Service is part of the [[Synchronization]] Services and corresponds to the [[Notify|Notify Service]], which sends the notification, the Await waits for.
 
 ===Add an Await to the Workflow===
-To insert an Await object into a [[Workflow]], drag the ''Await'' symbol [[File:Toolbar_Icon_InsertAwait.svg|32px]] out of the [[Workflow Icon Bar|icon bar]].
+To insert an Await object into a [[Workflow]], drag the ''Await'' symbol [[images/Toolbar_Icon_InsertAwait.svg|32px]] out of the [[Workflow Icon Bar|icon bar]].
 
 ===Configure an Await===
 The Await Service expects two [[Input Parameter|Input Parameters]]. The first one called ''Correlation ID'' is used for identification (i.e. corresponding Await and Notify objects must have the same ''Correlation ID''). The value may be any non-null string.

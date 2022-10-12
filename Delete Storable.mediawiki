@@ -1,8 +1,8 @@
-[[File:ModelingBlock_DeleteStorable.png|thumbnail|<strong>Figure 1: </strong> Delete Storable]]
+[[images/ModelingBlock_DeleteStorable.png|thumbnail|<strong>Figure 1: </strong> Delete Storable]]
 The ''Delete Storable'' object is a [[Modeling Blocks|Modeling Block]] to delete existing [[Storable]] instances. Dragging a Delete Storable object into a [[Workflow]] you can configure it to delete the Sorable instance given with the [[Parameter|Input Parameter]]. Therefore this instance has to provide at least the Storable instance's ''Unique Identifier''.
 
 ===Add a Delete Storable to the Workflow===
-To insert a Delete Storable object into a Workflow, drag the ''Delete Storable'' symbol [[File:Toolbar_Icon_DeleteStorable.svg|24px|link=]] out of the [[Workflow Icon Bar|icon bar]].
+To insert a Delete Storable object into a Workflow, drag the ''Delete Storable'' symbol [[images/Toolbar_Icon_DeleteStorable.svg|24px|link=]] out of the [[Workflow Icon Bar|icon bar]].
 
 ===Configure a Delete Storable===
 The Delete Storable has two [[Input Parameter|Input Parameters]]:

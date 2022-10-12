@@ -1,5 +1,5 @@
-[[File:Login_Workspace.png|thumb|right|<strong>Figure 1: </strong> Choosing a Workspace during login]]
-[[File:Workspace_Switch.png|thumb|right|<strong>Figure 2: </strong> Switch to another Workspace]]
+[[images/Login_Workspace.png|thumb|right|<strong>Figure 1: </strong> Choosing a Workspace during login]]
+[[images/Workspace_Switch.png|thumb|right|<strong>Figure 2: </strong> Switch to another Workspace]]
 
 A ''Workspace'' is a [[Runtime Context]] which is used at development time to create, model and test new [[XMOM Object|XMOM Objects]]. Later these Workspaces are used to build [[Application]]s by defining an [[Application Definition]].
 

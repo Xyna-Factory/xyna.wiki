@@ -1,4 +1,4 @@
-[[File:ControlStructure_Parallel.png|thumb|right|<strong>Figure 1</strong>]]
+[[images/ControlStructure_Parallel.png|thumb|right|<strong>Figure 1</strong>]]
 While [[Modeling|modeling]] a [[Workflow]] with [[Xyna Process Modeller]], you have the option to arrange the [[Modeling Blocks]] top down or side by side. When arranging them side by side, separate threads will execute them at runtime. At the end of such a construct, execution will wait for all parallel lanes to finish before continuing with the subsequent course of action. In general, execution proceeds from top to bottom as indicated by the lines connecting the Modeling Blocks and [[Control Structures|control structures]], respectively.
 
 ===See Also===

@@ -1,4 +1,4 @@
-[[File:ModelingBlock_CodedService.png|thumb|312px|Coded Service used as Process Step]]
+[[images/ModelingBlock_CodedService.png|thumb|312px|Coded Service used as Process Step]]
 
 ''Services'' in the context of the [[Xyna Factory]] are the foundation of a process-oriented automation of technical business processes. Services can be realized either as a [[Modeling|modeled]] [[Workflow]] or as based on [[Java]] code. 
 

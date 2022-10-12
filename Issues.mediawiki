@@ -1,12 +1,12 @@
-[[File:Autosnapping_ambiguity.png|thumb|right|400px|<strong>Figure 1: </strong>Parameter with unsolved ambiguity]]
-[[File:ControlStructure_ConditionalBranching_Assuming.png|thumbnail|right|300px|<strong>Figure 2: </strong> Assuming a condition and setting its Output Parameters]]
+[[images/Autosnapping_ambiguity.png|thumb|right|400px|<strong>Figure 1: </strong>Parameter with unsolved ambiguity]]
+[[images/ControlStructure_ConditionalBranching_Assuming.png|thumbnail|right|300px|<strong>Figure 2: </strong> Assuming a condition and setting its Output Parameters]]
 
 The pending problems inside of a [[Workflow]] during [[Modeling|modeling]] with [[Xyna Process Modeller]] are called ''issues''. As long as a Workflow has pending issues, it can only be saved but not be [[Deployment|deployed]].
 
-At the ''Issues'' icon [[File:Sidebar_Icon_Issues.svg|24px|Issues|link=]] inside of the icon bar on the right, the number of issues is displayed. Opening it shows a list of all issues. Clicking on an issue highlights it in the workflow.
+At the ''Issues'' icon [[images/Sidebar_Icon_Issues.svg|24px|Issues|link=]] inside of the icon bar on the right, the number of issues is displayed. Opening it shows a list of all issues. Clicking on an issue highlights it in the workflow.
 
 Most common problems are:
-*An [[Parameter|Input Parameter]] of a [[Process Step]] is not connected ([[File:XMOMObject_Parameter_NotConnected.svg|90px|Parameter without connection]] or [[File:XMOMObject_Parameter_Ambiguity.svg|90px|Parameter without connection due to an ambiguity]], cf. fig. 1)
+*An [[Parameter|Input Parameter]] of a [[Process Step]] is not connected ([[images/XMOMObject_Parameter_NotConnected.svg|90px|Parameter without connection]] or [[images/XMOMObject_Parameter_Ambiguity.svg|90px|Parameter without connection due to an ambiguity]], cf. fig. 1)
 *[[Output Parameter|Output Parameters]] of a [[Conditional Branching]] are not defined for every possible case (cf. fig. 2)
 *Output Parameters of a [[Service]] with activated [[Catch]] lanes are not connected
 *Terms inside [[Mapping|Mappings]] or [[Template|Templates]] are invalid

@@ -1,7 +1,7 @@
-[[File:ControlStructure_ConditionalChoice.svg|thumbnail|right|530px|<strong>Figure 1: </strong> Type Choice with [[Throw]] inside the false-case]]
+[[images/ControlStructure_ConditionalChoice.svg|thumbnail|right|530px|<strong>Figure 1: </strong> Type Choice with [[Throw]] inside the false-case]]
 ''Conditional Choices'' can be used to [[Modeling|model]] true/false decisions inside of a [[Workflow]]. The Conditional Choice offers two lanes, one for the true-case, one for the false-case. Depending on the condition, the matching lane will be executed. The condition modeling is done with the techniques of [[Formula Modeling]].
 
-To insert a Conditional Choice, drag the ''Conditional Choice'' symbol [[File:Toolbar_Icon_InsertConditionalChoice.svg|32px]] from the [[Workflow Icon Bar|icon bar]] into the Workflow.
+To insert a Conditional Choice, drag the ''Conditional Choice'' symbol [[images/Toolbar_Icon_InsertConditionalChoice.svg|32px]] from the [[Workflow Icon Bar|icon bar]] into the Workflow.
 
 ===Modeling the Condition===
 The condition is modeled with the Formula Modeling and evaluates to ''true'' or ''false''. The condition's formula is evaluated at runtime based on the information contained in the used [[Parameter|Parameters]].

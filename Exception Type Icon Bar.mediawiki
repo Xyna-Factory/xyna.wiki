@@ -3,13 +3,13 @@ The Exception Type icon bar is the [[Xyna Process Modeller|Xyna Process Modeller
 {| class="wikitable"
 ! Icon !! Action !! Keyboard Shortcut !! Description
 |-
-| [[File:Toolbar_Icon_New.svg|center|32px|Create new]] || ''New ...'' ||
+| [[images/Toolbar_Icon_New.svg|center|32px|Create new]] || ''New ...'' ||
 | Opens a menu to create new [[XMOM Object|XMOM Objects]] (e.g. [[Workflow]], [[Data Type]], [[Coded Service]])
 |-
-| [[File:Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy Exception Type'' || <kbd>Ctrl+Shift+D</kbd>
+| [[images/Toolbar_Icon_Deploy.svg|center|32px|Deploy]] || ''Deploy Exception Type'' || <kbd>Ctrl+Shift+D</kbd>
 | Saves and [[Deployment|deploys]] the currently opened Exception Type
 |-
-| [[File:Toolbar_Icon_New.svg|center|32px|Create new]] || ''Deploy As...'' ||
+| [[images/Toolbar_Icon_New.svg|center|32px|Create new]] || ''Deploy As...'' ||
 | Opens a menu to save and deploy the Exception Type under a new name
 |}
 

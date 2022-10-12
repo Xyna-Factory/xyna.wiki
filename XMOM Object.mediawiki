@@ -4,17 +4,17 @@ Objects composing an [[XMOM]] are called ''XMOM Objects''. To watch all XMOM Obj
 |+Objects inside of an XMOM
 ! Name !! Description !! Example
 |-
-| style="width:100px" | [[Workflow]] || Composition of [[Process Step|Process Steps]] || style="width:200px;" | [[File:XMOMObject_Workflow.png|200px|Workflow]]
+| style="width:100px" | [[Workflow]] || Composition of [[Process Step|Process Steps]] || style="width:200px;" | [[images/XMOMObject_Workflow.png|200px|Workflow]]
 |-
-| [[Data Type]] || Declaration of properties and actions || style="text-align:center;" | [[File:XMOMObject_DataType.svg|200px|Data Type]]
+| [[Data Type]] || Declaration of properties and actions || style="text-align:center;" | [[images/XMOMObject_DataType.svg|200px|Data Type]]
 |-
-| [[Exception Type]] || Declaration of properties and actions to classify [[Error Handling|errors]] || style="text-align:center;" | [[File:XMOMObject_ExceptionType.svg|200px|Exception Type]]
+| [[Exception Type]] || Declaration of properties and actions to classify [[Error Handling|errors]] || style="text-align:center;" | [[images/XMOMObject_ExceptionType.svg|200px|Exception Type]]
 |-
-| [[Service Group]] || Group of related Coded Services || [[File:XMOMObject_ServiceGroup.png|200px|Service Group]]
+| [[Service Group]] || Group of related Coded Services || [[images/XMOMObject_ServiceGroup.png|200px|Service Group]]
 |-
-| [[Coded Service]] || [[Service]] as [[Java]] implementation || [[File:XMOMObject_CodedService.png|200px|Coded Service]]
+| [[Coded Service]] || [[Service]] as [[Java]] implementation || [[images/XMOMObject_CodedService.png|200px|Coded Service]]
 |-
-| [[Instance Service]] || Service as constituent of a Data Type || [[File:XMOMObject_InstanceService.png|200px|Instance Service]]
+| [[Instance Service]] || Service as constituent of a Data Type || [[images/XMOMObject_InstanceService.png|200px|Instance Service]]
 |}
 
 ==Create an XMOM Object==

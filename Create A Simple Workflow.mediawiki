@@ -1,5 +1,5 @@
 {| class="wikitable" style="margin-left: auto; margin-right: 0px;"
-|Main page: [[File:FirstStepsIcon.svg|text-bottom|20px|link=]] [[First Steps]]
+|Main page: [[images/FirstStepsIcon.svg|text-bottom|20px|link=]] [[First Steps]]
 |}
 In this section we will learn how to create a simple [[Workflow]] called "Add New Car".  The background is that there should be a database of cars which an auto dealer has in-stock.  One function of the system is to add new cars to the database.  Every car has a unique Vehicle Identification Number (VIN), so we will make sure each added car's VIN is not already in the database.
 
@@ -7,18 +7,18 @@ In this section we will learn how to create a simple [[Workflow]] called "Add Ne
 {|
 |A data object (Data Type) can be thought of as a data structure in traditional programming languages.  Here we define it partially visually instead of only via text.  The Data Type window and functionality are discussed in detail in [[Data Type]].
 
-On the left side of the modeller is a sidebar with various buttons.  The top one [[File:Toolbar_Icon_New.svg|24px|link=]] is used to open new Workflows, Data Types, etc.  Click on this button to see a drop-down menu where you can select what type of object you want. Select '''Data Type'''.  A tab window will be opened where you can configure the Data Type.
-|[[File:FirstSteps-OpenNewDropDown.PNG|thumb]]
+On the left side of the modeller is a sidebar with various buttons.  The top one [[images/Toolbar_Icon_New.svg|24px|link=]] is used to open new Workflows, Data Types, etc.  Click on this button to see a drop-down menu where you can select what type of object you want. Select '''Data Type'''.  A tab window will be opened where you can configure the Data Type.
+|[[images/FirstSteps-OpenNewDropDown.PNG|thumb]]
 |-
 |Change the text in the Label field to "Car". The Path field tells the modeller where in the system to store this Data Type.  This groups various Data Types, Workflows, etc, into functional groups explained in [[Xyna Factory]].  For this exercise, change the Path to "xdev.test" by typing or selecting path parts in the drop-down you will see. The Documentation field can be used to describe the Data Type.
 
-In order to define the individual variables in this Data Type, click the [[File:Button_Icon_Add.svg|24px|link=]] button behind '''Variables'''.  This adds a new Member Variable called "Data". Click on the variable to modify it.  Change the text in the Label field to change it's name to "Make". The text in the Name field is set automatically. You can change the type of the Member Variable in the Data Type field by typing or select Data Types in the drop-down. For this exercise, keep the default Data Type "String". The Documentation field can be used to describe the variable. Repeat this to add variables: "Model", "Year", "Color", "Options", "VIN".
-|[[File:FirstSteps-NewDataTypeWindow.PNG|thumb]]
+In order to define the individual variables in this Data Type, click the [[images/Button_Icon_Add.svg|24px|link=]] button behind '''Variables'''.  This adds a new Member Variable called "Data". Click on the variable to modify it.  Change the text in the Label field to change it's name to "Make". The text in the Name field is set automatically. You can change the type of the Member Variable in the Data Type field by typing or select Data Types in the drop-down. For this exercise, keep the default Data Type "String". The Documentation field can be used to describe the variable. Repeat this to add variables: "Model", "Year", "Color", "Options", "VIN".
+|[[images/FirstSteps-NewDataTypeWindow.PNG|thumb]]
 |-
 |A car may have more than one Option, so we can make this variable a list (or array) of Options.  Click on the "Options" Member Variable, then click on the "1" behind the Data Type field to toggle multiplicity.  You will notice that the Member Variables shown on the left have a "1" for a single variable and an "n" for a list variable.
 
-Deploy the new Data Type by clicking the deploy [[File:Toolbar_Icon_Deploy.svg|24px|link=]] button on the left sidebar.  This makes the Data Type usable in Workflows or in other Data Types.
-|[[File:FirstSteps-DataTypeListMember.PNG|thumb]]
+Deploy the new Data Type by clicking the deploy [[images/Toolbar_Icon_Deploy.svg|24px|link=]] button on the left sidebar.  This makes the Data Type usable in Workflows or in other Data Types.
+|[[images/FirstSteps-DataTypeListMember.PNG|thumb]]
 |}
 
 ====Make the Data Type so it can be stored in the database====
@@ -26,21 +26,21 @@ Deploy the new Data Type by clicking the deploy [[File:Toolbar_Icon_Deploy.svg|2
 |In order for a Data Type to be used as an object to be stored in the database, it must be a [[Storable]]. To do this, enable the "Storable" checkbox in the upper area of the Data Type. The Base Type automatically change to xnwh.presistence.Storable.
 
 Click the Deploy button in the left sidebar again to save and deploy the Data Type.
-|[[File:FirstSteps-DataTypeStorable.PNG|thumb]]
+|[[images/FirstSteps-DataTypeStorable.PNG|thumb]]
 |}
 
 ====Open a new Workflow====
 {|
 |A Workflow is a collection of various steps which perform a task.  The "flow" of the steps goes from top to bottom.  The Workflow window and functionality are discussed in detail in [[Workflow]].
 
-To open a new Workflow, click again on the new [[File:Toolbar_Icon_New.svg|24px|link=]] button at the top of the left sidebar and select '''Workflow'''.  This will create a new tab called "New Workflow".
-|[[File:FirstSteps-OpenNewWorkflow.PNG|thumb]]
+To open a new Workflow, click again on the new [[images/Toolbar_Icon_New.svg|24px|link=]] button at the top of the left sidebar and select '''Workflow'''.  This will create a new tab called "New Workflow".
+|[[images/FirstSteps-OpenNewWorkflow.PNG|thumb]]
 |}
 
 ====Name the Workflow====
 {|
 |To change the name of the Workflow, click on the words in the middle of the title bar and type "Add New Car". The name should be descriptive of what the task will do. 
-|[[File:FirstSteps-AddNewCarWindow.PNG|thumb|Add New Car]]
+|[[images/FirstSteps-AddNewCarWindow.PNG|thumb|Add New Car]]
 |}
 
 ====Add Input and Output Parameters====
@@ -51,21 +51,21 @@ To add an Input Parameter, first look for the "Car" Data Type in the [[Factory N
 
 Drag this Data Type from the list to the top of the Workflow window. Drop the "Car" into the space above the title bar called "Input Parameter".  Now it appears at the top left of the Workflow window.  To add a "Car" Data Type to the output of the Workflow, drag the "Car" again from the search list into the "Output Parameter" space at the bottom of the Workflow window.  Your Workflow should have "Car" at the top and bottom now.
 
-|[[File:FirstSteps-SearchForCar.PNG|thumb]]
-[[File:FirstSteps-AddInputOutputCar.PNG|thumb]]
+|[[images/FirstSteps-SearchForCar.PNG|thumb]]
+[[images/FirstSteps-AddInputOutputCar.PNG|thumb]]
 |}
 
 ====Document what the Workflow does====
 {|
-|A description of what the Workflow does, how it works, what the input and output will be, etc, can be typed into an info area at the top of the Workflow.  To open up the info area, click on the [[Context Menu]] [[File:Toggle_ContextMenu.svg|24px|link=]] at the top right of the Workflow window and select '''Show/Hide Documentation'''.
+|A description of what the Workflow does, how it works, what the input and output will be, etc, can be typed into an info area at the top of the Workflow.  To open up the info area, click on the [[Context Menu]] [[images/Toggle_ContextMenu.svg|24px|link=]] at the top right of the Workflow window and select '''Show/Hide Documentation'''.
 
 Type in a useful description of the Workflow.  You can select Show/Hide Documentation again to close the documentation area.
-|[[File:FirstSteps-DocumentWorkflow.PNG|thumb]]
+|[[images/FirstSteps-DocumentWorkflow.PNG|thumb]]
 |}
 
 ====Add the specific steps to perform the task====
 {|
-|The first thing we need to do is check to make sure that the "Car" Member Variables Make, Model and VIN have values.  To do this we need something like an "if, then" statement in a traditional programming language.  In the factory this is called a Conditional Choice.  To insert a Conditional Choice, look for the second [[File:Toolbar_Icon_InsertConditionalChoice.svg|24px|link=]] button in the left sidebar. Drag this button into the Workflow window and drop it.  You now see an empty Conditional Choice in the Workflow.
+|The first thing we need to do is check to make sure that the "Car" Member Variables Make, Model and VIN have values.  To do this we need something like an "if, then" statement in a traditional programming language.  In the factory this is called a Conditional Choice.  To insert a Conditional Choice, look for the second [[images/Toolbar_Icon_InsertConditionalChoice.svg|24px|link=]] button in the left sidebar. Drag this button into the Workflow window and drop it.  You now see an empty Conditional Choice in the Workflow.
 
 We want to check the Make Member Variable. Since we want to make sure the variable contains a value, we can test if the length of the string is greater than zero. To do this, click on the dotted line before the "?" in the conditional. Then type "l" and ")" to insert the "length()" function. Now we need to add the Make Member Variable into the function. To do this, drag the "Car" Data Type from the top of the Workflow between the length function parentheses. Then click to the right of the "Car" between the Data Type and ")". To select the desired member variable, type "." and select "Make" in the drop-down menu.
 
@@ -75,56 +75,56 @@ We want to check greater than zero, so click to the right of the length function
 
 More details about the Conditional Choice modeling feature can be found under [[Conditional Choice]].<br/>
 More details about what you can use and type in such conditional modeling areas can be found under [[Formula Modeling]].
-|[[File:FirstSteps-AddingConditionalChoice.PNG|thumb|Empty Conditional Choice]]
-[[File:FirstSteps-ConditionalAreaFinished.PNG|thumb|Conditional Area Finished]]
+|[[images/FirstSteps-AddingConditionalChoice.PNG|thumb|Empty Conditional Choice]]
+[[images/FirstSteps-ConditionalAreaFinished.PNG|thumb|Conditional Area Finished]]
 |-
 |If this conditional is true, then we need to check the "Model" Member Variable, too.  We need to insert another Conditional Choice. So drag one in from the sidebar and place it where the current conditional has a "true" branch.
 
 As you drag such items into a Workflow you will see a yellow area appear in the Workflow where the item will go when dropped.  Make sure this yellow area is under the "true" when dropped.  You now have an empty Conditional Choice in the true branch of the first Conditional Choice.
 
 Repeat the above steps to add a length check of "Car.Model".
-|[[File:FirstSteps-ConditionalInConditional.PNG|thumb|Conditional In Conditional]]
+|[[images/FirstSteps-ConditionalInConditional.PNG|thumb|Conditional In Conditional]]
 |-
 |Repeat more of the steps above to add a 3rd Conditional Choice to check for "Car.VIN".
 
 Note that there are two ways to drag objects in the factory.  The simple drag which can be thought of as a "Move", and holding down the CTRL key while dragging which can be thought of as a "Copy".  Sometimes a simple drag will actually make a copy if it makes sense in the current context.
 
 Also note that you can remove a data type or conditional or anything which can be moved by selecting it (it is outlined in yellow) and typing the Delete key.
-|[[File:FirstSteps-ThreeConditionals.PNG|thumb|Three Conditional Choices]]
+|[[images/FirstSteps-ThreeConditionals.PNG|thumb|Three Conditional Choices]]
 |-
-|Our Workflow should set the output "Car" variable to null if Make, Model or VIN are not set.  In order to set Data Type objects and/or their Member Variables, we either need a service (another Workflow or function) to do so or we need a [[Mapping]].  To create a new Mapping which sets the output to null, drag the Insert Mapping [[File:Toolbar_Icon_Mapping.svg|24px|link=]] button on the left sidebar into the "false" branch of the first Conditional Choice.
+|Our Workflow should set the output "Car" variable to null if Make, Model or VIN are not set.  In order to set Data Type objects and/or their Member Variables, we either need a service (another Workflow or function) to do so or we need a [[Mapping]].  To create a new Mapping which sets the output to null, drag the Insert Mapping [[images/Toolbar_Icon_Mapping.svg|24px|link=]] button on the left sidebar into the "false" branch of the first Conditional Choice.
 
 Click on the label where is says "Mapping" and change the name to something descriptive like "Set Car to null".
 
 Each Service or Mapping also has Input and Output Parameters. In this case we only want to set the output "Car" Data Type to null, so we only need an output.  Drag (with CTRL key) a "Car" from the Workflow input or output into the bottom area of this Mapping. A new formula can be added with the "+" button. Type "=" and "0" behind the "Car" Data Type. The "Car" object will now be set to null instead of pointing to a structure of member variables.
 
 Note that Mapping objects also have in its context menu a item "Show/Hide Documentation" that can be used to toggle a documentation area.  If the mapping is not obvious, one can type in some hints or description about the mapping.
-|[[File:FirstSteps-CarToNullMapping.PNG|thumb|Null Car Mapping]]
+|[[images/FirstSteps-CarToNullMapping.PNG|thumb|Null Car Mapping]]
 |-
 |Because we have built three testing conditions, we would need to copy this Car=null mapping into the false branch of the other two conditions.  Instead, we can get clever and check all three required variables in the first conditional, and remove the inside two.
 
 Click in front of the "?" at the right side of our first check of the Car.Make variable.  Here we can <strong>AND</strong> or <strong>OR</strong> multiple conditional tests.  Type a "&" to get an AND.  Now repeat the previous steps to check the length of Car.Model, another AND and then Car.VIN.  We now have three ANDed together length checks in one conditional.
-|[[File:FirstSteps-ThreeANDedTests.PNG|thumb|Three ANDed Tests]]
+|[[images/FirstSteps-ThreeANDedTests.PNG|thumb|Three ANDed Tests]]
 |-
 |To remove the two inside conditionals we no longer need, select them (highlighted in yellow) and type the Delete key.  Note that by clicking on the outer conditional, the inner conditional is also selected because it is part of the whole object.
 
 If there were other Services, Mappings, or Conditionals linked into these two conditionals, they would all be selected and removed with one Delete key.  You can also use this selection of whole Workflow objects to move or copy them within the Workflow or to another Workflow.
 
 More about Workflow modeling can be found under [[Modeling]].
-|[[File:FirstSteps-InnerConditioonalsRemoved.PNG|thumb|Inner Conditionals Removed]]
+|[[images/FirstSteps-InnerConditioonalsRemoved.PNG|thumb|Inner Conditionals Removed]]
 |-
-|In the true side of our Conditional Choice we need to first make sure that the input car is not already in the database.  To do this we perform a [[Query Storable|Query]] on the "Car" Storable Data Type.  Toward the bottom of the left sidebar is a Query Storable [[File:Toolbar_Icon_QueryStorable.svg|24px|link=]] button. Drag it into the Workflow under the "true" label in the Conditional Choice.
+|In the true side of our Conditional Choice we need to first make sure that the input car is not already in the database.  To do this we perform a [[Query Storable|Query]] on the "Car" Storable Data Type.  Toward the bottom of the left sidebar is a Query Storable [[images/Toolbar_Icon_QueryStorable.svg|24px|link=]] button. Drag it into the Workflow under the "true" label in the Conditional Choice.
 
 Change the label to something more informative by clicking on the word Query and typing "Query Car by VIN".
 
 In order to tell the Query what Data Type in the database we want to look for, drag a "Car" Data Type from the Factory Navigation or from within the Workflow. Then drop it on the Storable Data Type at the bottom of the Query. The Query output will change to "Car".
 
 We can tell the Query what to look for by clicking the "+" button under "Filter Criteria".  This adds a new criteria line which looks similar to a conditional.  Since we want to query by VIN, click to the right of the "Car" in the criteria line, type a "." and select VIN.  Then type "=" since we want to query for database records equal to the input VIN.  To get the input VIN, drag the Workflow input "Car" Data Type to the right of the "=" sign, then chose it's VIN member variable as before.
-|[[File:FirstSteps-InsertedQuery.PNG|thumb|Inserted Query]]
-[[File:FirstSteps-QueryByVIN.PNG|thumb|Query by VIN]]
+|[[images/FirstSteps-InsertedQuery.PNG|thumb|Inserted Query]]
+[[images/FirstSteps-QueryByVIN.PNG|thumb|Query by VIN]]
 |-
 |At the bottom of the Query you can see that it will return a list of Car Data Types.  If no cars were found with the given VIN, then the length of this list will be zero.  So we can insert another Conditional Choice under the Query. Insert the length() function as above and drag the Car list from the bottom of the Query into the length function parentheses.  To the right of the length function we can type an "=" and then a text value "0" - similar to what we did with our original Conditional Choices.
-|[[File:FirstSteps-CheckForEmptyQueryReturnList.PNG|thumb|Check for empty Query Return List]]
+|[[images/FirstSteps-CheckForEmptyQueryReturnList.PNG|thumb|Check for empty Query Return List]]
 |-
 |If the Query returned an empty list, then this VIN is not in the database so we can go ahead and store it as a new record in the "Car" database table.  On the left sidebar you can see a small triangle to the lower right of the Insert Query button.  Click on it and select the button with the down-arrow.  This is the Insert Store button.  Drag it into the true branch of our conditional under the Query.
 
@@ -133,7 +133,7 @@ Change it's label to "Store New Car".
 You will see it has an Input Parameter called "Storable" with a yellow dot on the right.  The yellow dot means that it needs to be linked (or connected) to whatever it is that should be stored. If you click on it two yellow lines will pop up asking what you want to link the input to.  Select the line on the left which goes up to the input "Car" data object by clicking first on the line and then on the "+" at the end of the line.
 
 If you click on the "Car" Input Parameter again, it will show you what it is connected to. The line is now blue. Note that you can click on the line again and then on the "-" to disconnect the link and link it again elsewhere.
-|[[File:FirstSteps-LinkStoreInput.PNG|thumb|Link Store Input]]
+|[[images/FirstSteps-LinkStoreInput.PNG|thumb|Link Store Input]]
 |-
 |There is also a "Store parameter" Data Type as input to Store. It has a red dot on the right indicating that it needs to be set.  This setting can be done with a Mapping before the Store, or one can set it directly with constant values. To do the latter, click on its context menu and select "Constant".
 
@@ -141,23 +141,23 @@ By clicking in the Value area where it says "{null}", one can choose "Store Para
 
 More information about the Store object and these parameters can be found under [[Store Storable]].
 
-|[[File:FirstSteps-StorePresetConstant.PNG|thumb|Store Preset Constant]]
-[[File:FirstSteps-StoreConfigured.PNG|thumb|Store Configured]]
+|[[images/FirstSteps-StorePresetConstant.PNG|thumb|Store Preset Constant]]
+[[images/FirstSteps-StoreConfigured.PNG|thumb|Store Configured]]
 |-
 |The last step of our Workflow is to throw an error exception if this VIN already exists in the database.  In order to throw an exception we have to define one first.  An Exception Type is basically a container which contains an error message (in English and German), and optionally some member variables.
 
-To open a new Exception Type, click again on the new [[File:Toolbar_Icon_New.svg|24px|link=]] button in the left sidebar and select '''Exception Type'''.  As with a new Data Type, click  in the "Label" area and type in a name for this exception: "Car Already Exists".
+To open a new Exception Type, click again on the new [[images/Toolbar_Icon_New.svg|24px|link=]] button in the left sidebar and select '''Exception Type'''.  As with a new Data Type, click  in the "Label" area and type in a name for this exception: "Car Already Exists".
 
 Enter the path xdev.test in the "Path:" blank.
 
 We can set the error messages by typing the message in the "Exception Messages" area at the right top.  Type "Car already exists" in the blank, make sure "EN" is selected, and click the "Set" button.  Change the text to "Auto existiert bereits", make sure "DE" is selected, and click the "Set" button.
 
-Click the deploy [[File:Toolbar_Icon_Deploy.svg|24px|link=]] button to save and deploy the new Exception Type so it can be used in Workflows.
-|[[File:FirstSteps-NewExceptionType.PNG|thumb|New Exception Type]]
+Click the deploy [[images/Toolbar_Icon_Deploy.svg|24px|link=]] button to save and deploy the new Exception Type so it can be used in Workflows.
+|[[images/FirstSteps-NewExceptionType.PNG|thumb|New Exception Type]]
 |-
 |To add this Exception Type to our Workflow, click the "Add New Car" tab at the top of the modeller window.  Again, search for "car" in the search function on the right of the modeller.
 
-You will see our "Car Already Exists" exception with a [[File:Icon_Exception.svg|24px|link=]] icon to the left indicating that this object is an Exception.
+You will see our "Car Already Exists" exception with a [[images/Icon_Exception.svg|24px|link=]] icon to the left indicating that this object is an Exception.
 
 You also see our "Car" Data Type with the Data Type icon on the left and our "Add New Car" Workflow with the Workflow/Service icon to the left.
 
@@ -165,14 +165,14 @@ Drag the Exception Type from the search results into the "false" branch of the C
 
 You will notice that the false branch of this Conditional Choice now ends at the exception.  This is because the exception will return the error to the caller and the flow will not continue.
 
-Our Workflow is now done!  Click the save [[File:Toolbar_Icon_Save.svg|24px|link=]] button to save the workflow on the server.  When you are working on a longer Workflow, you can save it to the server and then come back some other time to continue editing it.
+Our Workflow is now done!  Click the save [[images/Toolbar_Icon_Save.svg|24px|link=]] button to save the workflow on the server.  When you are working on a longer Workflow, you can save it to the server and then come back some other time to continue editing it.
 
-When a Workflow is ready to be used, click on the deploy [[File:Toolbar_Icon_Deploy.svg|24px|link=]] button to deploy it on the server.
-|[[File:FirstSteps-SearchForCar2.PNG|thumb]]
-[[File:FirstSteps-ExceptionAdded.PNG|thumb|Exception Added]]
+When a Workflow is ready to be used, click on the deploy [[images/Toolbar_Icon_Deploy.svg|24px|link=]] button to deploy it on the server.
+|[[images/FirstSteps-SearchForCar2.PNG|thumb]]
+[[images/FirstSteps-ExceptionAdded.PNG|thumb|Exception Added]]
 |-
 |In the next section we will learn how to test this and other Workflows.
 |}
 {| class="wikitable" style="margin-left: 0px; margin-right: auto;"
-|Next: [[File:FirstStepsIcon.svg|text-bottom|20px|link=]] '''[[Testing Workflows]]'''
+|Next: [[images/FirstStepsIcon.svg|text-bottom|20px|link=]] '''[[Testing Workflows]]'''
 |}

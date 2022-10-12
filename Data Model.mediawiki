@@ -8,7 +8,7 @@ To import a new Data Model use the CLI command <code>./xynafactory.sh '''importd
 Via <code>./xynafactory.sh '''listdatamodeltypes''' [-lang <arg>]</code> you can list the registered Data Model types. The files will be imported sequentially in the specified order. Each Data Model type has specific import parameters.
 
 ===MIB and TR-069===
-[[File:DataModels_Import_MIB.png|thumb|right|300px|<strong>Figure 1:</strong> Form to import an MIB Data Model<br /><strong>(A)</strong> upload an MIB file for import, <strong>(B)</strong> remove selected MIB file from import, <strong>(C)</strong> add base OID, <strong>(D)</strong> remove base OID, <strong>(E)</strong> import MIB]]
+[[images/DataModels_Import_MIB.png|thumb|right|300px|<strong>Figure 1:</strong> Form to import an MIB Data Model<br /><strong>(A)</strong> upload an MIB file for import, <strong>(B)</strong> remove selected MIB file from import, <strong>(C)</strong> add base OID, <strong>(D)</strong> remove base OID, <strong>(E)</strong> import MIB]]
 
 From an [https://en.wikipedia.org/w/index.php?title=Management_information_base&oldid=687982688 MIB] or [https://en.wikipedia.org/w/index.php?title=TR-069&oldid=695643567 TR-069] file, a hierarchical Data Model will be created. There are the following import parameters:
 
@@ -25,7 +25,7 @@ From an [https://en.wikipedia.org/w/index.php?title=Management_information_base&
 ** ''LastUpdated'': timestamp of last revision
 
 ===XSD===
-[[File:DataModels_Import_XSD.png|thumb|right|300px|<strong>Figure 2:</strong> Form to import an XSD Data Model<br /><strong>(A)</strong> upload an XSD file for import, <strong>(B)</strong> remove selected XSD file from import, <strong>(C)</strong> configure Data Type path, <strong>(D)</strong> specify import destination, <strong>(E)</strong> simulate import, <strong>(F)</strong> import MIB]]
+[[images/DataModels_Import_XSD.png|thumb|right|300px|<strong>Figure 2:</strong> Form to import an XSD Data Model<br /><strong>(A)</strong> upload an XSD file for import, <strong>(B)</strong> remove selected XSD file from import, <strong>(C)</strong> configure Data Type path, <strong>(D)</strong> specify import destination, <strong>(E)</strong> simulate import, <strong>(F)</strong> import MIB]]
 
 From an [https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 XSD], a [[Data Type]] will be created for each XSD type. These Data Types can be imported to an existing [[Workspace]] or (if [[Modularization]] is supported) be part of a new [[Application]], which can be used as [[Requirement]].
 

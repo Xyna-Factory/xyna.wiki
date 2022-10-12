@@ -1,8 +1,8 @@
-[[File:RapidPrototyping_ConvertDataType.png|thumb|right|<strong>Figure 1: </strong>Convert Prototype Data Type into concrete Data Type]]
+[[images/RapidPrototyping_ConvertDataType.png|thumb|right|<strong>Figure 1: </strong>Convert Prototype Data Type into concrete Data Type]]
 
 A ''Prototype Data Type'' is a placeholder for a [[Parameter]] of a yet undefined [[Data Type]], which is used for throughout [[Rapid Prototyping]] (prototypical [[Modeling|modeling]] of a [[Workflow]]). A [[Service]] that uses Prototype Data Types is not [[Deployment|deployable]] and thus not executable. Prototype Data Types are the counterpart of [[Prototype Service|Prototype Services]] in terms of Rapid Prototyping.
 
-Prototype Data Types can be recognized by the striped background area [[File:XMOMObject_Parameter_Prototype.svg|90px|Prototype Data Type|link=]]. Parameters from concrete Data Types have a plain white background [[File:XMOMObject_Parameter.svg|90px|Parameter from concrete Data Type|link=]].
+Prototype Data Types can be recognized by the striped background area [[images/XMOMObject_Parameter_Prototype.svg|90px|Prototype Data Type|link=]]. Parameters from concrete Data Types have a plain white background [[images/XMOMObject_Parameter.svg|90px|Parameter from concrete Data Type|link=]].
 
 ===Convert into a Data Type===
 To convert such a prototypical Data Type into a concrete one, select ''Convert into Data Type'' from its [[Context Menu|context menu]]. With the prompting mask (cf. fig. 1), you can specify the ''Label'', while the ''Short Name'' will be deduced from the ''Label'' automatically. The ''Path'' should have the structure [[Department.Section.FunctionGroup]].

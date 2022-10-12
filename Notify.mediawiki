@@ -1,8 +1,8 @@
-[[File:ModelingBlock_Notify.png|thumbnail|right|332px|<strong>Figure 1: </strong> Notify]]
+[[images/ModelingBlock_Notify.png|thumbnail|right|332px|<strong>Figure 1: </strong> Notify]]
 As part of the [[Synchronization]] [[Service|Services]] the ''Notify Service'' is the counterpart of the [[Await|Await Service]]. It is used to notify another awaiting process.
 
 ===Add a Notify to the Workflow===
-To insert a Notify object into a [[Workflow]], drag the ''Notify'' symbol [[File:Toolbar_Icon_InsertNotify.svg|24px|Insert Notify|link=]] out of the [[Workflow Icon Bar|icon bar]].
+To insert a Notify object into a [[Workflow]], drag the ''Notify'' symbol [[images/Toolbar_Icon_InsertNotify.svg|24px|Insert Notify|link=]] out of the [[Workflow Icon Bar|icon bar]].
 
 ===Configure a Notify===
 The Notify Service expects two [[Input Parameter|Input Parameters]]. The first one called ''Correlation ID'' is used for identification (i.e. corresponding Await and Notify objects must have the same ''Correlation ID''). The value may be any non-null String.

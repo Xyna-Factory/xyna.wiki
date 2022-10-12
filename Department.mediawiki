@@ -1,4 +1,4 @@
-[[File:XynaFactory_Structure.svg|thumbnail|right|500px|<strong>Departments of the Xyna Factory</strong>]]
+[[images/XynaFactory_Structure.svg|thumbnail|right|500px|<strong>Departments of the Xyna Factory</strong>]]
 
 The [[Xyna Factory]] is subdivided into 13 different Departments. A Department integrates similar functionality that belongs together. One Department is further subdivided by [[Section|Sections]] and [[Function Group|Function Groups]], that provide a hierarchical system to further organize content and functionality.
 

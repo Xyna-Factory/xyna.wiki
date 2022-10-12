@@ -1,11 +1,11 @@
-[[File:Mapping.png|thumb|right|<strong>Figure 1: </strong> Mapping Example]]
+[[images/Mapping.png|thumb|right|<strong>Figure 1: </strong> Mapping Example]]
 ''Mappings'' are [[Modeling Blocks]] inside [[Workflow|Workflows]] that are typically used to create or transform [[Parameter|parameters]]. They offer the opportunity to directly model copying or simple calculations between given [[Input Parameter|Input]] and [[Output Parameter|Output Parameters]]. The possibilities of [[Formula Modeling]] will help to create complex mapping instructions.
 
 ==Create a Mapping==
-[[File:Mapping_FromPrototypeService.png|thumb|right|<strong>Figure 2: </strong> Prototype Service]]
+[[images/Mapping_FromPrototypeService.png|thumb|right|<strong>Figure 2: </strong> Prototype Service]]
 
 There are two ways to create a Mapping:
-*Drag the ''Mapping'' symbol [[File:Toolbar_Icon_Mapping.svg|24px|Mapping|link=]] out of the [[Workflow Icon Bar|icon bar]] into the Workflow and add [[Input Parameter|Input Parameters]] and [[Output Parameter|Output Parameters]].
+*Drag the ''Mapping'' symbol [[images/Toolbar_Icon_Mapping.svg|24px|Mapping|link=]] out of the [[Workflow Icon Bar|icon bar]] into the Workflow and add [[Input Parameter|Input Parameters]] and [[Output Parameter|Output Parameters]].
 *Alternatively it can be created from a [[Prototype Service]]. Therefor insert a Prototype Service into the Workflow and add Input Parameters and Output Parameters (cf. fig. 2). Then open the [[Context Menu|context menu]] of the Prototype Service and choose ''Convert into Mapping''. After that, the Prototype Service will be replaced by a Mapping.
 
 ==Add Formulas==

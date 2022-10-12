@@ -2,7 +2,7 @@
 ===Refactoring across Applications===
 
 
-[[File:Refactoring_Accross_Applications.svg|thumbnail|none| 790px | Illustration of complex refactoring procedure where multiple applications are involved]]
+[[images/Refactoring_Accross_Applications.svg|thumbnail|none| 790px | Illustration of complex refactoring procedure where multiple applications are involved]]
 
 
 ===Performing Refactorings===

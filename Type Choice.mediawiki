@@ -1,9 +1,9 @@
-[[File:ControlStructure_Choice.svg|thumb|right|<strong>Figure 1</strong>]]
+[[images/ControlStructure_Choice.svg|thumb|right|<strong>Figure 1</strong>]]
 The ''Type Choice'' is a [[Control Structures|Control Structure]] that can be used in the [[Xyna Process Modeller]] while [[Modeling|modeling]] a [[Workflow]].
 
 With Type Choices you have the possibility to perform a specific action depending on the presence of a specific [[Data Type]]. For each derived Data Type a different course of action can be taken.
 
-To insert a Type Choice, drag the ''Type Choice'' symbol [[File:Toolbar_Icon_InsertChoice.svg|32px]] from the [[Workflow Icon Bar|icon bar]] into the Workflow. Then drag a Data or Exception Type onto the Anytype Variable. One lane will automatically be created for each inheriting Data or Exception Type, as well as the Base type.
+To insert a Type Choice, drag the ''Type Choice'' symbol [[images/Toolbar_Icon_InsertChoice.svg|32px]] from the [[Workflow Icon Bar|icon bar]] into the Workflow. Then drag a Data or Exception Type onto the Anytype Variable. One lane will automatically be created for each inheriting Data or Exception Type, as well as the Base type.
 
 Please note: At runtime, the lane with the most specific Data Type matching the input is chosen. If there is no matching lane, the process will be terminated with a runtime exception.
 

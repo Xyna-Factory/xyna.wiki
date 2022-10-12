@@ -1,4 +1,4 @@
-[[File:ModelingBlock_Subworkflow.png|thumb|right|<strong>Figure 1: </strong> Subworkflow call]]
+[[images/ModelingBlock_Subworkflow.png|thumb|right|<strong>Figure 1: </strong> Subworkflow call]]
 In terms of [[Modeling|modeling]] a ''Subworkflow'' is a [[Workflow]] [[Process Step]] inside of another Workflow (se fig. 1). Using Subworkflows as [[Modeling Blocks]], you are able to model a fractal structure of [[Service|Services]].
 
 ===Recursion===

@@ -1,5 +1,5 @@
-[[File:DeploymentItems_Resolution.png|thumb|<strong>Figure 1: </strong> ''Deployment State'' subpanel (inside [[Detail View]] or ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section)]]<!--[[File:Panel_DeploymentState_marks.png|thumb|<strong>Figure 2: </strong> Deployment State Overview in Xyna Process Modeller<br><strong>(A)</strong> Select Runtime Context, <strong>(B)</strong> Filter fully qualified name or Deployment State, <strong>(C)</strong> Filter items with open Tasks, <strong>(D)</strong> List of Deployment Items]]-->
-[[File:XFM_DeploymentItems.png|thumb|<strong>Figure 3: </strong> Deployment Items in Xyna Factory Manager]]
+[[images/DeploymentItems_Resolution.png|thumb|<strong>Figure 1: </strong> ''Deployment State'' subpanel (inside [[Detail View]] or ''[[Xyna Factory Manager#Deployment Items|Deployment Items]]'' section)]]<!--[[images/Panel_DeploymentState_marks.png|thumb|<strong>Figure 2: </strong> Deployment State Overview in Xyna Process Modeller<br><strong>(A)</strong> Select Runtime Context, <strong>(B)</strong> Filter fully qualified name or Deployment State, <strong>(C)</strong> Filter items with open Tasks, <strong>(D)</strong> List of Deployment Items]]-->
+[[images/XFM_DeploymentItems.png|thumb|<strong>Figure 3: </strong> Deployment Items in Xyna Factory Manager]]
 
 
 The ''Deployment State'' is the state of [[Deployment|deployment]] of a [[Deployment Item]], e.g. an [[XMOM Object]]. Deployment Items can have the following states:
