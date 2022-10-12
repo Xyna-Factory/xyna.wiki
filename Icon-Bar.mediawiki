@@ -2,7 +2,7 @@ The ''icon bar'' is the bar on the left side of the [[Xyna Process Modeller]]. I
 
 [[File:iconcreatepng.png|center|Create new]]
 
-[[File:images/iconcreatepng.png]]
+[[File:images/iconcreatepng.png|center|Create new]]
 
 [[File:images/iconcreate.svg]]
 
