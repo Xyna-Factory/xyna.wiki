@@ -1,5 +1,9 @@
 The ''icon bar'' is the bar on the left side of the [[Xyna Process Modeller]]. Its content is dependent on what type of document is currently open. Following commands are available for any type of document:
 
+[[File:iconcreatetwopng.png]]
+
+[[File:images/iconcreatepng.png]]
+
 [[File:images/iconcreate.svg]]
 
 [[File:iconcreate.svg]]
