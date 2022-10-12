@@ -1,4 +1,4 @@
-[[Xyna Factory]] &nbsp;&nbsp;&nbsp; [[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures‏‎|Control-Structures‏‎]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
+[[Xyna Factory]] &nbsp;&nbsp;&nbsp; [[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures‏‎|Control Structures‏‎]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
 
 [[Workflow|Workflow]] &nbsp;&nbsp; [[Data Type|Data Type]] &nbsp;&nbsp; [[XMOM Object|XMOM Object]] &nbsp;&nbsp; [[Order Type]] &nbsp;&nbsp; [[Workspace]]
 
