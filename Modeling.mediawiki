@@ -21,7 +21,7 @@ It is also possible to copy and paste objects via <kbd>Ctrl+C</kbd> and <kbd>Ctr
 Most of the Modeling Blocks provide a labeling area, where the user is invited to change the given label to a functional and user-friendly description of the used Modeling Block: Double click on the label to modify it. To finalize the editing press <kbd>Enter</kbd> or click outside the text input field.
 
 ===Detail Level===
-[[images/View_Options_menu.png|thumb|<strong>Show/Hide details in modelling view]]
+[[images/View_Options_menu.png|thumb|<strong>Show/Hide details in modeling view]]
 You can show full paths of objects by toggling ''Show/Hide Paths inside Workflow'' in the [[Context Menu|context menu]] on the top right of the Workflow label.
 
 ===Undo and Redo===
