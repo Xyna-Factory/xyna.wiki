@@ -1,4 +1,4 @@
-''Xyna Properties'' are the central configuration parameters of a [[Xyna Factory]] instance. They rule important settings like IP adresses used by Xyna Factory interfaces, global timeouts, etc. It is also possible to define custom Xyna Properties. 
+''Xyna Properties'' are the central configuration parameters of a [[Xyna Factory]] instance. They rule important settings like IP addresses used by Xyna Factory interfaces, global timeouts, etc. It is also possible to define custom Xyna Properties. 
 
 A Xyna Property can have different types of values:
 * String
