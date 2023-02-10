@@ -30,12 +30,12 @@ From an [https://en.wikipedia.org/w/index.php?title=Management_information_base&
 From an [https://en.wikipedia.org/w/index.php?title=XML_Schema_%28W3C%29&oldid=691198527 XSD], a [[Data Type]] will be created for each XSD type. These Data Types can be imported to an existing [[Workspace]] or (if [[Modularization]] is supported) be part of a new [[Application]], which can be used as [[Requirement]].
 
 There are the following import parameters:
-* ''name'': Unique Name of the Data Model. Will be part of the type path of the generated Data Types. (mandatory, type=String)
-* ''workspaces'': workspaces to generate or copy into (optional, type=List, default=default workspace)
-* ''basePath'': Base path of generated types (optional, type=String, default="xdnc.model.xsd")
-* ''pathCustomization'': Customization of xmom-path, e.g. '/#basepath/#name/#nshost/#nspath' (optional, type=EnumCombination, default=/#basepath/#name/#nshost/#nspath)
+* ''name'': Unique Name of the Data Model. Will be part of the type path of the generated Data Types. (mandatory, type=String) '''Syntax''': <code>name="<myName>"</code>
+* ''workspaces'': workspaces to generate or copy into (optional, type=List, default=default workspace) '''Syntax''': <code>workspaces=<myWS1>,<myWS2>...</code>
+* ''basePath'': Base path of generated types (optional, type=String, default="xdnc.model.xsd") '''Syntax''': <code>basePath=<myBasePath></code>
+* ''pathCustomization'': Customization of xmom-path, e.g. '/#basepath/#name/#nshost/#nspath' (optional, type=EnumCombination, default=/#basepath/#name/#nshost/#nspath) '''Syntax''': <code>pathCustomization='/<my.path>/<name>/<myhost>/<revhost>/<noversion>/<prefix>/<suffix>'</code>
 ** ''basepath'': Basepath as in parameter 'basePath'
-** ''name'': Name of Data Model as in parameter 'name'
+** ''name'': Name of Data Model as in parameter 'name' 
 ** ''nshost'': Host from XSD-namespace
 ** ''nsrevhost'': Host from XSD-namespace in reverse order
 ** ''nspath'': Path from XSD-namespace
@@ -43,25 +43,27 @@ There are the following import parameters:
 ** ''type_prefix'': Prefix from type name (till first uppercase letter)
 ** ''type_suffix'': Suffix from type name (from last uppercase letter)
 * ''labelCustomization'': Customization of labels (optional, type=EnumMap, default=)
-** ''suffixForAttribute'': Labels for attributes get this suffix
-** ''suffixForOptional'': Optional elements get this suffix
-** ''uppercaseFirstLetter'': Label starts with uppercase letter
-* ''overwrite'': Overwrites an existing data model with the same name (optional, type=Boolean, default=false)
-* ''overwriteDataTypes'': Overwrites existing data types (optional, type=Boolean, default=false)
-* ''noImport'': No Import, only analysis of xsds (optional, type=Boolean, default=false)
-* ''information'': Print informations (optional, type=EnumSet, default=ListXSDs, ListNamespaces, ListDatatypes, ListDatatypeTree)
+** ''suffixForAttribute'': Labels for attributes get this suffix '''Syntax''': <code>labelCustomization=suffixForAttribute=<mySuffix></code>
+** ''suffixForOptional'': Optional elements get this suffix '''Syntax''': <code>labelCustomization=suffixForAttribute=<mySuffixForAttributes></code>
+** ''uppercaseFirstLetter'': Label starts with uppercase letter '''Syntax''': <code>labelCustomization=suffixForAttribute=[true]|[false]</code>
+* ''overwrite'': Overwrites an existing data model with the same name (optional, type=Boolean, default=false) '''Syntax''': <code>overwrite=[true]|[false]</code>
+* ''overwriteDataTypes'': Overwrites existing data types (optional, type=Boolean, default=false) '''Syntax''': <code>overwriteDataTypes=[true]|[false]</code>
+* ''noImport'': No Import, only analysis of xsds (optional, type=Boolean, default=false) noImport=[true]|[false]
+* ''information'': Print informations (optional, type=EnumSet, default=ListXSDs, ListNamespaces, ListDatatypes, ListDatatypeTree) '''Syntax''': <code>information='[ListXSDs], [ListNamespaces], [ListDatatypes], [ListDatatypeTree]'</code>
 ** ''ListXSDs'': List all used XSDs
 ** ''ListNamespaces'': List namespaces and their generated xmom paths
 ** ''ListDatatypes'': List all generated datatypes
 ** ''ListDatatypeTree'': List all generated datatypes as inheritance tree
-* ''generationOptions'': Options to customize the type generation (optional, type=EnumMap, default=)
-** ''expandChoice'': Expand choice to many optional member variables
+* ''generationOptions'': Options to customize the type generation (optional, type=EnumMap, default=) '''Syntax''': <code>generationOptions=expandChoice=[true]|[false] namedSimpleTypes=[true]|[false] includeHiddenTypes=[true]|[false]</code> 
+** ''expandChoice'': Expand choice to many optional member variables 
 ** ''namedSimpleTypes'': Defined simple types will be generated as objects
 ** ''includeHiddenTypes'': Include types not accesible from root elements
-* ''distributeToWorkspaces'': Distribute generated types into workspaces (optional, type=Boolean, default=false)
+* ''distributeToWorkspaces'': Distribute generated types into workspaces (optional, type=Boolean, default=false) '''Syntax''': <code>distributeToWorkspaces=[true]|[false]</code>
 * ''xmlDocumentPath'': deprecated, now constant (optional, type=String, default="xfmg.xfctrl.datamodel.xsd")
 * ''baseTypeName'': deprecated, now constant (optional, type=String, default="xdnc.model.xsd.XSDBaseModel")
-
+====Syntax example for CLI====
+The following shows a syntax example to illustrate the import of a xsd data model on the command line interface:
+<code>./xynafactory.sh importdatamodel -datamodeltype XSD -files /tmp/my.xsd -importParameters name=myModel workspaces=myWS1,myWS2 basePath="myBase" pathCustomization='/xprv.geko.xsd/GeKoAuftrag/myhost/revhost/noversion/prefix/suffix' labelCustomization=suffixForAttribute=suffix labelCustomization=suffixForOptional=opt_suffix labelCustomization=uppercaseFirstLetter=true overwrite=true overwriteDataTypes=true noImport=true information='ListXSDs, ListNamespaces' generationOptions=expandChoice=true generationOptions=namedSimpleTypes=true generationOptions=includeHiddenTypes=true distributeToWorkspaces=true</code>
 ====Not supported XSD Features====
 With XSDs, many different structures can be "conceived". Not all of these features are currently supported by the Xyna Factory during the import (for example, because it is not always possible to map them to the Xyna data model). Ideally, there is a workaround for unsupported features.
 
