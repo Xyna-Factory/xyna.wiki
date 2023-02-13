@@ -11,6 +11,7 @@ Input and Output Parameters can be ''single-valued'' or ''list-valued'':
 Exception Type-based Parameters are marked with a black triangle [[images/XMOMObject_Parameter_Exception.svg|90px|Parameter from Exception Type]|link=] to emphasize their special role.
 
 ==Modeling with Parameters==
+[[images/Autosnapping_connected.png]]
 [[images/Autosnapping_connected.png|thumb|right|<strong>Figure 1: </strong>Connection between source and target Parameters]]
 
 You can specify Input Parameters of a [[Workflow]] by dragging Data Types [[images/XMOMObject_DataType.svg|90px|Data Type|link=]] from somewhere else (e.g. [[Factory Navigation]], [[Search]] or Parameters from other Modeling Blocks) into the Workflow's Input Parameter area. These Parameters can be used in the implementation of the Workflow and have to be passed when calling this Workflow.
