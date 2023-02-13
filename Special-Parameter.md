@@ -42,10 +42,8 @@ Exception Type-based Parameters are marked with a black triangle
 Exception Type\]\|link=\] to emphasize their special role.
 
 ## Modeling with Parameters {#modeling_with_parameters}
+<img align="right" height="100" src="images/Autosnapping_connected.png">
 
-[thumb\|right\|`<strong>`{=html}Figure 1: `</strong>`{=html}Connection
-between source and target
-Parameters](images/Autosnapping_connected.png "wikilink")
 
 You can specify Input Parameters of a [Workflow](Workflow "wikilink") by
 dragging Data Types [90px\|Data
