@@ -25,7 +25,7 @@ The Planning Destination can be set via this [[CLI]]-Command:
 ===Retrieving the Planning Destination for an Order Type via CLI===
 With
 <syntaxhighlight lang="bash">
-./xynafactory.sh listdestinations --applicationName  -dispatcherName   -versionName   -workspaceName    
+./xynafactory.sh listdestinations --applicationName  -dispatcherName   -versionName   -workspaceName
 </syntaxhighlight>
 it is possible to retrieve Planning Destinations for Order Types.
 
