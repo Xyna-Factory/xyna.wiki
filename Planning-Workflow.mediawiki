@@ -33,5 +33,8 @@ it is possible to retrieve Planning Destinations for Order Types.
 Alternatively, you can set the Planning Workflow in the [[Factory Manager|Xyna Factory Manager]] in the section "Order Types" in the details view of an Order Type:
 [[images/PlanningWorkflow.PNG|thumb|none|500px|<strong>Set Planning Workflow</strong>]]
 
+===Monitoring===
+Planning Workflows are not displayed in the Order Overview table. However, subworkflows called by Planning Workflows are shown. Their ''Root Id'' matches the ''Id'' of the Execution Destination.
+
 ==See Also==
 *[[Cleanup|Cleanup]]
