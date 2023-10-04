@@ -31,6 +31,7 @@ If the Monitoring Level is not explicitly set, the default Monitoring Level is u
 or
  ./xynafactory.sh '''setdefmonlvl''' -monitoringLevel <arg>
 
+It will be shown as <code>Use Default</code> or <code>xyna.default.monitoringlevel</code> in ''Order Types'' section of the Xyna Factory Manager
 ==See Also==
 *[[Order Archive]]
 *[[Order Type]]
