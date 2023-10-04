@@ -6,7 +6,7 @@ The ''Order Type'' is the most important property of a [[Xyna Order]] because it
 The following properties can be configured for each Order Type:
 *''[[Planning]]'', ''[[Execution]]'' and ''[[Cleanup]] [[Destination]]'': Which Workflow is to be executed at each [[Master Workflow]] Stage?
 *''[[Priority]]'': Integer between 1 and 10, 10 is the highest priority.
-*''[[Monitoring Level]]'': Level of information stored for each Order of this Order Type.
+*''[[Monitoring Level]]'': Level of information stored for each Order of this Order Type. Can be an integer or a [[Xyna Property]]
 *''[[Capacity|Capacities]]'': Capacities that are allocated by the [[Scheduler]]
 *''Inheritance of Monitoring Level and Priority'': Configures the way sub orders inherit the Monitoring Level and Priority from parent orders.
 
