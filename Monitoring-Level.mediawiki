@@ -11,7 +11,7 @@ The following levels exist:
 *20: Full Audit data is stored in all cases.
 
 ===Management===
-The Monitoring Level can be configured as one of the [[Order Type]] properties in the ''Order Types'' section of the [[Xyna Factory Manager]] or with the [[CLI]]:
+The Monitoring Level can be configured as integer or as [[Xyna Property]] in one of the [[Order Type]] properties in the ''Order Types'' section of the [[Xyna Factory Manager]] or with the [[CLI]]:
 
  ''# Get the currently configured Monitoring Level for a given Order Type''
  ./xynafactory.sh '''getmonitoringlevel''' [-orderType <arg>] [-applicationName <arg>] [-versionName <arg>] [-workspaceName <arg>]
@@ -31,7 +31,7 @@ If the Monitoring Level is not explicitly set, the default Monitoring Level is u
 or
  ./xynafactory.sh '''setdefmonlvl''' -monitoringLevel <arg>
 
-It will be shown as <code>Use Default</code> or <code>xyna.default.monitoringlevel</code> in ''Order Types'' section of the Xyna Factory Manager
+It will be shown as <code>Use Default</code> or <code>xyna.default.monitoringlevel</code> in ''Order Types'' section of the Xyna Factory Manager.
 ==See Also==
 *[[Order Archive]]
 *[[Order Type]]
