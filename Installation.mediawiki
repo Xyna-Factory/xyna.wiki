@@ -5,7 +5,7 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 |+Prerequisits
 ! What !! Version
 |-
-| OS || Oracle Linux or RHEL 7.x, Ubuntu 20.x 64bit
+| OS || Oracle Linux or RHEL 7.x/9.x, Ubuntu 20.x 64bit
 |- 
 | RAM || 1024 MB is minimum
 |-
