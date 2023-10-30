@@ -82,3 +82,90 @@ After successful installation of the prerequisits the installation of the Xyna F
      ALL blackedition topologymodeller
  -xX   [don't] install one or more of the following applications:
      ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice  IOSXRDevice Json JunOSDevice LDAP Mail Net Node OneOSDevice OracleAQ Processing Queue RadiusServer RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools Telnet Timeseries UserSessionMgmt WebSphereMQ XynaPropertyMgmt ZetaFramework;
+
+
+== OS Oracle Linux 7.x ==
+
+The following packages are installed based on the Docker image “oraclelinux:7-slim” :
+
+ # user root
+ yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
+ yum -y update && yum -y upgrade
+ yum install -y zip unzip patch wget openssl nc which xinetd net-tools passwd rsyslog bind-utils vim less telnet
+ yum install -y zulu11-jdk-headless
+ yum clean all
+ groupadd -g 4242 xyna
+ useradd -m -u 4242 -g 4242 -s /bin/bash xyna
+
+== OS Oracle Linux 9.x ==
+
+The following packages are installed based on the Docker image "oraclelinux:9":
+
+ # user root
+ yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
+ yum -y update && yum -y upgrade
+ yum install -y zip unzip patch ant wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
+ yum install -y zulu11-jdk-headless
+ yum clean all
+ groupadd -g 4242 xyna
+ useradd -m -u 4242 -g 4242 -s /bin/bash xyna
+
+==Apache==
+
+The apache are installed using the following commands:
+
+ # user root
+ yum install httpd
+ yum install mod_ssl
+
+===Rewrite===
+
+Create the file /etc/httpd/conf.d/rewrite.conf with the following context:
+
+ <Directory "/var/www/html">
+    Options -Indexes +FollowSymLinks
+    AllowOverride None
+    Require all granted
+    RewriteEngine on
+    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule modeller/. modeller/index.html [L]
+ </Directory>
+ 
+ systemctl restart httpd
+
+==Prerequisits==
+
+The prerequisites are installed using the following commands:
+
+ # user root
+ unzip XynaFactory<VERSION>bundle.zip
+ cd XynaFactory<VERSION>bundle
+ unzip XBE_Prerequisites<VERSION>.zip
+ chown -R xyna:xyna XBE_Prerequisites<VERSION>
+ chmod 777 XBE_Prerequisites<VERSION>/install_prerequisites.sh
+ cd XBE_Prerequisites<VERSION>
+ /install_prerequisites.sh -x
+
+==Server==
+
+The server are installed using the following commands:
+
+ # user xyna
+ cd XynaFactory<VERSION>bundle
+ unzip XynaFactory_<VERSION>.zip
+ chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
+ cd XynaFactory_<VERSION>
+ install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+ 
+==Modeller==
+
+The Modeller are installed using the following commands:
+ 
+ # user root
+ cd XynaFactory<VERSION>bundle
+ unzip modeller.war -d /var/www/html/modeller
+ systemctl restart httpd
+ systemctl status httpd
