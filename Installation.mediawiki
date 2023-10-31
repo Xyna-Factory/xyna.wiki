@@ -191,7 +191,9 @@ The db_connector jar-files are installed using the following commands:
 
 <code>
 # user xyna
+/opt/xyna/xyna_001/server/xynafactory.sh stop
 cd XynaFactory<VERSION>bundle
 chmod +x prepare_db_connector_jars.sh
 ./prepare_db_connector_jars.sh
+/opt/xyna/xyna_001/server/xynafactory.sh start
 </code>
