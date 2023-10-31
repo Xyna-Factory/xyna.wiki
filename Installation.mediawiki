@@ -184,3 +184,14 @@ unzip modeller.war -d /var/www/html/modeller
 systemctl restart httpd
 systemctl status httpd
 </code>
+
+==db_connecor==
+
+The db_connector jar-files are installed using the following commands:
+
+<code>
+# user xyna
+cd XynaFactory<VERSION>bundle
+chmod +x prepare_db_connector_jars.sh
+./prepare_db_connector_jars.sh
+</code>
