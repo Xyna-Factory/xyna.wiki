@@ -87,7 +87,7 @@ After successful installation of the prerequisits the installation of the Xyna F
 == OS Oracle Linux 7.x ==
 
 The following packages are installed based on the Docker image “oraclelinux:7-slim” :
-
+<code>
  # user root
  yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
  yum -y update && yum -y upgrade
@@ -96,7 +96,7 @@ The following packages are installed based on the Docker image “oraclelinux:7-
  yum clean all
  groupadd -g 4242 xyna
  useradd -m -u 4242 -g 4242 -s /bin/bash xyna
-
+</code>
 == OS Oracle Linux 9.x ==
 
 The following packages are installed based on the Docker image "oraclelinux:9":
