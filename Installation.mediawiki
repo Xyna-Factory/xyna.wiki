@@ -185,7 +185,7 @@ systemctl restart httpd
 systemctl status httpd
 </code>
 
-==db_connecor==
+==db_connector==
 
 The db_connector jar-files are installed using the following commands:
 
