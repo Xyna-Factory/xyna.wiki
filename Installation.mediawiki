@@ -172,7 +172,7 @@ chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
 cd XynaFactory_<VERSION>
 install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
 </code>
- 
+
 ==Modeller==
 
 The Modeller are installed using the following commands:
