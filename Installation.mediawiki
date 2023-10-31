@@ -88,40 +88,43 @@ After successful installation of the prerequisits the installation of the Xyna F
 
 The following packages are installed based on the Docker image “oraclelinux:7-slim” :
 <code>
- # user root
- yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
- yum -y update && yum -y upgrade
- yum install -y zip unzip patch wget openssl nc which xinetd net-tools passwd rsyslog bind-utils vim less telnet
- yum install -y zulu11-jdk-headless
- yum clean all
- groupadd -g 4242 xyna
- useradd -m -u 4242 -g 4242 -s /bin/bash xyna
+# user root
+yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
+yum -y update && yum -y upgrade
+yum install -y zip unzip patch wget openssl nc which xinetd net-tools passwd rsyslog bind-utils vim less telnet
+yum install -y zulu11-jdk-headless
+yum clean all
+groupadd -g 4242 xyna
+useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 </code>
+
 == OS Oracle Linux 9.x ==
 
 The following packages are installed based on the Docker image "oraclelinux:9":
-
- # user root
- yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
- yum -y update && yum -y upgrade
- yum install -y zip unzip patch ant wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
- yum install -y zulu11-jdk-headless
- yum clean all
- groupadd -g 4242 xyna
- useradd -m -u 4242 -g 4242 -s /bin/bash xyna
+<code>
+# user root
+yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
+yum -y update && yum -y upgrade
+yum install -y zip unzip patch ant wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
+yum install -y zulu11-jdk-headless
+yum clean all
+groupadd -g 4242 xyna
+useradd -m -u 4242 -g 4242 -s /bin/bash xyna
+</code>
 
 ==Apache==
 
 The apache are installed using the following commands:
-
- # user root
- yum install httpd
- yum install mod_ssl
+<code>
+# user root
+yum install httpd
+yum install mod_ssl
+</code>
 
 ===Rewrite===
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following context:
-
+<code>
  <Directory "/var/www/html">
     Options -Indexes +FollowSymLinks
     AllowOverride None
@@ -133,39 +136,50 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following context:
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule modeller/. modeller/index.html [L]
  </Directory>
- 
- systemctl restart httpd
+</code>
+
+Restart httpd 
+
+<code>
+systemctl restart httpd
+</code>
 
 ==Prerequisits==
 
 The prerequisites are installed using the following commands:
 
- # user root
- unzip XynaFactory<VERSION>bundle.zip
- cd XynaFactory<VERSION>bundle
- unzip XBE_Prerequisites<VERSION>.zip
- chown -R xyna:xyna XBE_Prerequisites<VERSION>
- chmod 777 XBE_Prerequisites<VERSION>/install_prerequisites.sh
- cd XBE_Prerequisites<VERSION>
- /install_prerequisites.sh -x
+<code>
+# user root
+unzip XynaFactory<VERSION>bundle.zip
+cd XynaFactory<VERSION>bundle
+unzip XBE_Prerequisites<VERSION>.zip
+chown -R xyna:xyna XBE_Prerequisites<VERSION>
+chmod 777 XBE_Prerequisites<VERSION>/install_prerequisites.sh
+cd XBE_Prerequisites<VERSION>
+/install_prerequisites.sh -x
+</code>
 
 ==Server==
 
 The server are installed using the following commands:
 
- # user xyna
- cd XynaFactory<VERSION>bundle
- unzip XynaFactory_<VERSION>.zip
- chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
- cd XynaFactory_<VERSION>
- install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+<code>
+# user xyna
+cd XynaFactory<VERSION>bundle
+unzip XynaFactory_<VERSION>.zip
+chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
+cd XynaFactory_<VERSION>
+install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+</code>
  
 ==Modeller==
 
 The Modeller are installed using the following commands:
  
- # user root
- cd XynaFactory<VERSION>bundle
- unzip modeller.war -d /var/www/html/modeller
- systemctl restart httpd
- systemctl status httpd
+<code>
+# user root
+cd XynaFactory<VERSION>bundle
+unzip modeller.war -d /var/www/html/modeller
+systemctl restart httpd
+systemctl status httpd
+</code>
