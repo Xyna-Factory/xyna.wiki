@@ -124,18 +124,19 @@ yum install mod_ssl
 ===Rewrite===
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following context:
+
 <code>
- <Directory "/var/www/html">
-    Options -Indexes +FollowSymLinks
-    AllowOverride None
-    Require all granted
-    RewriteEngine on
-    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
-    RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule modeller/. modeller/index.html [L]
- </Directory>
+<Directory "/var/www/html">
+  Options -Indexes +FollowSymLinks
+  AllowOverride None
+  Require all granted
+  RewriteEngine on
+  RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
+  RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule modeller/. modeller/index.html [L]
+</Directory>
 </code>
 
 Restart httpd 
