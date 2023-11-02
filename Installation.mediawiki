@@ -185,9 +185,9 @@ systemctl restart httpd
 systemctl status httpd
 </code>
 
-==db_connector==
+==DB-Connectors==
 
-The db_connector jar-files are installed using the following commands:
+The DB-Connectors jar-files are installed using the following commands:
 
 <code>
 # user xyna
@@ -196,4 +196,32 @@ cd XynaFactory<VERSION>bundle
 chmod +x prepare_db_connector_jars.sh
 ./prepare_db_connector_jars.sh
 /opt/xyna/xyna_001/server/xynafactory.sh start
+</code>
+
+==Connectionpool==
+
+The dbconnectionpool is created using the following commands:
+
+mysql:
+ CONNECT_STRING="jdbc:mysql://${DB_IP}/xyna"
+mariadb:
+ CONNECT_STRING="jdbc:mariadb://${DB_IP}/xyna?user=xyna&password=xyna"
+
+<code>
+# user xyna
+/opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <SIZE> -type MySQL -user xyna -password xyna
+</code>
+
+==Persistancelayer==
+
+The persistancelayer is created using the following commands:
+
+<code>
+/opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size 5 -type MySQL -user xyna -password xyna
+/opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType DEFAULT -persistenceLayerInstanceName Xyna-Infra-Default-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
+/opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType HISTORY -persistenceLayerInstanceName Xyna-Infra-History-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
+/opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
+/opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderarchive
+/opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaultpersistencelayerid $($XYNA/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-Default-Inst | awk '{ print $2 }')
+/opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaulthistorypersistencelayerid $($XYNA/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-History-Inst | awk '{ print $2 }')
 </code>
