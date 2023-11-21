@@ -162,7 +162,7 @@ cd XBE_Prerequisites<VERSION>
 
 ==Server==
 
-The server are installed using the following commands:
+The server is installed using the following commands:
 
 <code>
 # user xyna
@@ -175,7 +175,7 @@ install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
 
 ==Modeller==
 
-The Modeller are installed using the following commands:
+The Modeller is installed using the following commands:
  
 <code>
 # user root
