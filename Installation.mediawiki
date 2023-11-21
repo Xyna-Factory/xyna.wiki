@@ -1,8 +1,8 @@
 Xyna can be installed in various ways. The most common way is a Linux Server, hosting an Apache server for the gui and the xyna server itself.
 
-==Prerequisits==
+==Prerequisites==
 {| class="wikitable" 
-|+Prerequisits
+|+Prerequisites
 ! What !! Version
 |-
 | OS || Oracle Linux or RHEL 7.x/9.x, Ubuntu 20.x 64bit
@@ -18,8 +18,8 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 | WebServer || Apache 2.4.x
 |}
 
-The best way to start with the installation is to install the Xyna Prerequisits package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to assure, the system is ready for the installation of the Xyna Factory Server.
-Here are the options of the prerequisits package
+The best way to start with the installation is to install the Xyna Prerequisites package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to assure, the system is ready for the installation of the Xyna Factory Server.
+Here are the options of the prerequisites package
  ./install_prerequisites.sh                                                                                                          
   usage: install_prerequisites.sh -nacfgjstuACFGIJSTU -i instance
  -n    dry-run, display the evaluated commandline parameters
@@ -48,7 +48,7 @@ Here are the options of the prerequisits package
  -oO   [don't] install Oracle Instant Client
  -yY   [don't] create /etc/init.d-script and respawning for network-availability-demon
 
-After successful installation of the prerequisits the installation of the Xyna Factory Server can be started. Depending on, what the server is used for, following options can be chosen:
+After successful installation of the prerequisites the installation of the Xyna Factory Server can be started. Depending on, what the server is used for, following options can be chosen:
  ./install_black_edition.sh
  
   usage: "install_black_edition.sh" -nvabpABEP -cdfgqrstCDFGQRST [csv list] -i instance -m merge -3 check
@@ -145,7 +145,7 @@ Restart httpd
 systemctl restart httpd
 </code>
 
-==Prerequisits==
+==Prerequisites==
 
 The prerequisites are installed using the following commands:
 
