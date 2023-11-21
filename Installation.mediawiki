@@ -18,6 +18,11 @@ Xyna can be installed in various ways. The most common way is a Linux Server, ho
 | WebServer || Apache 2.4.x
 |}
 
+=Quick Guide=
+If you just need a reference to install Xyna on a prepared environment, go ahead.
+For a more detailed guide, jump to the installation example in the next section.
+
+==Prerequisites Package: Quick Guide==
 The best way to start with the installation is to install the Xyna Prerequisites package. This package asks interactivly for all installation parameters, contains Apache Ant and Tomcat and executes a number of checks to assure, the system is ready for the installation of the Xyna Factory Server.
 Here are the options of the prerequisites package
  ./install_prerequisites.sh                                                                                                          
@@ -48,6 +53,7 @@ Here are the options of the prerequisites package
  -oO   [don't] install Oracle Instant Client
  -yY   [don't] create /etc/init.d-script and respawning for network-availability-demon
 
+==Xyna Factory Server: Quick Guide==
 After successful installation of the prerequisites the installation of the Xyna Factory Server can be started. Depending on, what the server is used for, following options can be chosen:
  ./install_black_edition.sh
  
@@ -83,7 +89,7 @@ After successful installation of the prerequisites the installation of the Xyna 
  -xX   [don't] install one or more of the following applications:
      ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice  IOSXRDevice Json JunOSDevice LDAP Mail Net Node OneOSDevice OracleAQ Processing Queue RadiusServer RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools Telnet Timeseries UserSessionMgmt WebSphereMQ XynaPropertyMgmt ZetaFramework;
 
-
+=Installation Example=
 == OS Oracle Linux 7.x ==
 
 The following packages are installed based on the Docker image “oraclelinux:7-slim” :
