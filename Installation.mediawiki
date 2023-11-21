@@ -1,6 +1,6 @@
 Xyna can be installed in various ways. The most common way is a Linux Server, hosting an Apache server for the gui and the xyna server itself.
 
-==Prerequisites==
+=Prerequisites=
 {| class="wikitable" 
 |+Prerequisites
 ! What !! Version
