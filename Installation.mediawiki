@@ -185,7 +185,7 @@ install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
 ==Modeller==
 
 The Modeller is installed using the following commands:
- 
+
 <code>
 # user root
 cd XynaFactory<VERSION>bundle
