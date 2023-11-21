@@ -87,6 +87,7 @@ After successful installation of the prerequisites the installation of the Xyna 
 == OS Oracle Linux 7.x ==
 
 The following packages are installed based on the Docker image “oraclelinux:7-slim” :
+
 <code>
 # user root
 yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
@@ -101,6 +102,7 @@ useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 == OS Oracle Linux 9.x ==
 
 The following packages are installed based on the Docker image "oraclelinux:9":
+
 <code>
 # user root
 yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
@@ -115,6 +117,7 @@ useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 ==Apache==
 
 The apache is installed using the following commands:
+
 <code>
 # user root
 yum install httpd
