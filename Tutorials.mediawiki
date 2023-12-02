@@ -4,7 +4,7 @@ The following subjects introduce the various actions that can be taken to develo
 *[[Monitoring]]: How to monitor the successful operation of the processes running on the Xyna Factory during development and production times.
 *[[Managing]]: Besides modeling data types and processes, there are a lot of options to customize the behavior of the whole Xyna Factory.
 *[[Roundtrip]]: A full-fledged development process; from the early phases of development up to a ready-for-production [[Application]].
-*[[OAS-Specifications-‐-Generation-and-Import]]: How to generate and import applications from OAS conform specifications 
+*[[OAS-Specifications-‐-Generation-and-Import]]: How to generate and import applications from OAS conform specifications. 
 
 ==See Also==
 *[[Modeling Hints]]
