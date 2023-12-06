@@ -91,6 +91,11 @@ The derived datatype from step 3 is still abstract. The abstract services must b
 
 ![BlankImplWf](https://github.com/Xyna-Factory/xyna/assets/152617491/f276cb78-b082-4245-8e43-f154769d6822)
 
+4. Implement the method. An example implementation may look as follows:
+
+![GET-Wf_Impl](https://github.com/Xyna-Factory/xyna/assets/152617491/2df805e3-16c7-4fec-8bc7-349767d84fd5)
+
+
 
 
 
