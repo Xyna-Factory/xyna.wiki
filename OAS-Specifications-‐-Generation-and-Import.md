@@ -18,16 +18,29 @@ To start the import process a specification file muste be passed to the generato
 
 ![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/61168022-d409-40cb-b356-29df43e986a0)
 
-## Step 2 - Derivation of the abstract datatype
+## Step 2 - Create new workspace for the implementation
+
+The next step is to create a workspace will be used for your implementation workflows. This is necessary because applications are readonly in Xyna.
+Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be found on the left hand side (see image below).
+![CreateNewWorkspace](https://github.com/Xyna-Factory/xyna/assets/152617491/f71fb1fd-195c-4733-8c48-662168813a34)
+
+Now click on the plus button on the top right corner to create a new workspace (see image below).
+![CreateNewWorkspace2](https://github.com/Xyna-Factory/xyna/assets/152617491/2c5d9790-e87e-4a18-8104-2bf801950719)
+
+
+## Step 3 - Derivation of the abstract datatype
 
 The import process generates an abstract datatype which contains the methods your api will expose as abstract services.
 These methods are defined within your specification file (e.g. GET /resource) and structured via the "tags" keyword.
 For every tag defined in your specification one abstract datatype is created inside Xyna. 
 This abstract datatype is needed to dispatch incoming requests to the implemented business logic, which was not existent at generation time, at runtime.
 
-The first step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type".
+The second step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and navigate to the generated abstract datatype
 
 ![ProcessModeller_DeriveAbstractDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/1d66ec33-47ae-4a5a-b3c3-36444457e7cb)
+
+
+
 
 
 
