@@ -10,6 +10,7 @@ Once all applications have been generated and imported into Xyna, several steps 
 
 ![OpenApi Generator](https://github.com/Xyna-Factory/xyna/assets/152617491/efa88e5b-b524-430f-973c-4f5eee285607)
 
+
 ## Step 1 - Import Specification File
 
 The figure below shows the import mask for OAS/TMF specification files. 
@@ -17,6 +18,11 @@ The generation and import process can be started by navigating to the tab "OAS I
 To start the import process a specification file muste be passed to the generator. Therefore [WIP]...
 
 ![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/61168022-d409-40cb-b356-29df43e986a0)
+
+After the import process has completed successfully, three applications are available in Xyna. 
+* The datamodel application contains Xyna datatypes for every object defined in the specifications schema section.
+* The provider application (see image below) contains the "OAS Filter" instance, the abstract path instance datatype and the response/request datatypes. ![oas_example_app_prov](https://github.com/Xyna-Factory/xyna/assets/152617491/ac9ef5c8-9a3f-4550-85db-2c06a54ce74b)
+
 
 ## Step 2 - Create new workspace for the implementation
 
