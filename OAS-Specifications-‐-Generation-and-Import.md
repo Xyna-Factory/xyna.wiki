@@ -25,9 +25,14 @@ Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be fou
 
 ![CreateNewWorkspace](https://github.com/Xyna-Factory/xyna/assets/152617491/f71fb1fd-195c-4733-8c48-662168813a34)
 
-Now click on the plus button on the top right corner to create a new workspace (see image below).
+Now click on the plus button in the top right corner to create a new workspace (see image below). Give it a descriptive name related to your application.
+For instance, when implementing the provider application workflows for the example API, this could be "Example_API_Provider_Impl".
 
 ![CreateNewWorkspace2](https://github.com/Xyna-Factory/xyna/assets/152617491/2c5d9790-e87e-4a18-8104-2bf801950719)
+
+
+
+
 
 
 ## Step 3 - Derivation of the abstract datatype
