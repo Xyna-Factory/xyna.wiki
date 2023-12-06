@@ -31,7 +31,7 @@ After the import process has completed successfully, three applications are avai
 
 ## Step 2 - Create new workspace for the implementation
 
-The next step is to create a workspace will be used for your implementation workflows. This is necessary because applications are readonly in Xyna.
+The next step is to create a workspace that will be used for your implementation workflows. This is necessary because applications are readonly in Xyna.
 Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be found on the left hand side (see image below).
 
 ![CreateNewWorkspace](https://github.com/Xyna-Factory/xyna/assets/152617491/f71fb1fd-195c-4733-8c48-662168813a34)
