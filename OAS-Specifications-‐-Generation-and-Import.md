@@ -5,6 +5,6 @@ This page provides an overview of the process of generating applications from OA
 
 ![OpenApi Generator](https://github.com/Xyna-Factory/xyna/assets/152617491/efa88e5b-b524-430f-973c-4f5eee285607)
 
+## Step 1 - Import Specification File
 
-
-
+![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/598398b4-906f-4568-8eac-e3b19cd6f7ff)
