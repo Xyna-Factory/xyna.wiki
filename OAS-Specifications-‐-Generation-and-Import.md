@@ -95,6 +95,19 @@ The derived datatype from step 3 is still abstract. The abstract services must b
 
 ![GET-Wf_Impl](https://github.com/Xyna-Factory/xyna/assets/152617491/2df805e3-16c7-4fec-8bc7-349767d84fd5)
 
+The image above shows a simple example implementation that queries a generic ressource storable from the database by its's provider app name and version and maps it to a generated response datatype (GET /resource1 Response 200 OK). This response datatype extends the generic response datatype "GET /resource1 Response".
+
+One important step that must be performed in every implementation workflow is to handle all exceptions except for "Server Exception" and "Exception". Since the imported specification file does not include a proper error response, the signature response datatype is returned instead.
+
+5. When the workflow is finished click on the cog symbol to save and deploy the workflow.
+
+6. Switch back to the derived datatype and click in the field "Reference". Select the workflow you deployed in step (5).
+
+7. Deploy the derived datatype and repeat steps (1) to (6) for every inherited service until all services are overridden.
+
+8. Click deploy to save and deploy the derived datatype.
+
+## Step 5 - Deploy the filter instance
 
 
 
