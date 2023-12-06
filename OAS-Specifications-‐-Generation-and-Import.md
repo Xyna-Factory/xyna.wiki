@@ -13,7 +13,7 @@ Once all applications have been generated and imported into Xyna, several steps 
 ## Step 1 - Import Specification File
 
 The figure below shows the import mask for OAS/TMF specification files. 
-The generation and import process can be started by navigating to the tab "OAS Import" on the left-hand side of the Xyna Factory Manager GUI.
+The generation and import process can be started by navigating to the tab "OAS Import" on the left-hand side in the Xyna Factory Manager GUI.
 To start the import process a specification file muste be passed to the generator. Therefore [WIP]...
 
 ![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/61168022-d409-40cb-b356-29df43e986a0)
