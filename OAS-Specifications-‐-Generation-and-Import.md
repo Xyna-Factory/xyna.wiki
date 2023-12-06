@@ -52,11 +52,6 @@ The result should look similar:
 ![workspace_oas_example_provider_impl02](https://github.com/Xyna-Factory/xyna/assets/152617491/4da28255-267a-4835-9093-6345ceef238c)
 
 
-
-
-
-
-
 ## Step 3 - Derivation of the abstract datatype
 
 The import process generates an abstract datatype which contains the methods your api will expose as abstract services.
