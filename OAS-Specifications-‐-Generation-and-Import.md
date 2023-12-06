@@ -65,6 +65,17 @@ Click on the details symbol [i] on the right hand side of the screen.
 
 ![AbstractDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/b43bc32a-f0a0-4c97-a027-10c7019a61ee)
 
+1. Copy the fully qualified name, switch back to the opened new datatype and paste the fqn into the field Base Type. 
+2.  Fill up the field "Label" using the same label that is used for the abstract datatype and append "Impl". This is not strictly necessary but a good naming convention to keep track of the datatypes.
+3. Fill in the field "path": xmcp.oas
+4. Hit the first cog symbol in the upper left corner to deploy the datatype
+
+This process is depicted below:
+![DerivedDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/033b9081-0a3f-4ead-9340-d6e69e171807)
+
+
+
+
 
 
 
