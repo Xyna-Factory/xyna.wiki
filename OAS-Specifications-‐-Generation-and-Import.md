@@ -74,6 +74,16 @@ The result should look like:
 
 ![DerivedDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/033b9081-0a3f-4ead-9340-d6e69e171807)
 
+## Step 4 - Implementing the endpoints 
+The derived datatype from step 3 is still abstract. The abstract services must be overriden by the manual implementation.
+![ImplementationOfDerivedDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/d39ae049-cd25-45de-a258-187ff6965b53)
+
+1. Click on a path instance method under "Inherited Services" and hit the button "Override". The window should change:
+
+![OverriddenService](https://github.com/Xyna-Factory/xyna/assets/152617491/476d43ad-bb52-4fe2-ac04-1fa2a1dc9835)
+
+2.
+
 
 
 
