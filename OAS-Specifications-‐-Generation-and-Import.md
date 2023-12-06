@@ -59,9 +59,12 @@ These methods are defined within your specification file (e.g. GET /resource) an
 For every tag defined in your specification one abstract datatype is created inside Xyna. 
 This abstract datatype is needed to dispatch incoming requests to the implemented business logic, which was not existent at generation time, at runtime.
 
-The second step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and navigate to the generated abstract datatype
+The second step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and navigate to the generated abstract datatype. It is located directly under the folder "xmcp/oas".
 
-![ProcessModeller_DeriveAbstractDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/1d66ec33-47ae-4a5a-b3c3-36444457e7cb)
+Click on the details symbol [i] on the right hand side of the screen. 
+
+![AbstractDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/b43bc32a-f0a0-4c97-a027-10c7019a61ee)
+
 
 
 
