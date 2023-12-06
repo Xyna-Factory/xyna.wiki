@@ -22,9 +22,11 @@ To start the import process a specification file muste be passed to the generato
 
 The next step is to create a workspace will be used for your implementation workflows. This is necessary because applications are readonly in Xyna.
 Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be found on the left hand side (see image below).
+
 ![CreateNewWorkspace](https://github.com/Xyna-Factory/xyna/assets/152617491/f71fb1fd-195c-4733-8c48-662168813a34)
 
 Now click on the plus button on the top right corner to create a new workspace (see image below).
+
 ![CreateNewWorkspace2](https://github.com/Xyna-Factory/xyna/assets/152617491/2c5d9790-e87e-4a18-8104-2bf801950719)
 
 
