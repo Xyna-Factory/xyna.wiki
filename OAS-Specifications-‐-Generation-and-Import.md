@@ -59,18 +59,19 @@ These methods are defined within your specification file (e.g. GET /resource) an
 For every tag defined in your specification one abstract datatype is created inside Xyna. 
 This abstract datatype is needed to dispatch incoming requests to the implemented business logic, which was not existent at generation time, at runtime.
 
-The second step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and navigate to the generated abstract datatype. It is located directly under the folder "xmcp/oas".
-
-Click on the details symbol [i] on the right hand side of the screen. 
+1. create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and 
+2. navigate to the generated abstract datatype and open it. It is located directly under the folder "xmcp/oas".
+3. Click on the details symbol [i] on the right hand side of the screen. 
 
 ![AbstractDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/b43bc32a-f0a0-4c97-a027-10c7019a61ee)
 
-1. Copy the fully qualified name, switch back to the opened new datatype and paste the fqn into the field Base Type. 
-2.  Fill up the field "Label" using the same label that is used for the abstract datatype and append "Impl". This is not strictly necessary but a good naming convention to keep track of the datatypes.
-3. Fill in the field "path": xmcp.oas
-4. Hit the first cog symbol in the upper left corner to deploy the datatype
+4. Copy the fully qualified name, switch back to the opened new datatype (step 1) and paste the fqn into the field Base Type. 
+5. Fill up the field "Label" using the same label that is used for the abstract datatype and append "Impl". This is not strictly necessary but a good naming convention to keep track of the datatypes.
+6. Fill up the field "path": xmcp.oas
+7. Hit the first cog symbol in the upper left corner to deploy the datatype
 
 This process is depicted below:
+
 ![DerivedDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/033b9081-0a3f-4ead-9340-d6e69e171807)
 
 
