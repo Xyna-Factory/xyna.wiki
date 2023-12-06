@@ -109,6 +109,8 @@ One important step that must be performed in every implementation workflow is to
 
 ## Step 5 - Deployment of the filter instance
 
+`./xynafactory.sh deployfilter -workspaceName 'OAS_Example_API_Provider_Impl' -filterName 'OASFilter' -filterInstanceName 'OAS_Example_Filter' -triggerInstanceName 'OASEntry_4210'`
+
 
 
 
