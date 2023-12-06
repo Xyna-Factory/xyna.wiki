@@ -76,13 +76,21 @@ The result should look like:
 
 ## Step 4 - Implementing the endpoints 
 The derived datatype from step 3 is still abstract. The abstract services must be overriden by the manual implementation.
+
 ![ImplementationOfDerivedDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/d39ae049-cd25-45de-a258-187ff6965b53)
 
 1. Click on a path instance method under "Inherited Services" and hit the button "Override". The window should change:
 
 ![OverriddenService](https://github.com/Xyna-Factory/xyna/assets/152617491/476d43ad-bb52-4fe2-ac04-1fa2a1dc9835)
 
-2.
+2. Set the "Implementation Type" to "Reference". A Plus symbol should appear:
+
+![implementationtype](https://github.com/Xyna-Factory/xyna/assets/152617491/e583251c-ce35-4199-ac27-c4e515b51750)
+
+3. Clicking on the plus symbol "Open new workflow with matching signature" opens a new blank workflow with the correct signature (inputs/outpus) for the manual implementation workflow. Leave the derived datatype open in the background. The implementation workflow schould look like this:
+
+![BlankImplWf](https://github.com/Xyna-Factory/xyna/assets/152617491/f276cb78-b082-4245-8e43-f154769d6822)
+
 
 
 
