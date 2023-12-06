@@ -20,6 +20,15 @@ To start the import process a specification file muste be passed to the generato
 
 ## Step 2 - Derivation of the abstract datatype
 
+The import process generates an abstract datatype which contains the methods your api will expose as abstract services.
+These methods are defined within your specification file (e.g. GET /resource) and structured via the "tags" keyword.
+For every tag defined in your specification one abstract datatype is created inside Xyna. 
+This abstract datatype is needed to dispatch incoming requests to the implemented business logic, which was not existent at generation time, at runtime.
+
+The first step is to create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type".
+
+![ProcessModeller_DeriveAbstractDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/1d66ec33-47ae-4a5a-b3c3-36444457e7cb)
+
 
 
 
