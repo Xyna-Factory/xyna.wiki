@@ -3,6 +3,11 @@ This page provides an overview of the process of generating applications from OA
 
 ## Process Overview
 
+Below you can find an overview of import process of a specification file. The specification must be either a Yaml or JSON file. 
+In the first step the generator reads the specification file and generates one or multiple applications, which are imported into Xyna automatically.
+Once all applications have been generated and imported into Xyna, several steps must be performed manually to implement business logic and to expose the api.
+
+
 ![OpenApi Generator](https://github.com/Xyna-Factory/xyna/assets/152617491/efa88e5b-b524-430f-973c-4f5eee285607)
 
 ## Step 1 - Import Specification File
