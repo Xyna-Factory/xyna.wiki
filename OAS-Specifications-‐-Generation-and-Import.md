@@ -70,7 +70,7 @@ This abstract datatype is needed to dispatch incoming requests to the implemente
 6. Fill up the field "path": xmcp.oas
 7. Hit the first cog symbol in the upper left corner to deploy the datatype
 
-This result should look like:
+The result should look like:
 
 ![DerivedDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/033b9081-0a3f-4ead-9340-d6e69e171807)
 
