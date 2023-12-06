@@ -20,10 +20,13 @@ To start the import process a specification file muste be passed to the generato
 ![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/61168022-d409-40cb-b356-29df43e986a0)
 
 After the import process has completed successfully, three applications are available in Xyna. 
-* The datamodel application contains Xyna datatypes for every object defined in the specifications schema section. 
+* The datamodel application contains Xyna datatypes for every object defined in the specifications schema section: 
 ![oas_example_datamodel](https://github.com/Xyna-Factory/xyna/assets/152617491/d6627d93-4c13-4b25-98c2-015a9e006803)
 
-* The provider application (see image below) contains the "OAS Filter" instance, the abstract path instance datatype and the response/request datatypes. ![oas_example_app_prov](https://github.com/Xyna-Factory/xyna/assets/152617491/ac9ef5c8-9a3f-4550-85db-2c06a54ce74b)
+* The provider application contains the "OAS Filter" instance, the abstract path instance datatype and the response/request datatypes: ![oas_example_app_prov](https://github.com/Xyna-Factory/xyna/assets/152617491/ac9ef5c8-9a3f-4550-85db-2c06a54ce74b)
+
+*  The client application contains request/response datatypes and workflows for the case Xyna acts as a client: 
+![oas_example_client_app](https://github.com/Xyna-Factory/xyna/assets/152617491/189c2405-7fc3-4e02-afa1-6baaa0255d0b)
 
 
 ## Step 2 - Create new workspace for the implementation
