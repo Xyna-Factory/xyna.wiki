@@ -107,7 +107,7 @@ One important step that must be performed in every implementation workflow is to
 
 8. Click deploy to save and deploy the derived datatype.
 
-## Step 5 - Deploy the filter instance
+## Step 5 - Deployment of the filter instance
 
 
 
