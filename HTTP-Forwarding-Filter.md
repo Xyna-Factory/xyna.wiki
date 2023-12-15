@@ -1,4 +1,4 @@
-## Using the Xyna HTTPForwarding Filter to publish a service
+## How to use the Xyna HTTPForwarding Filter to publish a service
 
 Task: An existing workflow in the Xyna Factory shall be published as a REST Interface
 
