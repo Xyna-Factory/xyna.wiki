@@ -29,6 +29,6 @@ The following steps do the job:
         2. Output-Parameters: xact.templates.Document, xact.http.Header, xact.http.enums.statuscode.HTTPStatusCode
     2. Call the workflow you want to publish
 4. Create the ordertype in the Factory Manager, which maps the incoming requests to the dispatcher workflow:
-    Name: xact.http.ProcessHTTPRequest.port=4220	(port value must be the value used for the trigger instance)
-    Execution Destination: Full qualified name of the dispatcher workflow (the one created in step 3)
+    * Name: xact.http.ProcessHTTPRequest.port=4220	(port value must be the value used for the trigger instance)
+    * Execution Destination: Full qualified name of the dispatcher workflow (the one created in step 3)
 
