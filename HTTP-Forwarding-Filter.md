@@ -37,4 +37,5 @@ Alternatively, you can create the trigger instance via the GUI (Factory Manager 
 4. Create the ordertype in the Factory Manager, which maps the incoming requests to the dispatcher workflow:
     * Name: *xact.http.ProcessHTTPRequest.port=4220*	(port value must be the value used for the trigger instance)
     * Execution Destination: Full qualified name of the dispatcher workflow (the one created in step 3)
-
+5. Test the filter: You can test your filter setup using cURL via the example command
+ curl --location 'http://<your server address>/hello1.html'
