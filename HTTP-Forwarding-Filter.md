@@ -20,6 +20,7 @@ The following steps do the job:
     This command creates a trigger instance with name "Http_OAS4220", which listens to the port 4220. This trigger instance is deployed in the same workspace as the workflow.
 
 Alternatively, you can create the trigger instance via the GUI (Factory Manager / Trigger):
+
 ![image](https://github.com/Xyna-Factory/xyna/assets/96302186/b829a4b8-5f0d-4c6b-94a3-7e656687ebaf)
 
   
