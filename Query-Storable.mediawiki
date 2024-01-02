@@ -24,5 +24,6 @@ You can show the documentation area by toggling ''Show/Hide Documentation Area''
 *[[Formula Modeling]]
 *[[Storable]]
 *[[Store Storable]]
+*[[Update Storable]]
 *[[Delete Storable]]
 *[[Service]]
