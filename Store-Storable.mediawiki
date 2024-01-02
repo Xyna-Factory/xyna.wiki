@@ -19,6 +19,7 @@ Modifications shall be made in a historized version (e.g. a status update). An a
 
 ==See Also==
 *[[Query Storable]]
+*[[Update Storable]]
 *[[Delete Storable]]
 *[[Storable]]
 *[[Service]]
