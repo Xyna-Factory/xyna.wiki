@@ -24,5 +24,6 @@ If there is a [[Data Type]] ''Device'' inheriting from ''xnwh.persistence.Storab
 ==See Also==
 *[[Query Storable]]
 *[[Store Storable]]
+*[[Update Storable]]
 *[[Storable]]
 *[[Service]]
