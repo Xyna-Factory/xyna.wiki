@@ -1,3 +1,4 @@
+==SNMP==
 The [[Xyna Factory]] can be monitored via [https://en.wikipedia.org/w/index.php?title=Simple_Network_Management_Protocol&oldid=699153672 SNMP] if the ''SNMP Statistics'' [[Standard Applications|Standard Application]] is installed.
 
 Example Request:
