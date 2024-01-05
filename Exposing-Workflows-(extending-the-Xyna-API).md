@@ -3,6 +3,7 @@
 In order to expose custom Workflows via Xyna's REST interface to any northbound interface, the following steps are necessary:
 
 1. Create a [Trigger Instance](https://github.com/Xyna-Factory/xyna/wiki/Trigger) using the existing [HTTP Trigger](https://github.com/Xyna-Factory/xyna/wiki/HTTP-Trigger), delivered with Xyna:
+
 `./xynafactory.sh deploytrigger -workspaceName <workspace name> -triggerName Http -triggerInstanceName <desired name of trigger instance> -startParameters port=<number of port>`
 
 ### Example
@@ -23,9 +24,9 @@ Filter Instances do not necessarily have to live in the same Runtime Context as 
 
 3.1. Define the input signature (do not change the order of parameters):
 
-# URL-path (xact.http.URLPath)
-# host (base.Host)
-# Port (base.Port)
-# Http Method (xact.http.enums.httpmethods.HTTPMethod)
-# Header (xact.http.Header)
-# Document (xact.templates.Document)
+3.1.1. URL-path (xact.http.URLPath)
+3.1.1. host (base.Host)
+3.1.1. Port (base.Port)
+3.1.1. Http Method (xact.http.enums.httpmethods.HTTPMethod)
+3.1.1. Header (xact.http.Header)
+3.1.1. Document (xact.templates.Document)
