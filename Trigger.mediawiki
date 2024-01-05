@@ -44,7 +44,6 @@ Refer to the javadoc in the downloaded [[Java Template|implementation template]]
 *UDP Trigger
 *SML Trigger
 *Radius Trigger
-*Netflow Trigger
 
 ==See Also==
 *[[Filter]]
