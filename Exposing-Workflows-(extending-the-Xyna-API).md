@@ -32,3 +32,9 @@ Use the [Xyna Process Modeller](https://github.com/Xyna-Factory/xyna/wiki/Xyna-P
 1. Http Method (xact.http.enums.httpmethods.HTTPMethod)
 1. Header (xact.http.Header)
 1. Document (xact.templates.Document)
+
+### Define the output signature (do not change the order of parameters):
+
+1. Document (xact.templates.Document)
+1. Header (xact.http.Header)
+1. HTTP Status Code (xact.http.enums.statuscode.HTTPStatusCode)
