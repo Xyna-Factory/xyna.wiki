@@ -70,7 +70,7 @@ Since the response also needs to be sent as a JSON object, we need another Coded
 ### Link dispatcher Workflow
 Create the [Order Type](https://github.com/Xyna-Factory/xyna/wiki/Order-Type) in the Factory Manager, which maps the incoming requests to the dispatcher Workflow:
 
-* Name of the Order Type: `xact.http.ProcessHTTPRequest.port=4220` *(port value must be the value used for the trigger instance)*
-* Execution Destination: Full qualified name of the dispatcher Workflow *(the one created above)*
+* **Name of the Order Type**: `xact.http.ProcessHTTPRequest.port=4220` *(port value must be the value used for the Trigger Instance)*
+* **Execution Destination**: Full qualified name of the dispatcher Workflow *(the one created above)*
 
 ![link dispatcher](https://github.com/Xyna-Factory/xyna/assets/107180330/43846fa4-9087-4c41-bc07-a89276fa42f4)
