@@ -44,7 +44,7 @@ Use the [Xyna Process Modeller](https://github.com/Xyna-Factory/xyna/wiki/Xyna-P
 <img width="527" alt="dispatcher output signature" src="https://github.com/Xyna-Factory/xyna/assets/107180330/2bdd6461-5cf3-42c4-a838-32c3fd88172b">
 
 ### Differentiate HTTP methods
-To differentiate the HTTP request's method, add a Type Choice step, search for the `HTTP Method` data type and drag it into the Type Choice’s header.
+To differentiate the HTTP request's method, add a [Type Choice](https://github.com/Xyna-Factory/xyna/wiki/Type-Choice) step, search for the `HTTP Method` data type and drag it into the Type Choice’s header.
 
 <img width="452" alt="dispatcher type choice header" src="https://github.com/Xyna-Factory/xyna/assets/107180330/7f165b7d-bfae-4fde-be42-69baaa8a6929">
 
