@@ -41,5 +41,5 @@ Use the [Xyna Process Modeller](https://github.com/Xyna-Factory/xyna/wiki/Xyna-P
 1. Header (xact.http.Header)
 1. HTTP Status Code (xact.http.enums.statuscode.HTTPStatusCode)
 
-![dispatcher output signature](https://github.com/Xyna-Factory/xyna/assets/107180330/2bdd6461-5cf3-42c4-a838-32c3fd88172b)
+<img width="527" alt="dispatcher output signature" src="https://github.com/Xyna-Factory/xyna/assets/107180330/2bdd6461-5cf3-42c4-a838-32c3fd88172b">
 
