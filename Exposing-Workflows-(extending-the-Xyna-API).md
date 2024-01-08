@@ -33,8 +33,13 @@ Use the [Xyna Process Modeller](https://github.com/Xyna-Factory/xyna/wiki/Xyna-P
 1. Header (xact.http.Header)
 1. Document (xact.templates.Document)
 
+<img width="498" alt="dispatcher input signature" src="https://github.com/Xyna-Factory/xyna/assets/107180330/8a67241e-50d3-4614-9336-703dba7af4be">
+
 ### Define the output signature (do not change the order of parameters):
 
 1. Document (xact.templates.Document)
 1. Header (xact.http.Header)
 1. HTTP Status Code (xact.http.enums.statuscode.HTTPStatusCode)
+
+![dispatcher output signature](https://github.com/Xyna-Factory/xyna/assets/107180330/2bdd6461-5cf3-42c4-a838-32c3fd88172b)
+
