@@ -66,3 +66,11 @@ Now it's time to perform the business logic to process the input data which the 
 Since the response also needs to be sent as a JSON object, we need another Coded Service named `Write JSON with Options` or `Write JSON List with Options`. Use latter if you have a list of items to be sent as JSON response.
 
 <img width="759" alt="dispatcher invoke" src="https://github.com/Xyna-Factory/xyna/assets/107180330/a0744f05-12c0-4858-9400-70392e460472">
+
+### Link dispatcher Workflow
+Create the [Order Type](https://github.com/Xyna-Factory/xyna/wiki/Order-Type) in the Factory Manager, which maps the incoming requests to the dispatcher Workflow:
+
+* Name of the Order Type: `xact.http.ProcessHTTPRequest.port=4220` *(port value must be the value used for the trigger instance)*
+* Execution Destination: Full qualified name of the dispatcher Workflow (the one created above)
+
+![link dispatcher](https://github.com/Xyna-Factory/xyna/assets/107180330/43846fa4-9087-4c41-bc07-a89276fa42f4)
