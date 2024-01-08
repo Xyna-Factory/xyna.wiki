@@ -2,7 +2,8 @@
 
 In order to expose custom Workflows via Xyna's REST interface to any northbound interface, the following steps are necessary:
 
-## Create a [Trigger Instance](https://github.com/Xyna-Factory/xyna/wiki/Trigger) using the existing [HTTP Trigger](https://github.com/Xyna-Factory/xyna/wiki/HTTP-Trigger), delivered with Xyna:
+## Create a Trigger
+Create a [Trigger Instance](https://github.com/Xyna-Factory/xyna/wiki/Trigger) using the existing [HTTP Trigger](https://github.com/Xyna-Factory/xyna/wiki/HTTP-Trigger), delivered with Xyna:
 
 `./xynafactory.sh deploytrigger -workspaceName <workspace name> -triggerName Http -triggerInstanceName <desired name of trigger instance> -startParameters port=<number of port>`
 
@@ -11,7 +12,8 @@ Below command would create trigger instance named "Http_OAS4220" which listens o
 
 `./xynafactory.sh deploytrigger -workspaceName 'Webpage_Impl_WS' -triggerName Http -triggerInstanceName Http_OAS4220 -startParameters port=4220`
 
-## Create a [Filter Instance](https://github.com/Xyna-Factory/xyna/wiki/Filter) using the existing [HTTPForwarding Filter](https://github.com/Xyna-Factory/xyna/wiki/HTTP-Forwarding-Filter), delivered with Xyna:
+## Create a Filter
+Create a [Filter Instance](https://github.com/Xyna-Factory/xyna/wiki/Filter) using the existing [HTTPForwarding Filter](https://github.com/Xyna-Factory/xyna/wiki/HTTP-Forwarding-Filter), delivered with Xyna:
 
 `./xynafactory.sh deployfilter -filterName HTTPForwardingFilter -workspaceName <workspace name> -triggerInstanceName <trigger instance name created in previous step> -filterInstanceName <filter instance name>`
 
