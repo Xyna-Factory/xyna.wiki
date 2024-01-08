@@ -52,8 +52,16 @@ Once the Type Choice has been set the `HTTP Method`, it will create all the supp
 
 <img width="940" alt="dispatcher type choice content" src="https://github.com/Xyna-Factory/xyna/assets/107180330/7ccc09bc-6589-4fd9-ab15-c97d5830880c">
 
-### Convert the input into Xyna Data Types
+### Convert the input into a Xyna Data Type
 The Document input parameter contains the request as (JSON) text. Since we want to work with that data inside this Workflow, it has to be converted into Xyna Data Types. So in order to do that we need to add the [Coded Service](https://github.com/Xyna-Factory/xyna/wiki/Coded-Service) called `Parse Object From JSON with Options`. Search for it and drag the service in place.
 
 <img width="692" alt="dispatcher type choice content" src="https://github.com/Xyna-Factory/xyna/assets/107180330/cc8eb5ec-9b48-43e3-b049-da8c01342b67">
+
+### Perform business logic
+Now it's time to perform the business logic to process the input data which the user/system has sent.
+
+<img width="834" alt="dispatcher invoke" src="https://github.com/Xyna-Factory/xyna/assets/107180330/fcd48ea6-1b9e-449b-a599-2141490dc432">
+
+### Send response
+Since the response also needs to be sent as a JSON object, we need another Coded Service named `Write JSON with Options` or `Write JSON List with Options`. Use latter if you have a list of items to be sent as JSON response.
 
