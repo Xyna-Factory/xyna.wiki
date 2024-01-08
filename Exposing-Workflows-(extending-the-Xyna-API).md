@@ -65,3 +65,4 @@ Now it's time to perform the business logic to process the input data which the 
 ### Send response
 Since the response also needs to be sent as a JSON object, we need another Coded Service named `Write JSON with Options` or `Write JSON List with Options`. Use latter if you have a list of items to be sent as JSON response.
 
+<img width="759" alt="dispatcher invoke" src="https://github.com/Xyna-Factory/xyna/assets/107180330/a0744f05-12c0-4858-9400-70392e460472">
