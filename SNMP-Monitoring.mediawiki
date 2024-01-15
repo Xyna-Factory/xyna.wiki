@@ -22,7 +22,7 @@ The information that can be queried includes, among other things:
 * Further statistics (e.g. registered for a specific project).
 
 ==MIB==
-https://github.com/Xyna-Factory/xyna-factory/tree/main/modules/xact/snmp/mibVerbinden 
+https://github.com/Xyna-Factory/xyna-factory/tree/main/modules/xact/snmp/mib
 
 ==Statistics query via SNMP==
 
