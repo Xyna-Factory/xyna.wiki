@@ -4,6 +4,12 @@
 
 [[Xyna Process Modeller]] &nbsp;&nbsp;&nbsp; [[Order Overview]] &nbsp;&nbsp;&nbsp;  [[Xyna Factory Manager]] &nbsp;&nbsp;&nbsp; [[Installation]]
 
+# Repository overview
+[Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory)
+[Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller)
+[Xyna-Images](https://github.com/Xyna-Factory/xyna-images)
+[Zeta](https://github.com/Xyna-Factory/xyna-zeta)
+
 ## What is Xyna
 
 <div align="center">
