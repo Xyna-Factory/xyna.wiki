@@ -7,6 +7,9 @@ The following subjects introduce the various actions that can be taken to develo
 *[[OAS-Specifications-‐-Generation-and-Import]]: How to generate and import applications from OAS conform specifications.
 *[[HTTP Forwarding Filter]]: How to publish an existing workflow using the HTTP Forwarding Filter mechanism
 
+## Xyna on Youtube
+You can also watch our [YouTube](https://www.youtube.com/@XynaTV/videos) tutorials.
+
 ==See Also==
 *[[Modeling Hints]]
 <!-- [[Category:Getting Started]] -->
