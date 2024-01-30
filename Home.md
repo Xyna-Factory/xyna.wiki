@@ -1,10 +1,11 @@
-[[Xyna Factory]] &nbsp;&nbsp;&nbsp; [[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
+## Quicklinks
+[[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
 
 [[Workflow|Workflow]] &nbsp;&nbsp; [[Data Type|Data Type]] &nbsp;&nbsp; [[XMOM Object|XMOM Object]] &nbsp;&nbsp; [[Order Type]] &nbsp;&nbsp; [[Workspace]]
 
 [[Xyna Process Modeller]] &nbsp;&nbsp;&nbsp; [[Order Overview]] &nbsp;&nbsp;&nbsp;  [[Xyna Factory Manager]] &nbsp;&nbsp;&nbsp; [[Installation]]
 
-# Repository overview
+## Repository overview
 [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) <br>
 This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
 
