@@ -5,11 +5,11 @@ The following subjects introduce the various actions that can be taken to develo
 [[Managing]]: Besides modeling data types and processes, there are a lot of options to customize the behavior of the whole Xyna Factory. \
 [[Roundtrip]]: A full-fledged development process; from the early phases of development up to a ready-for-production [[Application]]. \
 [[OAS-Specifications-‐-Generation-and-Import]]: How to generate and import applications from OAS conform specifications. \
-[[HTTP Forwarding Filter]]: How to publish an existing workflow using the HTTP Forwarding Filter mechanism \
+[[HTTP Forwarding Filter]]: How to publish an existing workflow using the HTTP Forwarding Filter mechanism 
 
 ## Xyna on YouTube
 You can also watch our [YouTube](https://www.youtube.com/@XynaTV/videos) tutorials.
 
 ## See Also
-[[Modeling Hints]]\
+[[Modeling Hints]] 
 <!-- [[Category:Getting Started]] -->
