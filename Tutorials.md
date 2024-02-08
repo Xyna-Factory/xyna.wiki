@@ -1,4 +1,4 @@
-The following subjects introduce the various actions that can be taken to develop, test, roll out and use a [[Xyna Factory]]-empowered [[Application]]:
+The following subjects introduce the various actions that can be taken to develop, test, roll out and use a [[Xyna Factory]]-empowered [[Application]]: \
 [[First Steps]]: Describes how to start using the [[Xyna Factory]] software for the first time as a modeler. \
 [[Modeling]]: Development often begins with the creation of prototypical processes (cf. [[Workflow|Workflows]]) purely describing their functionality. During the development, these prototypical processes will be implemented and evolve to an up-and-running process. \
 [[Monitoring]]: How to monitor the successful operation of the processes running on the Xyna Factory during development and production times. \
