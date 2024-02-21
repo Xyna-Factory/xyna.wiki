@@ -1029,7 +1029,7 @@ The following sections list the available CLI commands by cathegory.
  ./xynafactory.sh '''listrmiproxies''' [-v]
  
  ''# List all registered roles''
- ./xynafactory.sh '''listroles'''
+ ./xynafactory.sh listroles [-roleName <arg>]
  
  ''# List all registered users''
  ./xynafactory.sh '''listusers'''
