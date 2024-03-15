@@ -234,3 +234,22 @@ The persistancelayer is created using the following commands:
 /opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaultpersistencelayerid $($XYNA/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-Default-Inst | awk '{ print $2 }')
 /opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaulthistorypersistencelayerid $($XYNA/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-History-Inst | awk '{ print $2 }')
 </code>
+
+==XTF==
+
+Set the following xyna-properies
+<code>
+/opt/xyna/xyna_001/server/xynafactory.sh set -key xprc.xfractwfe.different.typeresistant -value 'false'
+/opt/xyna/xyna_001/server/xynafactory.sh set -key xyna.global.set.ordercontext -value true
+/opt/xyna/xyna_001/server/xynafactory.sh set -key xdev.xtestfactory.infrastructure.gui.testcases -value 100
+</code>
+
+Import the application XynaTestFactoryInfrastructure
+
+<code>
+./install_black_edition.sh -x XynaTestFactoryInfrastructure
+</code>
+
+Order-Input-Source-Type XTFInputSource registrieren 
+
+./xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
