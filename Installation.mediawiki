@@ -255,5 +255,5 @@ cd XynaFactory_<VERSION>
 Register Order-Input-Source-Type XTFInputSource
 
 <code>
-./xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
+/opt/xyna/xyna_001/server/xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
 </code>
