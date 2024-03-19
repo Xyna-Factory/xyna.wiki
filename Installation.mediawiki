@@ -248,6 +248,7 @@ Set the following xyna-properies:
 Import the application XynaTestFactoryInfrastructure
 
 <code>
+cd XynaFactory_<VERSION>
 ./install_black_edition.sh -x XynaTestFactoryInfrastructure
 </code>
 
