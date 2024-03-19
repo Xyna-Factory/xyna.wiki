@@ -237,7 +237,7 @@ The persistancelayer is created using the following commands:
 
 ==XTF==
 
-Set the following xyna-properies
+Set the following xyna-properies:
 
 <code>
 /opt/xyna/xyna_001/server/xynafactory.sh set -key xprc.xfractwfe.different.typeresistant -value 'false'
