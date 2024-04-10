@@ -1,6 +1,7 @@
 Xyna can be installed in various ways. The most common way is a Linux Server, hosting an Apache server for the gui and the xyna server itself.
 
-To get the required BundleItem follow the instructions of the ReadMe in [Installation|https://github.com/Xyna-Factory/xyna-factory/tree/main/installation]
+To get the required BundleItem follow the instructions of the ReadMe in [[Installation|https://github.com/Xyna-Factory/xyna-factory/tree/main/installation]]
+
 =Prerequisites=
 {| class="wikitable" 
 |+Prerequisites
