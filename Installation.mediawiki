@@ -101,11 +101,9 @@ The following packages are installed based on the Docker image "oraclelinux:7/8/
   yum -y update
   yum -y upgrade
   yum install -y zip unzip patch wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
-  
   # if (Oracle-Linux Version 7)
     yum install -y xinetd
   # fi
-  
   yum install -y zulu11-jdk-headless
   yum clean all
   groupadd -g 4242 xyna
