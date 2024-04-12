@@ -101,11 +101,11 @@ The following packages are installed based on the Docker image "oraclelinux:7/8/
   yum -y update
   yum -y upgrade
   yum install -y zip unzip patch wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
-
+  
   # if (Oracle-Linux Version 7)
     yum install -y xinetd
   # fi
-
+  
   yum install -y zulu11-jdk-headless
   yum clean all
   groupadd -g 4242 xyna
@@ -131,102 +131,90 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
 
 The apache is installed using the following commands:
 
-<code>
-# user root
-yum install httpd
-yum install mod_ssl
-</code>
+  # user root
+  yum install httpd
+  yum install mod_ssl
 
 ===Rewrite===
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
 
-<code>
-<Directory "/var/www/html">
-  Options -Indexes +FollowSymLinks
-  AllowOverride None
-  Require all granted
-  RewriteEngine on
-  RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
-  RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule modeller/. modeller/index.html [L]
-</Directory>
-</code>
+  <Directory "/var/www/html">
+    Options -Indexes +FollowSymLinks
+    AllowOverride None
+    Require all granted
+    RewriteEngine on
+    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule modeller/. modeller/index.html [L]
+  </Directory>
+  </code>
 
 Restart httpd 
 
-<code>
-systemctl restart httpd
-</code>
+  systemctl restart httpd
 
 ==Prerequisites==
 
 The prerequisites are installed using the following commands:
 
-<code>
-# user root
-unzip XynaFactory<VERSION>bundle.zip
-cd XynaFactory<VERSION>bundle
-unzip XBE_Prerequisites<VERSION>.zip
-chown -R xyna:xyna XBE_Prerequisites<VERSION>
-chmod 777 XBE_Prerequisites<VERSION>/install_prerequisites.sh
-cd XBE_Prerequisites<VERSION>
-/install_prerequisites.sh -x
-</code>
+  # user root
+  unzip XynaFactory<VERSION>bundle.zip
+  cd XynaFactory<VERSION>bundle
+  unzip XBE_Prerequisites<VERSION>.zip
+  chown -R xyna:xyna XBE_Prerequisites<VERSION>
+  chmod 777 XBE_Prerequisites<VERSION>/install_prerequisites.sh
+  cd XBE_Prerequisites<VERSION>
+  /install_prerequisites.sh -x
 
 ==Server==
 
 The server is installed using the following commands:
 
-<code>
-# user xyna
-cd XynaFactory<VERSION>bundle
-unzip XynaFactory_<VERSION>.zip
-chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
-cd XynaFactory_<VERSION>
-install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
-</code>
+  # user xyna
+  cd XynaFactory<VERSION>bundle
+  unzip XynaFactory_<VERSION>.zip
+  chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
+  cd XynaFactory_<VERSION>
+  install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
 
 ==Modeller==
 
 The Modeller is installed using the following commands:
 
-<code>
-# user root
-cd XynaFactory<VERSION>bundle
-unzip modeller.war -d /var/www/html/modeller
-systemctl restart httpd
-systemctl status httpd
-</code>
+  # user root
+  cd XynaFactory<VERSION>bundle
+  unzip modeller.war -d /var/www/html/modeller
+  systemctl restart httpd
+  status httpd
 
 ==DB-Connectors==
 
 The DB-Connectors jar-files are installed using the following commands:
 
-<code>
-# user xyna
-/opt/xyna/xyna_001/server/xynafactory.sh stop
-cd XynaFactory<VERSION>bundle
-chmod +x prepare_db_connector_jars.sh
-./prepare_db_connector_jars.sh
-/opt/xyna/xyna_001/server/xynafactory.sh start
-</code>
+  # user xyna
+  /opt/xyna/xyna_001/server/xynafactory.sh stop
+  cd XynaFactory<VERSION>bundle
+  chmod +x prepare_db_connector_jars.sh
+  ./prepare_db_connector_jars.sh
+  /opt/xyna/xyna_001/server/xynafactory.sh start
 
 ==Connectionpool==
 
 The dbconnectionpool is created using the following commands:
 
-mysql:
- CONNECT_STRING="jdbc:mysql://<DB_IPADDRESS>/xyna"
-mariadb:
- CONNECT_STRING="jdbc:mariadb://<DB_IPADDRESS>/xyna?user=xyna&password=xyna"
+  mysql:
+   CONNECT_STRING="jdbc:mysql://<DB_IPADDRESS>/xyna"
+  mariadb:
+   CONNECT_STRING="jdbc:mariadb://<DB_IPADDRESS>/xyna?user=xyna&password=xyna"
 
-<code>
-# user xyna
-/opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <SIZE> -type MySQL -user xyna -password xyna
-</code>
+
+  # user xyna
+  /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <SIZE> -type MySQL -user xyna - 
+  password xyna
+
 
 ==Persistancelayer==
 
