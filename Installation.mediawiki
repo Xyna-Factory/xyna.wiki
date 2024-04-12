@@ -92,35 +92,44 @@ After successful installation of the prerequisites the installation of the Xyna 
      ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice  IOSXRDevice Json JunOSDevice LDAP Mail Net Node OneOSDevice OracleAQ Processing Queue RadiusServer RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools Telnet Timeseries UserSessionMgmt WebSphereMQ XynaPropertyMgmt ZetaFramework;
 
 =Installation Example=
-== OS Oracle Linux 7.x ==
 
-The following packages are installed based on the Docker image “oraclelinux:7-slim” :
+== OS Oracle Linux 7/8/9 ==
+
+The following packages are installed based on the Docker image "oraclelinux:7/8/9":
 
 <code>
-# user root
 yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
-yum -y update && yum -y upgrade
-yum install -y zip unzip patch wget openssl nc which xinetd net-tools passwd rsyslog bind-utils vim less telnet
+yum -y update
+yum -y upgrade
+yum install -y zip unzip patch wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
+
+# if (Oracle-Linux Version 7)
+  yum install -y xinetd
+# fi
+
 yum install -y zulu11-jdk-headless
 yum clean all
 groupadd -g 4242 xyna
 useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 </code>
 
-== OS Oracle Linux 9.x ==
+== OS Ubuntu 22:04 ==
 
-The following packages are installed based on the Docker image "oraclelinux:9":
+The following packages are installed based on the Docker image "ubuntu:22.04":
 
 <code>
 # user root
-yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
-yum -y update && yum -y upgrade
-yum install -y zip unzip patch ant wget openssl nc which net-tools passwd rsyslog bind-utils vim less telnet procps bc diffutils hostname perl
-yum install -y zulu11-jdk-headless
-yum clean all
+apt -y update
+apt -y upgrade
+apt-get -y install zip unzip patch wget netcat-traditional xinetd net-tools bind9utils vim less dc libxml2-utils gnupg ca-certificates curl
+curl -s https://repos.azul.com/azul-repo.key | gpg --dearmor -o /usr/share/keyrings/azul.gpg
+echo "deb [signed-by=/usr/share/keyrings/azul.gpg] https://repos.azul.com/zulu/deb stable main" | tee /etc/apt/sources.list.d/zulu.list
+apt -y update
+apt -y install zulu11-jdk-headless
 groupadd -g 4242 xyna
 useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 </code>
+
 
 ==Apache==
 
