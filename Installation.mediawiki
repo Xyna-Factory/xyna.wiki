@@ -218,7 +218,6 @@ The dbconnectionpool is created using the following commands:
 The persistancelayer is created using the following commands:
 
   # user xyna
-  /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <POOLSIZE> -type MySQL -user xyna -password <PASSWORD>
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType DEFAULT persistenceLayerInstanceName Xyna-Infra-Default-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType HISTORY -persistenceLayerInstanceName Xyna-Infra-History-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
