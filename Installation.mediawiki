@@ -203,6 +203,8 @@ The DB-Connectors jar-files are installed using the following commands:
 
 The dbconnectionpool is created using the following commands:
 
+  # Size of the connection pool for example:
+  SIZE=100
   # mysql:
   CONNECT_STRING="jdbc:mysql://<DB_IPADDRESS>/xyna"
   # mariadb:
