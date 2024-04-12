@@ -209,7 +209,6 @@ The dbconnectionpool is created using the following commands:
   CONNECT_STRING="jdbc:mysql://<DB_IPADDRESS>/xyna"
   # mariadb:
   CONNECT_STRING="jdbc:mariadb://<DB_IPADDRESS>/xyna?user=xyna&password=xyna"
-  
   # user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <SIZE> -type MySQL -user xyna -password xyna
 
