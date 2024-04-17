@@ -136,7 +136,7 @@ The prerequisites are installed using the following commands:
   # user root
   export XYNA_PATH=${XYNA_PATH:-/opt/xyna/xyna_001}
   export JAVA_HOME=/usr/lib/jvm/zulu11
-  PATH="$JAVA_HOME/bin:$PATH"
+  export PATH="$JAVA_HOME/bin:$PATH"
   chown xyna:xyna XynaFactory_v*_bundle.zip
   unzip XynaFactory_v*bundle.zip
   cd XynaFactory_<VERSION_TIMESTAMP>_bundle
