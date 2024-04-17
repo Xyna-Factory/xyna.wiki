@@ -127,33 +127,6 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
   mkdir /var/log/xyna
   chown -R xyna:xyna /var/log/xyna
 
-==Apache==
-
-The apache is installed using the following commands:
-
-  # user root
-  yum install httpd
-  yum install mod_ssl
-
-===Rewrite===
-
-Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
-
-  <Directory "/var/www/html">
-    Options -Indexes +FollowSymLinks
-    AllowOverride None
-    Require all granted
-    RewriteEngine on
-    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
-    RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule modeller/. modeller/index.html [L]
-  </Directory>
-
-Restart httpd 
-
-  systemctl restart httpd
 
 ==Prerequisites==
 
@@ -188,7 +161,35 @@ The server is installed using the following commands:
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
   # user xyna
   cd XynaFactory_<VERSION>
-  install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+  ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+
+==Apache==
+
+The apache is installed using the following commands:
+
+  # user root
+  yum install httpd
+  yum install mod_ssl
+
+===Rewrite===
+
+Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
+
+  <Directory "/var/www/html">
+    Options -Indexes +FollowSymLinks
+    AllowOverride None
+    Require all granted
+    RewriteEngine on
+    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteRule   "^XynaBlackEditionWebServices/io/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule modeller/. modeller/index.html [L]
+  </Directory>
+
+Restart httpd 
+
+  systemctl restart httpd
 
 ==Modeller==
 
