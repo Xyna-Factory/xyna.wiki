@@ -179,7 +179,7 @@ The prerequisites are installed using the following commands:
 
 The server is installed using the following commands:
 
-  # user xyna
+  # user root
   cd XynaFactory<VERSION>bundle
   unzip XynaFactory_<VERSION>.zip
   chown -R xyna:xyna XynaBlackEdition_<VERSION>
