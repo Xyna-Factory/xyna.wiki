@@ -139,7 +139,7 @@ The prerequisites are installed using the following commands:
   PATH="$JAVA_HOME/bin:$PATH"
   chown xyna:xyna XynaFactory_v*_bundle.zip
   unzip XynaFactory_v*bundle.zip
-  cd XynaFactory_v<VERSION_TIMESTAMP>_bundle
+  cd XynaFactory_<VERSION_TIMESTAMP>_bundle
   unzip XBE_Prerequisites*.zip
   chown -R xyna:xyna XBE_Prerequisites*
   chmod 777 XBE_Prerequisites*/install_prerequisites.sh
