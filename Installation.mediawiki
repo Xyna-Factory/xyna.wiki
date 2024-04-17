@@ -97,6 +97,7 @@ After successful installation of the prerequisites the installation of the Xyna 
 
 The following packages are installed based on the Docker image "oraclelinux:7/8/9":
 
+  # user root
   yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
   yum -y update
   yum -y upgrade
