@@ -182,7 +182,7 @@ The server is installed using the following commands:
   # user root
   cd XynaFactory<VERSION>bundle
   unzip XynaFactory_<VERSION>.zip
-  chown -R xyna:xyna XynaFactoryn_<VERSION>
+  chown -R xyna:xyna XynaFactory_<VERSION>
   chown -R xyna:xyna /etc/opt/xyna/environment
   chown -R xyna:xyna /opt
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
