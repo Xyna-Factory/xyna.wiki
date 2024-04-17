@@ -182,6 +182,9 @@ The server is installed using the following commands:
   # user xyna
   cd XynaFactory<VERSION>bundle
   unzip XynaFactory_<VERSION>.zip
+  chown -R xyna:xyna XynaBlackEdition_<VERSION>
+  chown -R xyna:xyna /etc/opt/xyna/environment
+  chown -R xyna:xyna /opt
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
   cd XynaFactory_<VERSION>
   install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
