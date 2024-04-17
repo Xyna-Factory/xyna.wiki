@@ -159,11 +159,11 @@ The server is installed using the following commands:
   chown -R xyna:xyna /etc/opt/xyna/environment
   chown -R xyna:xyna /opt
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
-  
+  #
   # user xyna
   cd XynaFactory_<VERSION>
   ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
-  
+  #
   # user root 
   # scp https://github.com/Xyna-Factory/xyna-images/blob/main/xynabase/configlog.sh /tmp 
   chown xyna:xyna /tmp/configlog.sh
@@ -172,7 +172,6 @@ The server is installed using the following commands:
   /tmp/configlog.sh stdout_nonblock
   sed -ri 's# <AppenderRef ref="SYSLOG"/># <AppenderRef ref="STDOUT"/>#' ${XYNA_PATH}/server/log4j2.xml
   sed -ri 's#  <Root level="[a-z]*">#  <Root level="warn">#' ${XYNA_PATH}/server/log4j2.xml
-
 
 ==Apache==
 
