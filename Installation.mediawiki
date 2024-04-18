@@ -166,7 +166,7 @@ The Xyna-Factory is installed using the following commands:
   chown -R xyna:xyna /opt
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
 
-====Install====
+====Xynafactory====
 
   # user xyna
   cd XynaFactory_<VERSION>
