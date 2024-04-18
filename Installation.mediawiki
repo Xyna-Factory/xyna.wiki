@@ -212,8 +212,9 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
   </Directory>
 
 ====httpd-Service====
-Restart httpd 
+Restart httpd
 
+  # user root
   systemctl restart httpd
   systemctl status httpd
 
