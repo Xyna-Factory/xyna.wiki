@@ -93,7 +93,11 @@ After successful installation of the prerequisites the installation of the Xyna 
 
 =Installation Example=
 
-== OS Oracle Linux 7/8/9 ==
+
+==Server==
+
+
+=== OS Oracle Linux 7/8/9 ===
 
 The following packages are installed based on the Docker image "oraclelinux:7/8/9":
 
@@ -110,7 +114,7 @@ The following packages are installed based on the Docker image "oraclelinux:7/8/
   groupadd -g 4242 xyna
   useradd -m -u 4242 -g 4242 -s /bin/bash xyna
 
-== OS Ubuntu 22:04 ==
+=== OS Ubuntu 22:04 ===
 
 The following packages are installed based on the Docker image "ubuntu:22.04":
 
@@ -128,7 +132,7 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
   chown -R xyna:xyna /var/log/xyna
 
 
-==Prerequisites==
+===Prerequisites===
 
 The prerequisites are installed using the following commands:
 
@@ -148,9 +152,11 @@ The prerequisites are installed using the following commands:
   mkdir /var/log/xyna
   chown -R xyna:xyna /var/log/xyna
 
-==Server==
+===Xyna-Factory===
 
-The server is installed using the following commands:
+The Xyna-Factory is installed using the following commands:
+
+====Preparation====
 
   # user root
   cd XynaFactory<VERSION>bundle
@@ -159,11 +165,15 @@ The server is installed using the following commands:
   chown -R xyna:xyna /etc/opt/xyna/environment
   chown -R xyna:xyna /opt
   chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
-  #
+  
+====Install====
+
   # user xyna
   cd XynaFactory_<VERSION>
   ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
-  #
+  
+====Logging====
+
   # user root 
   # scp https://github.com/Xyna-Factory/xyna-images/blob/main/xynabase/configlog.sh /tmp 
   chown xyna:xyna /tmp/configlog.sh
@@ -173,7 +183,11 @@ The server is installed using the following commands:
   sed -ri 's# <AppenderRef ref="SYSLOG"/># <AppenderRef ref="STDOUT"/>#' /opt/xyna/xyna_001/server/log4j2.xml
   sed -ri 's#  <Root level="[a-z]*">#  <Root level="warn">#' /opt/xyna/xyna_001/server/log4j2.xml
 
-==Apache==
+==Client==
+
+===Apache===
+
+====Package httpd====
 
 The apache is installed using the following commands:
 
@@ -181,7 +195,7 @@ The apache is installed using the following commands:
   yum install httpd
   yum install mod_ssl
 
-===Rewrite===
+====Rewrite-Rules====
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
 
@@ -197,11 +211,13 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
     RewriteRule modeller/. modeller/index.html [L]
   </Directory>
 
+====httpd-Service====
 Restart httpd 
 
   systemctl restart httpd
+  systemctl status httpd
 
-==Modeller==
+===Xyna-Modeller===
 
 The Modeller is installed using the following commands:
 
@@ -211,7 +227,10 @@ The Modeller is installed using the following commands:
   systemctl restart httpd
   systemctl status httpd
 
-==DB-Connectors==
+==DB-Connection==
+
+
+===DB-Connectors===
 
 The DB-Connectors jar-files are installed using the following commands:
 
@@ -222,7 +241,7 @@ The DB-Connectors jar-files are installed using the following commands:
   ./prepare_db_connector_jars.sh
   /opt/xyna/xyna_001/server/xynafactory.sh start
 
-==Connectionpool==
+===Connectionpool===
 
 The dbconnectionpool is created using the following commands:
 
@@ -236,7 +255,7 @@ The dbconnectionpool is created using the following commands:
   /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size <SIZE> -type MySQL -user xyna -password xyna
 
 
-==Persistancelayer==
+===Persistancelayer===
 
 The persistancelayer is created using the following commands:
 
