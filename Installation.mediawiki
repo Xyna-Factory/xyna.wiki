@@ -209,7 +209,7 @@ The Modeller is installed using the following commands:
   cd XynaFactory<VERSION>bundle
   unzip modeller.war -d /var/www/html/modeller
   systemctl restart httpd
-  status httpd
+  systemctl status httpd
 
 ==DB-Connectors==
 
