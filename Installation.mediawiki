@@ -172,17 +172,6 @@ The Xyna-Factory is installed using the following commands:
   cd XynaFactory_<VERSION>
   ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt,GuiHttp
 
-====Logging====
-
-  # user root 
-  # scp https://github.com/Xyna-Factory/xyna-images/blob/main/xynabase/configlog.sh /tmp 
-  chown xyna:xyna /tmp/configlog.sh
-  chmod 777 /tmp/configlog.sh
-  /tmp/configlog.sh init
-  /tmp/configlog.sh stdout_nonblock
-  sed -ri 's# <AppenderRef ref="SYSLOG"/># <AppenderRef ref="STDOUT"/>#' /opt/xyna/xyna_001/server/log4j2.xml
-  sed -ri 's#  <Root level="[a-z]*">#  <Root level="warn">#' /opt/xyna/xyna_001/server/log4j2.xml
-
 ==Client==
 
 ===Apache===
