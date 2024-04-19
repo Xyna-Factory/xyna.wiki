@@ -207,6 +207,13 @@ Restart httpd
   systemctl restart httpd
   systemctl status httpd
 
+====httpd_can_network_connect====
+
+On OS Oracle Linux 7/8/9 , the following command is necessary
+
+  # user root
+   /usr/sbin/setsebool -P httpd_can_network_connect 1
+
 ===Xyna-Modeller===
 
 The Modeller is installed using the following commands:
@@ -216,6 +223,7 @@ The Modeller is installed using the following commands:
   unzip modeller.war -d /var/www/html/modeller
   systemctl restart httpd
   systemctl status httpd
+
 
 ==DB-Connection==
 
