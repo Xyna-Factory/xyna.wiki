@@ -170,7 +170,7 @@ The Xyna-Factory is installed using the following commands:
 
   # user xyna
   cd XynaFactory_<VERSION>
-  ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt
+  ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt,GuiHttp
 
 ====Logging====
 
