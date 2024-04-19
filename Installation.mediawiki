@@ -224,6 +224,16 @@ The Modeller is installed using the following commands:
   systemctl restart httpd
   systemctl status httpd
 
+===Xyna user===
+
+  # user xyna
+  /opt/xyna/xyna_001/server/xynafactory.sh createuser -userName xyna -roleName ADMIN --domainName XYNA -password xyna
+
+===Log in via the web browser===
+
+  URL: https://<IPADDRESS>/modeller
+  User: xyna
+  Password: xyna
 
 ==DB-Connection==
 
