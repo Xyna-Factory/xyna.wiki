@@ -212,7 +212,7 @@ Restart httpd
 On OS Oracle Linux 7/8/9 , the following command is necessary
 
   # user root
-   /usr/sbin/setsebool -P httpd_can_network_connect 1
+  /usr/sbin/setsebool -P httpd_can_network_connect 1
 
 ===Xyna-Modeller===
 
