@@ -195,7 +195,6 @@ The apache is installed using the following commands:
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
 
-<code>
   echo '<Directory "/var/www/html">
     Options -Indexes +FollowSymLinks
     AllowOverride None
@@ -206,7 +205,7 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule modeller/. modeller/index.html [L]
  </Directory>' > /etc/httpd/conf.d/rewrite.conf 
-</code>
+
 
 ====httpd-Service====
 Restart httpd
