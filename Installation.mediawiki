@@ -296,7 +296,7 @@ The persistancelayer is created using the following commands:
 
 =Optional=
 
-Optional components can be installed with the command ./install_black_edition.sh -x <appname>.
+Optional components can be installed with the command ./install_black_edition.sh -x APPLICATION_NAME
 
 ==OAS_Base==
 
