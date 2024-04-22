@@ -240,7 +240,7 @@ Create a user, using the following commands:
 
 ==DB-Connection==
 
-Requirement: An existing DB server with the user xyna and the database xyna
+Requirement: An existing DB-Server with the user xyna and the database xyna
 
 ===DB-Connectors===
 
