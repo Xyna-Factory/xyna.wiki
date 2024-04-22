@@ -303,7 +303,7 @@ Optional components can be installed with the command:
 
 ==OAS_Base==
 
-Import the application OAS_Base
+Install the application OAS_Base
 
   # ssh user xyna
   # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
@@ -320,7 +320,7 @@ Set the following xyna-properies:
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xyna.global.set.ordercontext -value true
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xdev.xtestfactory.infrastructure.gui.testcases -value 100
 
-Import the application XynaTestFactoryInfrastructure
+Install the application XynaTestFactoryInfrastructure
 
   # ssh user xyna  
   # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
