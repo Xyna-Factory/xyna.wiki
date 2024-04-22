@@ -248,7 +248,39 @@ Test the login via the web browser
   User: xyna
   Password: xyna
 
-==DB-Connection==
+==Database==
+
+===Initial Setup===
+
+The use of a mariadb or mysql is recommended.
+
+====Standalone====
+
+After standard installation of the database, the following sql commands have to be executed: 
+
+  create user 'xyna' identified by 'xyna';
+  create database xyna;
+  grant all on xyna.* to 'xyna';
+
+====Docker====
+
+To start a database on docker, the following commands have to be executed: 
+
+=====Maria DB=====
+
+  DB_CONTAINER_NAME=mariadb_container
+  DB_IMAGE=mariadb:10.11
+  DB_ENV="-e MARIADB_ROOT_PASSWORD=root -e MARIADB_USER=xyna -e MARIADB_PASSWORD=xyna -e MARIADB_DATABASE=xyna"
+  docker pull ${DB_IMAGE}
+  docker run -d --name ${DB_CONTAINER_NAME} ${DB_ENV} ${DB_IMAGE}
+
+=====MySQL=====
+
+  DB_CONTAINER_NAME=mysql_container
+  DB_IMAGE=mysql:8.3
+  DB_ENV="-e MYSQL_ROOT_PASSWORD=root -e MYSQL_USER=xyna -e MYSQL_PASSWORD=xyna -e MYSQL_DATABASE=xyna"
+  docker pull ${DB_IMAGE}
+  docker run -d --name ${DB_CONTAINER_NAME} ${DB_ENV} ${DB_IMAGE}
 
 ===DB-Connectors===
 
