@@ -304,7 +304,7 @@ Optional components can be installed with the command:
 
 ==OAS_Base==
 
-Install the application OAS_Base
+Install the application OAS_Base, using the following commands:
 
   # ssh user xyna
   # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
