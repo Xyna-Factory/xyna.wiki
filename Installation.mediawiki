@@ -240,6 +240,7 @@ Create a user, using the following commands:
 
 ==DB-Connection==
 
+Requirement: An existing DB server with the user xyna and the database xyna
 
 ===DB-Connectors===
 
@@ -279,6 +280,8 @@ The persistancelayer is created using the following commands:
 
 =Optional=
 
+Optional components can be installed with the command ./install... -x <appname>.
+
 ==XTF==
 
 Set the following xyna-properies:
@@ -296,3 +299,10 @@ Import the application XynaTestFactoryInfrastructure
 Register Order-Input-Source-Type XTFInputSource
 
   /opt/xyna/xyna_001/server/xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
+
+==OAS_Base==
+
+Import the application OAS_Base
+
+  cd XynaFactory_<VERSION>
+  ./install_black_edition.sh -x OAS_Base
