@@ -282,6 +282,13 @@ The persistancelayer is created using the following commands:
 
 Optional components can be installed with the command ./install... -x <appname>.
 
+==OAS_Base==
+
+Import the application OAS_Base
+
+  cd XynaFactory_<VERSION>
+  ./install_black_edition.sh -x OAS_Base
+
 ==XTF==
 
 Set the following xyna-properies:
@@ -300,9 +307,4 @@ Register Order-Input-Source-Type XTFInputSource
 
   /opt/xyna/xyna_001/server/xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
 
-==OAS_Base==
 
-Import the application OAS_Base
-
-  cd XynaFactory_<VERSION>
-  ./install_black_edition.sh -x OAS_Base
