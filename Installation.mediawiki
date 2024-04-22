@@ -101,7 +101,7 @@ After successful installation of the prerequisites the installation of the Xyna 
 
 The following packages are installed based on the Docker image "oraclelinux:7/8/9":
 
-  # user root
+  # ssh user root
   yum install -y https://cdn.azul.com/zulu/bin/zulu-repo-1.0.0-1.noarch.rpm
   yum -y update
   yum -y upgrade
@@ -118,7 +118,7 @@ The following packages are installed based on the Docker image "oraclelinux:7/8/
 
 The following packages are installed based on the Docker image "ubuntu:22.04":
 
-  # user root
+  # ssh user root
   apt -y update
   apt -y upgrade
   apt-get -y install zip unzip patch wget netcat-traditional xinetd net-tools bind9utils vim less dc libxml2-utils gnupg ca-certificates curl
@@ -137,17 +137,19 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
 The prerequisites are installed using the following commands:
 
   # scp XynaFactory_v*bundle.zip /tmp
-  # user root
+  # ssh user root
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  export XYNA_VERSION=v9.1.0.1_20240411_1454
   export XYNA_PATH=${XYNA_PATH:-/opt/xyna/xyna_001}
   export JAVA_HOME=/usr/lib/jvm/zulu11
   export PATH="$JAVA_HOME/bin:$PATH"
-  chown xyna:xyna XynaFactory_v*_bundle.zip
-  unzip XynaFactory_v*bundle.zip
-  cd XynaFactory_<VERSION_TIMESTAMP>_bundle
+  chown xyna:xyna XynaFactory_${XYNA_VERSION}_bundle.zip
+  unzip XynaFactory_${XYNA_VERSION}_bundle.zip
+  cd XynaFactory_${XYNA_VERSION}_bundle
   unzip XBE_Prerequisites*.zip
   chown -R xyna:xyna XBE_Prerequisites*
   chmod 777 XBE_Prerequisites*/install_prerequisites.sh
-  cd XBE_Prerequisites_<VERSION>_<TIMESTAMP>
+  cd XBE_Prerequisites_*
   ./install_prerequisites.sh -x
   mkdir /var/log/xyna
   chown -R xyna:xyna /var/log/xyna
@@ -158,18 +160,22 @@ The Xyna-Factory is installed using the following commands:
 
 ====Preparation====
 
-  # user root
-  cd XynaFactory<VERSION>bundle
-  unzip XynaFactory_<VERSION>.zip
-  chown -R xyna:xyna XynaFactory_<VERSION>
+  # ssh user root
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
+  cd XynaFactory_${XYNA_VERSION}_bundle
+  unzip XynaFactory_${XYNA_VERSION}.zip
+  chown -R xyna:xyna XynaFactory_${XYNA_VERSION}
   chown -R xyna:xyna /etc/opt/xyna/environment
   chown -R xyna:xyna /opt
-  chmod 777 XynaFactory_<VERSION>/install_black_edition.sh
+  chmod 777 XynaFactory_${XYNA_VERSION}/install_black_edition.sh
 
 ====Xynafactory====
 
-  # user xyna
-  cd XynaFactory_<VERSION>
+  # ssh user xyna
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
+  cd XynaFactory_${XYNA_VERSION}_bundle/XynaFactory_${XYNA_VERSION}
   ./install_black_edition.sh -v -b -c xynafactory -x GlobalApplicationMgmt,GuiHttp
 
 ==Client==
@@ -180,7 +186,7 @@ The Xyna-Factory is installed using the following commands:
 
 The apache is installed using the following commands:
 
-  # user root
+  # ssh user root
   yum install httpd
   yum install mod_ssl
 
@@ -202,7 +208,7 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
 ====httpd-Service====
 Restart httpd
 
-  # user root
+  # ssh user root
   systemctl restart httpd
   systemctl status httpd
 
@@ -217,60 +223,70 @@ On OS Oracle Linux 7/8/9 , the following command is necessary
 
 The Modeller is installed using the following commands:
 
-  # user root
-  cd XynaFactory<VERSION>bundle
+  # ssh user root
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
+  cd XynaFactory_${XYNA_VERSION}_bundle
   unzip modeller.war -d /var/www/html/modeller
   systemctl restart httpd
   systemctl status httpd
 
 ===Xyna user===
 
+Create a user (for example userName=xyna and password=xyna), using the following commands:
 
-Create a user, using the following commands:
-
-  # user xyna
+  # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh createuser -userName xyna -roleName ADMIN --domainName XYNA -password xyna
 
 ===Log in via the web browser===
 
+Test the login via the web browser 
 
-  URL: https://<IPADDRESS>/modeller
+  URL: https://<IPADDRESS_XYNA_SERVER>/modeller
   User: xyna
   Password: xyna
 
 ==DB-Connection==
 
-Requirement: An existing DB-Server with the user xyna and the database xyna
-
 ===DB-Connectors===
 
 The DB-Connectors jar-files are installed using the following commands:
 
-  # user xyna
+  # ssh user xyna
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
   /opt/xyna/xyna_001/server/xynafactory.sh stop
-  cd XynaFactory<VERSION>bundle
+  cd XynaFactory_${XYNA_VERSION}_bundle
   ./prepare_db_connector_jars.sh
   /opt/xyna/xyna_001/server/xynafactory.sh start
 
 ===Connectionpool===
 
+Requirement: An existing DB-Server with the user DB_USER/DB_PASSWORD and the database xyna
+
 The dbconnectionpool is created using the following commands:
 
+  # ssh user xyna
+  # Set IP-Address, of the DB-Server, for example 192.168.0.1
+  DB_IPADDRESS=192.168.0.1
   # Size of the connection pool for example:
   SIZE=100
+  # Set DB-user, for example xyna
+  DB_USER=xyna
+  # Set DB-password, for example xyna
+  DB_PASSWORD=xyna
   # mysql:
-  CONNECT_STRING="jdbc:mysql://<DB_IPADDRESS>/xyna"
+  CONNECT_STRING="jdbc:mysql://${DB_IPADDRESS}/xyna"
   # mariadb:
-  CONNECT_STRING="jdbc:mariadb://<DB_IPADDRESS>/xyna"
-  # user xyna
-  /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring $CONNECT_STRING -name Xyna-Infra-Pool -size $SIZE -type MySQL -user xyna -password xyna
+  CONNECT_STRING="jdbc:mariadb://${DB_IPADDRESS}/xyna"
+  /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring ${CONNECT_STRING} -name Xyna-Infra-Pool -size ${SIZE} -type MySQL -user ${DB_USER} -password ${DB_PASSWORD}
 
 
 ===Persistancelayer===
 
 The persistancelayer is created using the following commands:
 
-  # user xyna
+  # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType DEFAULT -persistenceLayerInstanceName Xyna-Infra-Default-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType HISTORY -persistenceLayerInstanceName Xyna-Infra-History-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
@@ -286,25 +302,32 @@ Optional components can be installed with the command ./install_black_edition.sh
 
 Import the application OAS_Base
 
-  cd XynaFactory_<VERSION>
+  # ssh user xyna
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
+  cd XynaFactory_${XYNA_VERSION}_bundle/XynaFactory_${XYNA_VERSION}
   ./install_black_edition.sh -x OAS_Base
 
 ==XTF==
 
 Set the following xyna-properies:
 
-  # user xyna
+  # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xprc.xfractwfe.different.typeresistant -value 'false'
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xyna.global.set.ordercontext -value true
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xdev.xtestfactory.infrastructure.gui.testcases -value 100
 
 Import the application XynaTestFactoryInfrastructure
 
-  cd XynaFactory_<VERSION>
+  # ssh user xyna  
+  # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
+  XYNA_VERSION=v9.1.0.1_20240411_1454
+  cd XynaFactory_${XYNA_VERSION}_bundle/XynaFactory_${XYNA_VERSION}
   ./install_black_edition.sh -x XynaTestFactoryInfrastructure
 
 Register Order-Input-Source-Type XTFInputSource
 
+  # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
 
 
