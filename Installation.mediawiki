@@ -189,8 +189,7 @@ The Xyna-Factory is installed using the following commands:
 The apache is installed using the following commands:
 
   # ssh user root
-  yum install httpd
-  yum install mod_ssl
+  yum install -y httpd,mod_ssl
 
 ====Rewrite-Rules====
 
