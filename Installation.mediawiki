@@ -89,7 +89,8 @@ After successful installation of the prerequisites the installation of the Xyna 
  -wW   [don't] install one or more of the following webservices:
      ALL blackedition topologymodeller
  -xX   [don't] install one or more of the following applications:
-     ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice  IOSXRDevice Json JunOSDevice LDAP Mail Net Node OneOSDevice OracleAQ Processing Queue RadiusServer RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools Telnet Timeseries UserSessionMgmt WebSphereMQ XynaPropertyMgmt ZetaFramework;
+     ALL ActiveMQ Base BatchProcessMgmt CapacityMgmt Connection Crypto CSV FileMgmt GlobalApplicationMgmt GuiHttp Http IOSDevice IOSXEDevice IOSXRDevice Json JunOSDevice LDAP Mail MultiRoleAdvancedUser Net Node OAS_Base OneOSDevice OracleAQ Processing Queue RegExp ScriptExecutor SNMP SNMPStatistics SOAP SSH SSHFile SSHMock SSHServer SSHTools StorableOperations Telnet Timeseries UserRoleManagement UserSessionMgmt WebSphereMQ XynaPropertyMgmt XynaTestFactoryInfrastructure ZetaFramework;
+
 
 =Installation Example=
 
