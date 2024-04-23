@@ -204,7 +204,7 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule modeller/. modeller/index.html [L]
-<esc>{</Directory>' > /etc/httpd/conf.d/rewrite.conf}</esc>
+</Directory>' > /etc/httpd/conf.d/rewrite.conf
 
 
 ====httpd-Service====
