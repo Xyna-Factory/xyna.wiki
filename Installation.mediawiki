@@ -250,6 +250,15 @@ Test the login via the web browser
 
 ==Database==
 
+===Example installation mariadb on Oracle Linux 7/8/9===
+
+  ssh user root
+  yum -y install mariadb-server
+  systemctl enable mariadb
+  systemctl start mariadb
+  systemctl status mariadb
+  mysql_secure_installation
+
 ===Initial Setup===
 
 The use of a mariadb or mysql is recommended. Please use the product specific documentation for the standard installation of the database.
