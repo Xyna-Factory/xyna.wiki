@@ -191,6 +191,17 @@ The apache is installed using the following commands:
   # ssh user root
   yum install -y httpd,mod_ssl
 
+====Certificate====
+
+Install Certifactes
+
+Update /etc/httpd/conf.d/ssl.conf
+
+  SSLCertificateFile <SSL_CERTIFICATE_FILE>
+  SSLCertificateKeyFile <SSL_CERTIFICATE_KEY_FILE>
+  SSLCACertificateFile <SSL_CA_CERTIFICATE_FILE>
+
+
 ====Rewrite-Rules====
 
 Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
