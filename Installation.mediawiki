@@ -193,7 +193,7 @@ The apache is installed using the following commands:
 
 ====Certificate====
 
-Install Certifacte files
+Install Certificate files
 
 Update /etc/httpd/conf.d/ssl.conf
 
