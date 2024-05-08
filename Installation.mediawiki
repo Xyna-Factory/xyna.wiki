@@ -138,6 +138,10 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
 
 The prerequisites are installed using the following commands:
 
+Options
+ -s configure syslog and logrotation
+ -x create /etc/init.d-script for xynafactory
+
   # scp XynaFactory_v*bundle.zip /tmp
   # ssh user root
   # Set XYNA_VERSION, for example Xyna Version 9.1.0.1
