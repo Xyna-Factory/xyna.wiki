@@ -152,9 +152,8 @@ The prerequisites are installed using the following commands:
   chown -R xyna:xyna XBE_Prerequisites*
   chmod 777 XBE_Prerequisites*/install_prerequisites.sh
   cd XBE_Prerequisites_*
-  ./install_prerequisites.sh -x
-  mkdir /var/log/xyna
-  chown -R xyna:xyna /var/log/xyna
+  ./install_prerequisites.sh -xs
+
 
 ===Xyna-Factory===
 
