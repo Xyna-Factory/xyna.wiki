@@ -389,4 +389,32 @@ Register Order-Input-Source-Type XTFInputSource
   # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh registerorderinputsourcetype -name XTFInputSource -fqClassName com.gip.xyna.xfmg.xods.orderinputsource.xtf.XTFInputSourceType
 
+==XyPilot included in Xyna Version 10.0.0.0==
 
+===Applications===
+
+Install the applications XyPilot,XyPilotMetrics and XyPilotMetricsDefaults using the following commands:
+
+  # ssh user xyna
+  # Set XYNA_VERSION, for example Xyna Version 10.0.0.0
+  XYNA_VERSION=v10.0.0.0_20240701_1000
+  cd XynaFactory_${XYNA_VERSION}_bundle/XynaFactory_${XYNA_VERSION}
+  ./install_black_edition.sh -x XyPilot,XyPilotMetrics,XyPilotMetricsDefaults
+
+===server.policy===
+
+Update /opt/xyna/xyna_001/server/server.policy
+
+  # ssh user xyna
+  vi /opt/xyna/xyna_001/server/server.policy
+  permission java.net.URLPermission "http:*", "POST:Content-Type";
+  permission java.lang.RuntimePermission "setFactory";
+  permission javax.net.ssl.SSLPermission "setHostnameVerifier";
+
+===Configuration===
+
+  # ssh user xyna
+  cd /opt/xyna/xyna_001/server/
+  ./xynafactory.sh set -key xmcp.xypilot.uri -value https://<IPADDRESS_FAUXPILOT>:443
+  ./xynafactory.sh set -key xmcp.xypilot.model -value copilot
+  ./xynafactory.sh set -key xmcp.xypilot.max_suggestions -value 4
