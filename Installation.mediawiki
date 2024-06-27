@@ -436,7 +436,8 @@ The container also has to be reachable from your factory so you'll need to confi
 
 Every user has to set up their own XyPilot Config under Factory Manager -> XyPilot Config as shown in the grafik.
 
-  ![grafik](https://github.com/Xyna-Factory/xyna/assets/155728902/a00f5a85-1d87-474f-8131-cbd6552366a0)
+![Screenshot 2024-06-27 163511](https://github.com/Xyna-Factory/xyna/assets/155728902/d461c27b-6dd2-490a-8522-6fb20c58b642)
+
 
 Here you have to enter "Max Suggestions" for the model the "URI" with port (normally 443) to the Docker container that was set up as your Proxy between Xyna and your model, as well as the name of the model, currently only possible with GitHubCopilot.
 
