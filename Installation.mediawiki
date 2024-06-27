@@ -415,7 +415,7 @@ Restart Xyna-Factory
 
   cd /opt/xyna/xyna_001/server/
   ./xynafactory.sh restart
- 
+
 ===Configuration===
 
   # ssh user xyna
