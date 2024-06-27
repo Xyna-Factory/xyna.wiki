@@ -416,10 +416,28 @@ Restart Xyna-Factory
   cd /opt/xyna/xyna_001/server/
   ./xynafactory.sh restart
 
+===Setup the copilot-api===
+To use the Copilot API follow the instructions in the [https://github.com/Xyna-Factory/xyna-factory/blob/main/modules/xmcp/xypilot/copilot-api/README.md README.me]
+You need git, and docker installed and your user has to be in the dockergroup
+Pull the repository, go into the folder and execute 
+  ./docker build
+  ./docker run -p 443:5000
+  ./docker exec
+This will start the container and let you initially enter it. After that you need to execute nvim to load the needed plugins.
+In nvim you can now type ":Copilot auth". Follow the instructions to link your GitHub Copliot with this container.
+After this you can leave the container and start it with "./docker start"
+
+NOTE: Currently there has to be a container per user since every user needs to confirm their licence with GitHub-Copilot.
+
+The container also has to be reachable from your factory so you'll need to configure your firewall to accept access via your chosen port, here 443.
+
+
 ===Configuration===
 
-  # ssh user xyna
-  cd /opt/xyna/xyna_001/server/
-  ./xynafactory.sh set -key xmcp.xypilot.uri -value https://<IPADDRESS_FAUXPILOT>:443
-  ./xynafactory.sh set -key xmcp.xypilot.model -value copilot
-  ./xynafactory.sh set -key xmcp.xypilot.max_suggestions -value 4
+Every user has to set up their own XyPilot Config under Factory Manager -> XyPilot Config as shown in the grafik.
+
+  ![grafik](https://github.com/Xyna-Factory/xyna/assets/155728902/a00f5a85-1d87-474f-8131-cbd6552366a0)
+
+Here you have to enter "Max Suggestions" for the model the "URI" with port (normally 443) to the Docker container that was set up as your Proxy between Xyna and your model, as well as the name of the model, currently only possible with GitHubCopilot.
+
+
