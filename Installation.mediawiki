@@ -411,6 +411,9 @@ Update /opt/xyna/xyna_001/server/server.policy
   permission java.lang.RuntimePermission "setFactory";
   permission javax.net.ssl.SSLPermission "setHostnameVerifier";
 
+  cd /opt/xyna/xyna_001/server/
+  ./xynafactory.sh restart
+ 
 ===Configuration===
 
   # ssh user xyna
