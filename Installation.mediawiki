@@ -440,6 +440,6 @@ Every user has to set up their own XyPilot Config under Factory Manager -> XyPil
 [[https://github.com/Xyna-Factory/xyna/assets/155728902/b20e1f44-4f56-41f8-ab52-e02822cd3951.png|alt=XyPilot Config]]
 
 
-Here you have to enter "Max Suggestions" for the model the "URI" with port (normally 443) to the Docker container that was set up as your Proxy between Xyna and your model, as well as the name of the model, for the Supported GitHubCopilto that has to be "copilot".
+Here you have to enter "Max Suggestions" for the model the "URI" with port (normally 443) to the Docker container that was set up as your Proxy between Xyna and your model, as well as the name of the model, for the supported GitHubCopilot that has to be "copilot".
 
 
