@@ -25,61 +25,61 @@ Please note: The user must have the [[Right]] <code>KILL_STUCK_PROCESS</code> to
 
 ===Start and Manage Xyna Orders via CLI===
 Common Xyna Order-specific CLI commands:
-* Start a Xyna Order
+====Start a Xyna Order====
 ```bash
 ./xynafactory.sh startorder -orderType <arg> [-applicationName <arg>] [-versionName <arg>]
      [-workspaceName <arg>] [-a] [-inputPayloadFile <arg>] [-p] [-priority <arg>] [-s]
      [-timeconstraint <arg>] [-timeout <arg>] 
 ```
 
-#### List all active Orders of a given [[Workspace]] or [[Application]]
+====List all active Orders of a given [[Workspace]] or [[Application]]====
 ```bash
 ./xynafactory.sh listactiveorders [-applicationName <arg>] [-versionName <arg>]
      [-workspaceName <arg>] [-g] [-vf] [-vo] [-vt]
 ```
 
-#### List the last updated Orders
+====List the last updated Orders====
 ```bash
 ./xynafactory.sh listorders [-count <arg>] [-offset <arg>]
 ```
 
-#### Show detailed information on the Order with a given Order ID
+====Show detailed information on the Order with a given Order ID====
 ```bash
 ./xynafactory.sh showorderdetails -id <arg> [-v]
 ```
 
-#### Change the scheduling parameters of an Order already in the [[Scheduler]]
+====Change the scheduling parameters of an Order already in the [[Scheduler]]====
 ```bash
 ./xynafactory.sh changeschedulingparameter -orderId <arg> [-timeconstraint <arg>]
 ```
 
-#### Cancel Order still in the Scheduler with a given Order ID
+====Cancel Order still in the Scheduler with a given Order ID====
 ```bash
 ./xynafactory.sh cancelorder -orderId <arg> [-timeout <arg>]
 ```
 
-#### Kill running Order with a given Order ID
+====Kill running Order with a given Order ID====
 ```bash
 ./xynafactory.sh killprocess -orderId <arg> [-timeout <arg>]
 ```
 
 The following commands can be used in the rare case of hanging Xyna Orders:
-#### Search for Orders or parts of Orders that are potentially broken
+====Search for Orders or parts of Orders that are potentially broken====
 ```bash
 ./xynafactory.sh discoverabandonedorders [-d]
 ```
 
-#### List all detected abandoned Orders
+====List all detected abandoned Orders====
 ```bash
 ./xynafactory.sh listabandonedorders [-v]
 ```
 
-#### Try to resolve the issue of an abandoned order and start it to finish its execution
+====Try to resolve the issue of an abandoned order and start it to finish its execution====
 ```bash
 ./xynafactory.sh resolveabandonedorder [-entryID <arg>] [-a]
 ```
 
-#### Remove all evidence for the abandoned Order
+====Remove all evidence for the abandoned Order====
 ```bash
 ./xynafactory.sh forcecleanabandonedorder [-entryID <arg>] [-a] [-f] [-r]
 ```
