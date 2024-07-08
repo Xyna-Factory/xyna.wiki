@@ -1,6 +1,6 @@
 
 
-You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory) &nbsp; &nbsp;
+You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via docker-compse.yml file.
 Create a file and enter the content below. 
