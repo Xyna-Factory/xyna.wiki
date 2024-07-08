@@ -38,7 +38,7 @@ services:
       start_period: 5s
 
    xyna:
-    image: xyna-factory:0.9
+    image: xynafactory/xyna-factory:0.9
     environment:
      - DONT_USE_H2DB=true
      - DB_JDBC_URL=//mariadb:3306/xyna
@@ -66,7 +66,7 @@ services:
         condition: service_healthy
 
    modeller:
-    image: xyna-modeller:0.9
+    image: xynafactory/xyna-modeller:0.9
       #restart: unless-stopped
     entrypoint: ["tail", "-f", "/dev/null"] #apachectl start
       # command: ["apachectl", "start"]
