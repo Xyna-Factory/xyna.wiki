@@ -16,7 +16,8 @@ After you've done that you'll need to execute
 
 ``docker-compose up -d`` (to stop, use  ``docker-compose stop``
 
-wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container and execute
+wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container.
+With ``docker ps`` you can get your Container name it should be similar to xyna-images-modeller-1 and execute
 
 `` docker exec -it xyna-images-modeller-1 bash ``
 
