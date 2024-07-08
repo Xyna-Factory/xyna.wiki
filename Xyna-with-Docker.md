@@ -19,7 +19,7 @@ After you've done that you'll need to execute
 wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container.
 With ``docker ps`` you can get your Container name it should be similar to xyna-images-modeller-1 and execute
 
-`` docker exec -it xyna-images-modeller-1 bash ``
+`` docker exec -it $yourDirectory-modeller-1 bash ``
 
 `` apachectl start ``
 
@@ -106,6 +106,6 @@ configs:
 # Get the Applications
 
 With ``docker ps`` you can get your Container name it should be similar to xyna-images-factory-1
-With ``docker cp xyna-images-factory-1:/tmp/XynaFactoryBundle/XynaFactory_v10.0.0.1_20240703_1204.zip .  `` you can get our application files. Unzip and use ``find . -name "*.app"`` to locate the applications.
+With ``docker cp $yourDirectory-factory-1:/tmp/XynaFactoryBundle/XynaFactory_v10.0.0.1_20240703_1204.zip .  `` you can get our application files. Unzip and use ``find . -name "*.app"`` to locate the applications.
 In the "Factory Manager" you can click "Import Application" to add the applications you want to use.
 ![grafik](https://github.com/Xyna-Factory/xyna/assets/155728902/8df53f24-7138-49a5-baa1-e3a4b619e649)
