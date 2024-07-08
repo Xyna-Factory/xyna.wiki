@@ -13,6 +13,8 @@ After you've done that you'll need to execute
 
 wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container and execute
 
+`` docker exec -it xyna-images-modeller-1 bash ``
+
 `` apachectl start ``
 
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
