@@ -9,7 +9,7 @@ Please change the $USERNAME to your prefered username, the $USERPASSWORD to your
 
 After you've done that you'll need to execute 
 
-``docker-compose up-d`` 
+``docker-compose up -d`` 
 
 wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container and execute
 
