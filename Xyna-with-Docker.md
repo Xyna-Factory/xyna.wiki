@@ -24,6 +24,7 @@ wait till it's finished loading the images from dockerhub and afterwards you wil
 
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
 
+The example user is XYNA and the password is XYNA
 IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAE 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
 ```
 services:
