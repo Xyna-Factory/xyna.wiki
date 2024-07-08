@@ -3,13 +3,13 @@
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via docker-compse.yml file.
-Create a file and enter the content below. 
+Create a file named docker-compse.yml and enter the content below. It is not important where you create this file.
 
 Please change the $USERNAME to your prefered username, the $USERPASSWORD to your prefered password and the $USERROLE to ADMIN or MODELLER.
 
 After you've done that you'll need to execute 
 
-``docker-compise up-d`` 
+``docker-compose up-d`` 
 
 wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container and execute
 
