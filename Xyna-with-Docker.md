@@ -1,4 +1,4 @@
-
+# Get your Docker Container Running
 
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
@@ -94,3 +94,11 @@ configs:
    content: |
     $USERROLE
 ```
+
+
+# Get the Applications
+
+With ``docker ps`` you can get your Container name it should be similar to xyna-images-factory-1
+With ``docker cp xyna-images-factory-1:/tmp/XynaFactoryBundle/XynaFactory_v10.0.0.1_20240703_1204.zip .  `` you can get our application files. Unzip and use ``find . -name "*.app"`` to locate the applications.
+In the "Factory Manager" you can click "Import Application" to add the applications you want to use.
+![grafik](https://github.com/Xyna-Factory/xyna/assets/155728902/8df53f24-7138-49a5-baa1-e3a4b619e649)
