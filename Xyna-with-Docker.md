@@ -1,3 +1,8 @@
+## Requirements
+- docker
+- docker-compose
+- vi/vim/nano/any text editor
+
 # Get your Docker Container Running
 
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
@@ -19,7 +24,7 @@ wait till it's finished loading the images from dockerhub and afterwards you wil
 
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
 
-
+IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAE 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
 ```
 services:
    mariadb:
@@ -49,12 +54,12 @@ services:
      - USERARCHIVE_XMLFILEPATH=defaultHISTORY/userarchive.xml
      - USERARCHIVE_MOUNTDIRECTORY=/userarchive
     configs:
-     - source: userarchive.$USERNAME.password
-       target: /userarchive/$USERNAME.password
-     - source: userarchive.$USERNAME.name
-       target: /userarchive/XYNAADMIN.name
-     - source: userarchive.$USERNAME.role
-       target: /userarchive/XYNAADMIN.role
+     - source: userarchive.XYNA.password
+       target: /userarchive/XYNA.password
+     - source: userarchive.XYNA.name
+       target: /userarchive/XYNA.name
+     - source: userarchive.XYNA.role
+       target: /userarchive/XYNA.role
     expose:
       - 4245
     healthcheck:
@@ -84,15 +89,15 @@ services:
       - xyna
 configs:
 
- userarchive.$USERNAME.name:
+ userarchive.XYNA.name:
    content: |
-    $USERNAME
- userarchive.$USERNAME.password:
+    XYNA
+ userarchive.XYNA.password:
    content: |
-    $USERPASSWORD
- userarchive.$USERNAME.role:
+    XYNA
+ userarchive.XYNA.role:
    content: |
-    $USERROLE
+    ADMIN
 ```
 
 
