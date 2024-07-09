@@ -10,7 +10,7 @@ You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/re
 The easiest way to get your first factory running is via docker-compose.yml file.
 Create a file named docker-compose.yml and enter the content below. It is not important where you create this file.
 
-Please change the $USERNAME to your prefered username, the $USERPASSWORD to your prefered password and the $USERROLE to ADMIN or MODELLER.
+Please change the username (XYNA) to your prefered username, the userpassword (XYNA) to your prefered password and the userrole to ADMIN or MODELLER.
 
 After you've done that you'll need to execute 
 
@@ -26,7 +26,7 @@ With ``docker ps`` you can get your Container name it should be similar to xyna-
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
 
 The example user is XYNA and the password is XYNA
-IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAE 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
+IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
 ```
 services:
    mariadb:
