@@ -47,7 +47,7 @@ services:
       start_period: 5s
 
    xyna:
-    image: xynafactory/factory:0.9
+    image: xynafactory/factory:0.9.1
     environment:
      - DONT_USE_H2DB=true
      - DB_JDBC_URL=//mariadb:3306/xyna
