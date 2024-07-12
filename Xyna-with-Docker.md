@@ -47,14 +47,7 @@ services:
       start_period: 5s
 
    xyna:
-    image: xynafactory/factory:0.9.1
-    environment:
-     - DONT_USE_H2DB=true
-     - DB_JDBC_URL=//mariadb:3306/xyna
-     - DB_USER=xyna
-     - DB_PASSWORD=xyna_db_pwd
-     - USERARCHIVE_XMLFILEPATH=defaultHISTORY/userarchive.xml
-     - USERARCHIVE_MOUNTDIRECTORY=/userarchive
+    image: xyna-factory:0.9.1
     configs:
      - source: userarchive.XYNA.password
        target: /userarchive/XYNA.password
@@ -75,10 +68,8 @@ services:
         condition: service_healthy
 
    modeller:
-    image: xynafactory/modeller:0.9
-      #restart: unless-stopped
-    entrypoint: ["tail", "-f", "/dev/null"] #apachectl start
-      # command: ["apachectl", "start"]
+    image: xyna-modeller:0.9
+    entrypoint: ["tail", "-f", "/dev/null"] 
     environment:
       - MODELLER_PORT=8000
       - MODELLER_HOSTNAME="xyna"
@@ -90,16 +81,12 @@ services:
     depends_on:
       - xyna
 configs:
-
  userarchive.XYNA.name:
-   content: |
-    XYNA
+   content: XYNA
  userarchive.XYNA.password:
-   content: |
-    XYNA
+   content: XYNAPASSWORD
  userarchive.XYNA.role:
-   content: |
-    ADMIN
+   content: ADMIN
 ```
 
 
