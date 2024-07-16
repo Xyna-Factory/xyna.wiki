@@ -8,7 +8,7 @@
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via docker-compose.yml file.
-Create a file named docker-compose.yml and enter the content below. It is not important where you create this file.
+Create a file named docker-compose.yml and enter the content in the code box below or pull one of the composes files from https://github.com/Xyna-Factory/xyna-images/tree/docker-compose/dockerHub . 
 
 Please change the username (XYNA) to your prefered username, the userpassword (XYNA) to your prefered password and the userrole to ADMIN or MODELLER.
 
@@ -27,6 +27,7 @@ Now you can go to http://localhost:8000/modeller/ and start working with your ow
 
 The example user is XYNA and the password is XYNA
 IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
+
 ```
 services:
    mariadb:
