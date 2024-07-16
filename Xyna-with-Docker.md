@@ -45,9 +45,9 @@ services:
       timeout: 3s
       retries: 6
       start_period: 5s
-
+    
    xyna:
-    image: xyna-factory:0.9.1
+    image: xynafactory/factory:0.9.1
     configs:
      - source: userarchive.XYNA.password
        target: /userarchive/XYNA.password
@@ -68,8 +68,8 @@ services:
         condition: service_healthy
 
    modeller:
-    image: xyna-modeller:0.9
-    entrypoint: ["tail", "-f", "/dev/null"] 
+    image: xynafactory/modeller:0.9
+    entrypoint: ["apachectl", "-D", "FOREGROUND"] 
     environment:
       - MODELLER_PORT=8000
       - MODELLER_HOSTNAME="xyna"
