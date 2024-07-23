@@ -25,7 +25,8 @@ With ``docker ps`` you can get your Container name it should be similar to xyna-
 
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
 
-The example user is XYNA and the password is XYNA
+The example user is XYNA and the password is XYNAPASSWORD
+
 IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
 
 ```
