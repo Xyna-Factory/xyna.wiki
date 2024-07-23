@@ -10,24 +10,24 @@ You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/re
 The easiest way to get your first factory running is via docker-compose.yml file.
 Create a file named docker-compose.yml and enter the content in the code box below or pull one of the composes files from https://github.com/Xyna-Factory/xyna-images/tree/docker-compose/dockerHub . 
 
-Please change the username (XYNA) to your prefered username, the userpassword (XYNA) to your prefered password and the userrole to ADMIN or MODELLER.
+Please change the username (XYNA) to your preferred username, the userpassword (XYNA) to your preferred password and the userrole to ADMIN or MODELLER.
 
 After you've done that you'll need to execute 
 
-``docker-compose up -d`` (to stop, use  ``docker-compose stop``
+``docker-compose up -d`` (to stop, use  ``docker-compose stop`` )
 
-wait till it's finished loading the images from dockerhub and afterwards you will need to enter the modeller container.
+wait until it's finished loading the images from docker Hub and afterwards you will need to enter the modeller container.
 With ``docker ps`` you can get your Container name it should be similar to xyna-images-modeller-1 and execute
 
 `` docker exec -it $yourDirectory-modeller-1 bash ``
 
 `` apachectl start ``
 
-Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna Factory.
+Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna-Factory.
 
 The example user is XYNA and the password is XYNAPASSWORD
 
-IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNA' UNDER configs source/target/content
+IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNAPASSWORD' UNDER configs source/target/content
 
 ```
 services:
