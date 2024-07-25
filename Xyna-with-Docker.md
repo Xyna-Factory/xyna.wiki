@@ -8,9 +8,9 @@
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via docker-compose.yml file.
-Create a file named docker-compose.yml and enter the content in the code box below or pull one of the composes files from https://github.com/Xyna-Factory/xyna-images/tree/docker-compose/dockerHub . 
+Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/docker-compose/dockerHub . 
 
-Please change the username (XYNA) to your preferred username, the userpassword (XYNA) to your preferred password and the userrole to ADMIN or MODELLER.
+When using the docker-compose.yml, change the username to your preferred username, the userpassword to your preferred password and the userrole to ADMIN or MODELLER or use the example file with user XYNA password XYNAPW and userrole ADMIN.
 
 After you've done that you'll need to execute 
 
@@ -19,77 +19,13 @@ After you've done that you'll need to execute
 wait until it's finished loading the images from docker Hub and afterwards you will need to enter the modeller container.
 With ``docker ps`` you can get your Container name it should be similar to xyna-images-modeller-1 and execute
 
-`` docker exec -it $yourDirectory-modeller-1 bash ``
+You can easily add your first user by entering the container:
+`` docker exec -it $yourDirectory-xyna-1 bash ``
+and using the creatuser command like 
+`` ./xynafactory.sh createuser -domainName XYNA -password $USERPASSWORD -roleName ADMIN -userName $USERNAME ``
 
-`` apachectl start ``
 
 Now you can go to http://localhost:8000/modeller/ and start working with your own local Xyna-Factory.
-
-The example user is XYNA and the password is XYNAPASSWORD
-
-IMPORTANT: THIS IS AN EXAMPLE. PLEASE CHANGE THE USERNAME 'XYNA' AND THE PASSWORD 'XYNAPASSWORD' UNDER configs source/target/content
-
-```
-services:
-   mariadb:
-    image: mariadb:11.3
-    restart: unless-stopped
-    environment:
-      - MYSQL_DATABASE=xyna
-      - MYSQL_USER=xyna
-      - MYSQL_ROOT_PASSWORD=db_root_pwd
-      - MYSQL_PASSWORD=xyna_db_pwd
-    expose:
-      - 3306
-    healthcheck:
-      test: ["CMD-SHELL", "mariadb -u $$MYSQL_USER -p$$MYSQL_PASSWORD $$MYSQL_DATABASE -e 'select 1;'"]
-      interval: 5s
-      timeout: 3s
-      retries: 6
-      start_period: 5s
-    
-   xyna:
-    image: xynafactory/factory:0.9.1
-    configs:
-     - source: userarchive.XYNA.password
-       target: /userarchive/XYNA.password
-     - source: userarchive.XYNA.name
-       target: /userarchive/XYNA.name
-     - source: userarchive.XYNA.role
-       target: /userarchive/XYNA.role
-    expose:
-      - 4245
-    healthcheck:
-      test: "echo -n $$'status\x1D\x1D\x04' | nc 127.0.0.1 4242 2>&1"
-      interval: 1s
-      timeout: 5s
-      retries: 60
-      start_period: 180s
-    depends_on:
-      mariadb:
-        condition: service_healthy
-
-   modeller:
-    image: xynafactory/modeller:0.9
-    entrypoint: ["apachectl", "-D", "FOREGROUND"] 
-    environment:
-      - MODELLER_PORT=8000
-      - MODELLER_HOSTNAME="xyna"
-      - GUIHTTP_URL="http://xyna:4245"
-      - GUIHTTP_COOKIE_FLAGS="off"
-      - RESOLVER="127.0.0.11"
-    ports:
-      - 8000:8000
-    depends_on:
-      - xyna
-configs:
- userarchive.XYNA.name:
-   content: XYNA
- userarchive.XYNA.password:
-   content: XYNAPASSWORD
- userarchive.XYNA.role:
-   content: ADMIN
-```
 
 
 # Get the Applications
