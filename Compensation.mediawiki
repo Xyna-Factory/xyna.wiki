@@ -5,7 +5,7 @@
 *Open the block via the corresponding ''Compensation'' symbol [[images/Icon_Compensation.svg|24px|link=]]. Prior to [[Modeling|modeling]] the required Compensation, the block has to be activated by clicking the ''Override internal Compensation'' or ''Enable Compensation'' field, respectively. 
 *Model the Compensation in the activated block as usual.
 
-Please note: To delete a Compensation, click the respective field ''Override internal Compensation'' or ''Enable Compensation'' again. Thereby the modeled block is also removed completely. Thus, it is not possible to only temporarily deactivate a Compensation. After each new activation, the properties have to be remodeled as well. If you accidentally deleted a Compensation, you have still the option to undo your changes (`Ctrl+Z`, cf. [[Modeling#Undo and Redo|Undo and Redo]]).
+Please note: To delete a Compensation, click the respective field ''Override internal Compensation'' or ''Enable Compensation'' again. Thereby the modeled block is also removed completely. Thus, it is not possible to only temporarily deactivate a Compensation. After each new activation, the properties have to be remodeled as well. If you accidentally deleted a Compensation, you have still the option to undo your changes (Ctrl+Z, cf. [[Modeling#Undo and Redo|Undo and Redo]]).
 
 ==Compensation of Subworkflows==
 When a [[Subworkflow]] call is compensated, the whole Subworkflow will be compensated per default, i.e. all steps inside the Subworkflow are getting compensated. This default behavior can be changed by activating the Compensation area.
