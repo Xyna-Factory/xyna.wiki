@@ -8,7 +8,7 @@
 You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via docker-compose.yml file.
-Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/docker-compose/dockerHub . 
+Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
 
 When using the docker-compose.yml, change the username to your preferred username, the userpassword to your preferred password and the userrole to ADMIN or MODELLER or use the example file with user XYNA password XYNAPW and userrole ADMIN.
 
