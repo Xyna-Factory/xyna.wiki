@@ -10,7 +10,7 @@ Each Trigger has different properties that define how the created Trigger Instan
 
 ===Management===
 Management is mainly done via the [[CLI]]:
-<syntaxhighlight lang="bash">
+```bash
  # Register a new Trigger or update an existing one
  ./xynafactory.sh '''help''' addtrigger
  
@@ -25,7 +25,7 @@ Management is mainly done via the [[CLI]]:
  
  # Create an [[Java Template|implementation template]]
  ./xynafactory.sh '''help''' buildtriggerproject
-</syntaxhighlight>
+```
 
 ===Applications===
 Trigger and their Instances can be added to an [[Application Definition]] in the ''[[Workspace Management in the Factory Manager|Workspaces]]'' section of the [[Xyna Factory Manager]]. Those, that are contained in an [[Application]] can be enanbled and disabled by starting and stopping the Application, respectively.
