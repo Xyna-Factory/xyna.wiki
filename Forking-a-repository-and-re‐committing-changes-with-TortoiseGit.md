@@ -5,7 +5,7 @@ The guide uses the zeta repository for demonstration purposes. If you want to us
 * Select the desired repository (in our case https://github.com/Xyna-Factory/xyna-zeta)
 * Press the button "fork" on the upper right of the page
 * Make sure "only main branch" is selected and click "Create fork"
-* Switch to your newly created repository (you'll find it under https://github.com/<username>/xyna-zeta)
+* Switch to your newly created repository (you'll find it under https://github.com/YOUR_USERNAME/xyna-zeta)
 * Press the button "Code" right under the header and copy the url pointing to your repository from the tab "HTTPS"
 * Create a folder in your local file system where you'd like to work
 * Right-click that folder in your windows explorer and select "Git Clone"
