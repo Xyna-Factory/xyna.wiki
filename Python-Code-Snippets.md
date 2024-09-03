@@ -1,10 +1,15 @@
 Xyna 10.1.0.0 introduces python code snippets as an alternative to java implementations for coded services.
 
 ## Setup
+Before you can use python code snippets, you need to
+* install python
+* (optional) create and activate a python virtual environment
+* install jep (https://github.com/Xyna-Factory/xyna/wiki/Python-Code-Snippets): `pip3 install jep` 
+
 There are two properties stored in /etc/opt/xyna/environment/black_edition_001.properties that are required for python code snippets to work:
 * python.venv.path - path to the python virtual environment in which jep is installed
 * jep.module.path - path to the jep native library (/libjep.so)
-If you do not want to use a virtual environment, you can leave python.venv.path blank. While installing xyna prerequisites, you will be prompted to set these properties. If a python virtual environment is active, it will be used to determine the relevant paths. Otherwise you can always edit the values in black_edition_001.properties. They take effect after restarting the xyna factory. 
+If you do not want to use a virtual environment, you can leave python.venv.path blank. While installing xyna prerequisites, you will be prompted to set these properties. If a python virtual environment is active, it will be used to determine the relevant paths. Otherwise you can edit the values in black_edition_001.properties. They take effect after restarting the xyna factory. 
 * If you set the properties manually, you also need to comment in the load library runtime permission of the jep native library in server/server.policy. It should look like `permission java.lang.RuntimePermission "loadLibrary./etc/opt/xyna/environment/venv/lib/python3.9/site-packages/jep/libjep.so";`.
 
 ## Usage
