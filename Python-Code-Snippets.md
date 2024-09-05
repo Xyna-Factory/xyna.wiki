@@ -29,6 +29,6 @@ You can upload additional python scripts like the service project discussed abov
 ## Troubleshooting
 These steps might help to identify problems with python code snippet configuration:
 * make sure the properties python.venv.path and jep.module.path in /etc/opt/xyna/environment/black_edition_001.properties are correct
-* configure the logger 'com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory' to 'debug' by adding this line to log4j2.xml in the server folder: `<Logger name="com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory" level="debug">`. During factory startup, you should see the JepInterpreterFactory reporting the jep library path.
+* configure the logger 'com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory' to 'debug' by adding this line to log4j2.xml in the server folder: `<Logger name="com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory" level="debug" />`. During factory startup, you should see the JepInterpreterFactory reporting the jep library path.
 * check the xyna process. The process should contain a reference to the jep native library: `ps -aux | grep jep`
 * check the server.policy file. It should contain a runtime permission to load the jep native library.
