@@ -420,7 +420,7 @@ Restart Xyna-Factory
 To use the Copilot API follow the instructions in the [https://github.com/Xyna-Factory/xyna-factory/blob/main/modules/xmcp/xypilot/copilot-api/README.md README.md] 
 You need git, and docker installed and your user has to be in the dockergroup
 Pull the repository, go into the folder and execute
-  cd modules/xmcp/xypilot/copilot-api
+  cd xyna-factory/modules/xmcp/xypilot/copilot-api
   ./docker.sh build
   ./docker.sh run -p 443:5000
   ./docker.sh exec
