@@ -1,5 +1,8 @@
 Xyna 10.1.0.0 introduces python code snippets as an alternative to java implementations for coded services.
 
+## Dependencies
+https://github.com/ninia/jep?tab=readme-ov-file#dependencies
+
 ## Setup
 Before you can use python code snippets, you need to
 * install python
