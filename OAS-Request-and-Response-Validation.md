@@ -1,0 +1,55 @@
+# OAS: Validation and Processing of Requests and Responses
+
+Generated OAS applications provide basic functionality to automatically validate requests and responses.
+By default, validation is active for all generated applications and can be disabled by setting the xyna propery _xmcp.oas.validation.default_ to `false`.
+Additionally, pre- and post-processing of requests and responses can be added in both client and provider applications. 
+It is possible to customize validation and processing by overriding dedicated services of the OAS Base Application.
+
+## Provider applications
+
+In provider applications, the endpoints of the api are contained as services in api data types, grouped by the tags defined in the specification file.
+All api data types inherit the services from the base datatype _xmcp.oas.datatype.OASBaseApi_ for custom pre- and post-processing and to control validation.
+
+![oas_base_api](https://github.com/user-attachments/assets/9844c6c8-1304-4544-b712-a040b4fc5938)
+
+### _Validate during Decode_ and _Validate during Encode_
+
+Theses Services are used to enable or disable the Validation for requests (decode) and responses (encode).
+The default implementation for both services reads the xyna property _xmcp.oas.validation.default_ and returns its value.
+By overriding one of the services, you can decide if the request or the response of an individual endpoint should be validated.
+The services receive the request or response parameter of the respective endpoint as input, 
+which can be used to distinguish between the endpoints.
+
+### _Build Respose after Error_ and _Build Response after Error during Encode_
+
+With theses services you can define the HTTP responses that will be send to the client, after an error occurred during the json parsing or validation.
+In the default implementation both services call the workflow _xmcp.oas.exception.BuildResposeAfterError_, 
+which returns different responses for exceptions caused by json parsing, validation and other exceptions.
+The defined error responses are used for all endpoints in the same api data type.
+
+### _Preprocess Request_ and _Postprocess Response_
+
+In these services you can implement any additional processing of requests and responses that is necessary for your api.
+There is no pre- and post-processing by default, the request and response parameters are passed through unchanged.
+Like before, custom processing added here is executed for all endpoints in the same api data type.
+
+## Client applications
+
+The request workflows for the endpoints in a client application are not grouped in any way and are practically independent of one another.
+A client application contains two request workflows for each endpoint, one with the extension "with Processing" in its name and one without.
+The workflows without the name extension use the default validation and processing.
+The "with Processing" workflows, receive an additional hook datatype _xmcp.oas.datatype.client.ClientProcessingHook_ as input, which contains the services to customize validation and processing.
+You can create any number of derived client processing hooks with one or more overridden services and pass them to the request workflows as required.
+
+![client_processing_hook](https://github.com/user-attachments/assets/e2321cb8-d25c-42d4-81b1-7acd6bfe4537)
+
+### _Validate Send Parameter_ and _Validate Response_
+
+The two services have the same function as _Validate during Decode_ and _Validate during Encode_ in the provider application.
+They read the property _xmcp.oas.validation.default_ by default and returns its value.
+Override these services to decide if the request or the response should be validated in the request workflow.
+
+### _Preprocess Request_ and _Postprocess Response_
+
+As in the provider application, you can implement all the necessary additional processing of requests and responses here.
+Again, there is no pre- and post-processing by default, the inputs are passed through unchanged.
