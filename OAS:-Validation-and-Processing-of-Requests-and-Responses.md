@@ -1,5 +1,3 @@
-# OAS: Validation and Processing of Requests and Responses
-
 Generated OAS applications provide basic functionality to automatically validate requests and responses.
 By default, validation is active for all generated applications and can be disabled by setting the xyna propery _xmcp.oas.validation.default_ to `false`.
 Additionally, pre- and post-processing of requests and responses can be added in both client and provider applications. 
