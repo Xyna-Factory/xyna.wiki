@@ -51,3 +51,18 @@ Override these services to decide if the request or the response should be valid
 
 As in the provider application, you can implement all the necessary additional processing of requests and responses here.
 Again, there is no pre- and post-processing by default, the inputs are passed through unchanged.
+
+## Validation
+
+### Supported String Formats
+
+The generated OAS applications support automatic validation of the string formats listed below. The format names, as well as possible hexadecimal values are treated as case-insensitive.
+
+* __uuid__: 128 bit number as hexadecimal value in the 8-4-4-4-12 format, e.g. `3d7e3fae-24b3-4e77-9b88-0b5b366499b3`
+* __mac__ and __macaddress__: Both names are equivalent. A 48 bit address in hexadecimal format, where the bytes may be separated by dashes or colons. \
+Examples for valid mac addresses are `01ab23cd45ef`, `01:ab:23:cd:45:ef`, `01-ab-23-cd-45-ef`, `01ab23-cd45ef`.
+* __ipv4__: 32 bit IPv4 address in dot-decimal notation, e.g. `192.168.1.0`
+* __ipv4prefix__: IPv4 address with added network prefix in CIDR notation, e.g. `192.168.1.0/24`
+* __ipv4subnet__: IPv4 subnet mask in dot-decimal notation, e.g. `255.255.255.0`
+* __ipv6__: 128 bit IPv6 address as hexadecimal value separated by colons, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347`
+* __ipv6prefix__: IPv6 address with added network prefix in CIDR notation, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347/64`
