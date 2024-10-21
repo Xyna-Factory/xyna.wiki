@@ -63,6 +63,8 @@ The generated OAS applications support automatic validation of the string format
 Examples for valid mac addresses are `01ab23cd45ef`, `01:ab:23:cd:45:ef`, `01-ab-23-cd-45-ef`, `01ab23-cd45ef`.
 * __ipv4__: 32 bit IPv4 address in dot-decimal notation, e.g. `192.168.1.0`
 * __ipv4prefix__: IPv4 address with added network prefix in CIDR notation, e.g. `192.168.1.0/24`
-* __ipv4subnet__: IPv4 subnet mask in dot-decimal notation, e.g. `255.255.255.0`
-* __ipv6__: 128 bit IPv6 address as hexadecimal value separated by colons, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347`
-* __ipv6prefix__: IPv6 address with added network prefix in CIDR notation, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347/64`
+* __ipv4netmask__: IPv4 subnet mask in dot-decimal notation, e.g. `255.255.255.0`
+* __ipv6__: 128 bit IPv6 address as hexadecimal value separated by colons, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347`\
+One or more groups of 16 bits of zeros can be shortened with "::", so `2001:0db8:85a3:0000:0000:8a2e:0370:7334` reduces to `2001:0db8:85a3::8a2e:0370:7334`. Double colons may only appear once per address. With this notation the loopback address and the unspecified address reduce to `::1` and `::`, respectively.
+* __ipv6prefix__: IPv6 address with added network prefix in CIDR notation, e.g. `2001:0db8:85a3:08d3:1319:8a2e:0370:7347/64`. \
+Note, that the special prefix `::/0` (default route) is also valid.
