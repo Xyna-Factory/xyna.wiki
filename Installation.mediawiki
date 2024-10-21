@@ -338,6 +338,8 @@ The dbconnectionpool is created using the following commands:
   CONNECT_STRING="jdbc:mariadb://${DB_IPADDRESS}/xyna"
   /opt/xyna/xyna_001/server/xynafactory.sh addconnectionpool -connectstring ${CONNECT_STRING} -name Xyna-Infra-Pool -size ${SIZE} -type MySQL -user ${DB_USER} -password ${DB_PASSWORD}
 
+You may add additional parameters to the connect string. If the database is on a different server, setting tcp keep-alive can help prevent issues with dropped connections:
+  ?tcpKeepAlive=true&tcpKeepIdle=10&tcpKeepInterval=5&tcpKeepCount=3
 
 ===Persistancelayer===
 
