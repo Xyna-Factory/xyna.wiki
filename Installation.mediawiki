@@ -185,11 +185,11 @@ The Xyna-Factory is installed using the following commands:
 
 ==Client==
 
-===Apache===
+===Apache (OS Oracle Linux / Redhat)===
 
 ====Package httpd====
 
-The apache is installed using the following commands:
+The httpd is installed using the following commands:
 
   # ssh user root
   yum install -y httpd,mod_ssl
@@ -222,19 +222,70 @@ Create the file /etc/httpd/conf.d/rewrite.conf with the following content:
 
 
 ====httpd-Service====
+
 Restart httpd
 
   # ssh user root
   systemctl restart httpd
   systemctl status httpd
-
+  
 ====httpd_can_network_connect====
 
-On OS Oracle Linux 7/8/9 , the following command is necessary
+On OS Oracle Linux / Redhat, the following command is necessary
 
   # user root
   /usr/sbin/setsebool -P httpd_can_network_connect 1
+  
+===Apache (OS Ubuntu)===
 
+====Package apache2====
+
+The apache2 is installed using the following commands:
+
+  # ssh user root
+  apt install apache2
+  a2enmod ssl
+  a2enmod actions
+  a2enmod proxy
+  a2enmod proxy_http
+  a2enmod proxy_html
+  a2enmod rewrite
+  a2enmod deflate
+  a2ensite default-ssl
+
+====Certificate====
+
+Install Certificate files
+
+Update /etc/apache2/sites-available/default-ssl.conf
+
+  SSLCertificateFile <SSL_CERTIFICATE_FILE>
+  SSLCertificateKeyFile <SSL_CERTIFICATE_KEY_FILE>
+  SSLCACertificateFile <SSL_CA_CERTIFICATE_FILE>
+
+====Rewrite-Rules====
+
+Update /etc/apache2/sites-available/default-ssl.conf with the following content:
+
+  SSLEngine on
+  <Directory "/var/www/html">
+    Options -Indexes +FollowSymLinks
+    AllowOverride None
+    Require all granted
+    RewriteEngine on
+    RewriteRule   "^modeller-api/(.*)$" "http://localhost:4245/$1"  [P]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule modeller/. modeller/index.html [L]
+  </Directory>
+
+====apache2-Service====
+
+Restart apache2
+
+  # ssh user root
+  systemctl restart apache2
+  systemctl status apache2
 ===Xyna-Modeller===
 
 The Modeller is installed using the following commands:
