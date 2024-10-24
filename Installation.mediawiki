@@ -307,6 +307,8 @@ Create a user (for example userName=xyna and password=xyna), using the following
 
 ===Xyna Properties===
 
+Adjust the following properties
+
   # ssh user xyna
   # Send Session Cookie as __Secure- and add Strict-Transport-Security header
   /opt/xyna/xyna_001/server/xynafactory.sh set -key xmcp.guihttp.sts -value false
