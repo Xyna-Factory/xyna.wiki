@@ -228,14 +228,14 @@ Restart httpd
   # ssh user root
   systemctl restart httpd
   systemctl status httpd
-  
+
 ====httpd_can_network_connect====
 
 On OS Oracle Linux / Redhat, the following command is necessary
 
   # user root
   /usr/sbin/setsebool -P httpd_can_network_connect 1
-  
+
 ===Apache (OS Ubuntu)===
 
 ====Package apache2====
