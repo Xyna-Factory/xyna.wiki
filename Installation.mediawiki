@@ -305,6 +305,14 @@ Create a user (for example userName=xyna and password=xyna), using the following
   # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh createuser -userName xyna -roleName ADMIN --domainName XYNA -password xyna
 
+===Xyna Properties===
+
+  # ssh user xyna
+  # Send Session Cookie as __Secure- and add Strict-Transport-Security header
+  /opt/xyna/xyna_001/server/xynafactory.sh set -key xmcp.guihttp.sts -value false
+  # Add csrf token to login response and validate xyna-csrf-token header.
+  /opt/xyna/xyna_001/server/xynafactory.sh set -key xmcp.guihttp.csrf -value false
+
 ===Log in via the web browser===
 
 Test the login via the web browser 
