@@ -154,7 +154,6 @@ The prerequisites are installed using the following commands:
   cd XynaFactory_${XYNA_VERSION}_bundle
   unzip XBE_Prerequisites*.zip
   chown -R xyna:xyna XBE_Prerequisites*
-  chmod 777 XBE_Prerequisites*/install_prerequisites.sh
   cd XBE_Prerequisites_*
   ./install_prerequisites.sh -xs
 
@@ -173,7 +172,6 @@ The Xyna-Factory is installed using the following commands:
   chown -R xyna:xyna XynaFactory_${XYNA_VERSION}
   chown -R xyna:xyna /etc/opt/xyna/environment
   chown -R xyna:xyna /opt
-  chmod 777 XynaFactory_${XYNA_VERSION}/install_black_edition.sh
 
 ====Xynafactory====
 
