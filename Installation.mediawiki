@@ -461,7 +461,7 @@ The following guide shows you how to create a xyna factory deployment in docker 
 
 ===Setup the copilot-api===
 
-You need git and docker installed on your system.
+You need git and docker installed on your system. As well as a github copilot license associated with your github account.
 Clone the xyna-factory repository
   git clone https://github.com/Xyna-Factory/xyna-factory.git
 
