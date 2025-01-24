@@ -1,4 +1,5 @@
-[[images/ModelingBlock_Await.svg|thumb|right|255px|<strong>Figure 1: </strong> Await]]
+<img width="248" alt="Await" src="https://github.com/user-attachments/assets/491be0c8-3bd8-4d13-9c9f-4b4718da952e" />
+
 The ''Await [[Service]]'' waits until another process sends a correlated notification. It is a [[Modeling Blocks|Modeling Block]] inside of the [[Xyna Process Modeller]]. The Await Service is part of the [[Synchronization]] Services and corresponds to the [[Notify|Notify Service]], which sends the notification, the Await waits for.
 
 ===Add an Await to the Workflow===
