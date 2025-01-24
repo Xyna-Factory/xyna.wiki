@@ -4,9 +4,9 @@ This page gives an overview of all control structures, that can be used in the [
 |+ Branching
 ! Name !! Description !! Example
 |-
-| style="width:200px" | [[Type Choice]] || Distinguishes between the characteristics (all subtypes) of a [[Data Type]] || style="width:200px" | [[images/ControlStructure_Choice.svg|200px|Control Structure - Choice]]
+| style="width:200px" | [[Type Choice]] || Distinguishes between the characteristics (all subtypes) of a [[Data Type]] || style="width:200px" | <img width="785" alt="Type Choice" src="https://github.com/user-attachments/assets/cfcd0d55-89ef-48b5-a44b-eaf4577b06ce" />
 |-
-| [[Conditional Choice]] || Models different processes depending on a boolean condition || [[images/ControlStructure_ConditionalChoice.svg|200px|Control Structure - Conditional Choice]]
+| [[Conditional Choice]] || Models different processes depending on a boolean condition || <img width="628" alt="Conditional Choice" src="https://github.com/user-attachments/assets/660f0427-ba98-4ea2-beb4-208ca65c07dc" />
 |-
 | [[Conditional Branching]] || Models different processes depending on a complex condition with more than two result types || [[images/ControlStructure_ConditionalBranching.svg|200px|Control Structure - Conditional Branching]]
 |}
