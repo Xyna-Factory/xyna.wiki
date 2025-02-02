@@ -18,7 +18,7 @@ This page gives an overview of all control structures, that can be used in the [
 |-
 | style="width:200px" | [[Foreach]] || Represents a loop iterating each element of a list || style="width:200px" | [[images/XX_comingsoon.png|200px|Control Structure - Foreach|link=]]
 |-
-| [[Parallel]] || Models two processes running at the same time || [[images/ControlStructure_Parallel.svg|200px|Control Structure - Parallel]]
+| [[Parallel]] || Models two processes running at the same time || <img width="833" alt="Paralellism" src="https://github.com/user-attachments/assets/7532b3b5-f83a-400b-8ccf-ec76c423e30b" />
 |-
 | [[Catch]] || Models the handling of an occurred error || [[images/ControlStructure_Catch.png|200px|Control Structure - Catch]]
 |-
