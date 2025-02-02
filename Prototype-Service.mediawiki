@@ -1,4 +1,5 @@
-[[images/ModelingBlock_PrototypeService.svg|thumbnail|right|<strong>Figure 1: </strong> Prototype Service]]
+<img width="151" alt="Prototype Service" src="https://github.com/user-attachments/assets/026daa43-e4d5-40c8-b264-6f8f0dc767db" />
+
 [[images/RapidPrototyping_ConvertService.png|thumb|right|<strong>Figure 2: </strong>Convert Prototype Services into Workflow]]
 
 A ''Prototype Service'' is a [[Modeling Blocks|Modeling Block]] for the prototypical [[Modeling|modeling]] of a [[Workflow]] (cf. fig. 1). It is a [[Service]] that is used throughout [[Rapid Prototyping]] before the decision towards its implementation as Workflow or [[Mapping]] has been taken. A Prototype Service is not [[Deployment|deployable]] and thus not executable. Neither are Workflows that contain Prototype Services. Prototype Services are the counterpart of [[Prototype Data Type|Prototype Data Types]] in terms of Rapid Prototyping. 
