@@ -1,4 +1,4 @@
-[[images/ControlStructure_ConditionalBranching_marks.svg|thumb|right|300px|<strong>Figure 1 <br>(A)</strong> Shared condition, <strong>(B)</strong> Per lane condition part, <strong>(C)</strong> collapsed condition, <strong>(D)</strong> Default condition, <strong>(E)</strong> Add a new case, <strong>(F)</strong> Output Parameter]]
+<img height="100" alt="Conditional Branching 2" src="https://github.com/user-attachments/assets/435be08d-14a7-42f1-a6ff-608b9e06bb2c" />
 
 ''Conditional Branching'' can be used to [[Modeling|model]] decisions inside of a [[Workflow]]. The Conditional Branching can have several lanes with conditions (cf. fig. 1 (B)) and has at least one default-lane (cf. fig. 1 (D)) without any condition. Depending on the condition ordered from top to bottom, the first matching lane will be executed. The default-lane is always the last lane. Given that the last lane never has any conditions it is guaranteed, that exactly one lane is taken during runtime.
 
