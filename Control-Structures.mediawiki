@@ -8,7 +8,8 @@ This page gives an overview of all control structures, that can be used in the [
 |-
 | [[Conditional Choice]] || Models different processes depending on a boolean condition || <img width="628" alt="Conditional Choice" src="https://github.com/user-attachments/assets/660f0427-ba98-4ea2-beb4-208ca65c07dc" />
 |-
-| [[Conditional Branching]] || Models different processes depending on a complex condition with more than two result types || [[images/ControlStructure_ConditionalBranching.svg|200px|Control Structure - Conditional Branching]]
+| [[Conditional Branching]] || Models different processes depending on a complex condition with more than two result types ||
+<img width="488" alt="Conditional Branching 2" src="https://github.com/user-attachments/assets/cdc059c0-85c4-4275-989f-e49cb1212f25" />
 |}
 
 {| class="wikitable" style="width:100%"
