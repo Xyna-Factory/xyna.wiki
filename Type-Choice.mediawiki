@@ -1,4 +1,4 @@
-[[images/ControlStructure_Choice.svg|thumb|right|<strong>Figure 1</strong>]]
+<img width="785" alt="Type Choice" src="https://github.com/user-attachments/assets/52059e2a-a325-4d6f-9072-556d0fc770b0" />
 The ''Type Choice'' is a [[Control Structures|Control Structure]] that can be used in the [[Xyna Process Modeller]] while [[Modeling|modeling]] a [[Workflow]].
 
 With Type Choices you have the possibility to perform a specific action depending on the presence of a specific [[Data Type]]. For each derived Data Type a different course of action can be taken.
