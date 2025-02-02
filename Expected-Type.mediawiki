@@ -1,4 +1,4 @@
-[[images/ModelingBlock_Await.svg|thumbnail|right|255px|<strong>Figure 1: </strong> Service with an Expected Type as Output Parameter]]
+<img width="248" alt="Await" src="https://github.com/user-attachments/assets/786d40d3-c948-4b2c-8211-51cedb1c6be2" />
 
 In [[Xyna Process Modeller]] you [[Modeling|model]] [[Service|Services]] with [[Input Parameter|Input Parameters]] and [[Output Parameter|Output Parameters]] of a specific [[Data Type]]. The instances during runtime could be of another Data Type, an inheriting one, though. So if you know already during modeling time which concrete Data Type you act with, you can specialize Input and Output Parameters of Services to facilitate modeling. The specialized type of a Parameter is called its ''Expected Type''.
 
