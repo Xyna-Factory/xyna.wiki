@@ -67,7 +67,7 @@ Now it's time to perform the business logic to process the input data which the 
 ### Send response
 Since the response also needs to be sent as a JSON object, we need another Coded Service named `Write JSON with Options` or `Write JSON List with Options`. Use latter if you have a list of items to be sent as JSON response.
 
-<img width="759" alt="dispatcher invoke" src="https://github.com/Xyna-Factory/xyna/assets/107180330/a0744f05-12c0-4858-9400-70392e460472">
+<img width="1920" alt="Writer JSON with Options" src="https://github.com/user-attachments/assets/9242d282-b8b2-4c30-864c-9b25af69f91b" />
 
 ### Link dispatcher Workflow
 Create the [Order Type](https://github.com/Xyna-Factory/xyna/wiki/Order-Type) in the Factory Manager, which maps the incoming requests to the dispatcher Workflow:
