@@ -75,4 +75,4 @@ Create the [Order Type](https://github.com/Xyna-Factory/xyna/wiki/Order-Type) in
 * **Name of the Order Type**: `xact.http.ProcessHTTPRequest.port=4220` *(port value must be the value used for the Trigger Instance)*
 * **Execution Destination**: Full qualified name of the dispatcher Workflow *(the one created above)*
 
-<img width="1280" alt="Order Type" src="https://github.com/user-attachments/assets/8363416d-884d-4e8e-bc3f-ed91d3df45e6" />
+<img width="1920" alt="Order Type" src="https://github.com/user-attachments/assets/86d55a1d-3938-4966-9963-c5f67ed3d0a8" />
