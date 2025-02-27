@@ -9,6 +9,7 @@ You have die folollowing 3 files
 
 == Export key, certificate and ca-certificate into a PKCS12 bundle ==
 
+The following parameters must be set:
 * SSL_CERTIFICATE_KEY_FILE: SSL certificate key file (Fileformat: .key)
 * SSL_CERTIFICATE_FILE: SSL certificate file (Fileformat: .crt)
 * SSL_CA_CERTIFICATE_FILE: SSL ca certificate file (Fileformat: .crt)
@@ -20,6 +21,7 @@ You have die folollowing 3 files
 
 == Import the PKCS12 Bundle file into a java keystore ==
 
+The following parameters must be set:
 * PKCS12_BUNDLE_FILE: Filename of the PKCS12 bundle (Fileformat: .p12)
 * PKCS12_BUNDLE_PASSWORD: Password of the PKCS12 bundle
 * KEYSTORE_PASSSWORD: Password of the created keystore
@@ -29,6 +31,8 @@ You have die folollowing 3 files
   keytool -v -list -keystore ${KEYSTORE_FILE} -storepass ${KEYSTORE_PASSSWORD}
 
 == Import kava keystore into xyna-factory ==
+
+The following parameters must be set
 * KEYSTORE_PASSSWORD: Password of the keystore
 * KEYSTORE_FILE: Filename of the keystore (Fileformat: .jks)
 * KEYSTORE_NAME:  Name of the imported keystore
@@ -38,6 +42,8 @@ You have die folollowing 3 files
 
 
 = GuiHttp Application: Switch from http to https =
+
+The following parameters must be set
 * GUI_HTTP_APP_VERSION: Version of the application GuiHttp (./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore
 * PORT: Parameter Port of the https trigger.
@@ -54,6 +60,8 @@ You have die folollowing 3 files
 = Apache (OS Ubuntu) =
 
 == Rewrite-Rules ==
+
+The following parameters must be set
 * PORT: Listing Port of the https trigger.
 
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
