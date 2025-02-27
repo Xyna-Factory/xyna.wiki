@@ -53,9 +53,8 @@ You have die folollowing 3 files
 
 = Apache (OS Ubuntu) =
 
-
 == Rewrite-Rules ==
-* PORT: Parameter Port of the https trigger.
+* PORT: Listing Port of the https trigger.
 
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
 
@@ -72,4 +71,3 @@ Restart httpd
   # ssh user root
   systemctl restart httpd
   systemctl status httpd
-
