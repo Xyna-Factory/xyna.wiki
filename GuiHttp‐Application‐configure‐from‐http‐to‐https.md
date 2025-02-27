@@ -1,4 +1,4 @@
-= Create and Import keystore into xyna-factory =
+=Create and Import keystore into xyna-factory=
 
 == Requirement ==
 
