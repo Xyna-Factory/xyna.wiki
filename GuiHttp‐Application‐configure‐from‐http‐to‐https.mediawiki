@@ -44,7 +44,7 @@ The following parameters must be set:
 * XYNA_SERVER_DIR: server directory of the xyna-factory
 * KEYSTORE_PASSSWORD: Password of the keystore
 * KEYSTORE_FILE: Filename of the keystore (Fileformat: .jks)
-* KEYSTORE_NAME:  Name of the imported keystore
+* KEYSTORE_NAME:  Name of the keystore in the factory
 
 The following command import the java keystore into xyna-factory:
 
