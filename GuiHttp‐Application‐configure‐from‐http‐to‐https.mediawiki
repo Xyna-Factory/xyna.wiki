@@ -116,7 +116,7 @@ The following command show the usage of the script:
   # ssh user xyna
   cd XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
   ./guihttp_app_switch_http_to_https.sh -h
-Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
+  Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
 
 The following command shows a dry run of the script:
 
