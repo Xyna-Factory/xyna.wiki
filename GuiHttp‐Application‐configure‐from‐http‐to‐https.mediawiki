@@ -50,6 +50,9 @@ The following command import the java keystore into xyna-factory:
 
   cd ${XYNA_SERVER_DIR}
   ./xynafactory.sh importkeystore -file ${KEYSTORE_FILE} -keystoretype java.security -name ${KEYSTORE_NAME} -importParameters passphrase=${KEYSTORE_PASSSWORD}
+
+The following command list the names of the available keystores into xyna-factory:
+
   ./xynafactory.sh listkeystores
 
 = GuiHttp Application: Switch from http to https =
