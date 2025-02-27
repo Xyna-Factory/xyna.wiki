@@ -58,12 +58,18 @@ You have die folollowing 3 files
 * PORT: Parameter Port of the https trigger.
 
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
+
 /etc/apache2/sites-available/default-ssl.conf
 
   SSLProxyVerify none
   SSLProxyCheckPeerCN off
-
   RewriteRule   "^modeller-api/(.*)$" "https://localhost:${PORT}/$1"  [P]
 
+====httpd-Service====
 
+Restart httpd
+
+  # ssh user root
+  systemctl restart httpd
+  systemctl status httpd
 
