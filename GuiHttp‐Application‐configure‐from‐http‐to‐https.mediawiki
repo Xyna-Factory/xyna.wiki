@@ -17,9 +17,9 @@ The following parameters must be set:
 * SSL_CERTIFICATE_KEY_FILE: SSL certificate key file (Fileformat: .key)
 * SSL_CERTIFICATE_FILE: SSL certificate file (Fileformat: .crt)
 * SSL_CA_CERTIFICATE_FILE: SSL ca certificate file (Fileformat: .crt)
-* PKCS12_BUNDLE_NAME: Name of the PKCS12 bundle
-* PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle (Fileformat: .p12)
-* PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle
+* PKCS12_BUNDLE_NAME: Name of the PKCS12 bundle, which have do be defined by yourself.(For example: mypkcs12bundle)
+* PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle, which have do be defined by yourself. (Fileformat: .p12)
+* PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle, which have do be defined by yourself
 
 The following command creates a PKCS12 bundle file:
 
