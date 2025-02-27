@@ -17,6 +17,8 @@ The following parameters must be set:
 * PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle (Fileformat: .p12)
 * PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle
 
+The following command creates a PKCS12 bundle file:
+
   openssl pkcs12 -export -in ${SSL_CERTIFICATE_FILE} -inkey ${SSL_CERTIFICATE_KEY_FILE} -chain -CAfile ${SSL_CA_CERTIFICATE_FILE} -name ${PKCS12_BUNDLE_NAME} -out ${PKCS12_BUNDLE_FILE} -password pass:${PKCS12_BUNDLE_PASSWORD}
 
 == Import the PKCS12 Bundle file into a java keystore ==
@@ -27,19 +29,22 @@ The following parameters must be set:
 * KEYSTORE_PASSSWORD: Password of the created keystore
 * KEYSTORE_FILE: Filename of the created keystore (Fileformat: .jks)
 
+The following command creates a java keystore file from a PKCS12 bundle file:
+
   keytool -importkeystore -deststorepass ${KEYSTORE_PASSSWORD} -destkeystore ${KEYSTORE_FILE} -srcstorepass ${PKCS12_BUNDLE_PASSWORD} -srckeystore ${PKCS12_BUNDLE_FILE} -srcstoretype PKCS12 -noprompt
   keytool -v -list -keystore ${KEYSTORE_FILE} -storepass ${KEYSTORE_PASSSWORD}
 
-== Import kava keystore into xyna-factory ==
+== Import java keystore into xyna-factory ==
 
-The following parameters must be set
+The following parameters must be set:
 * KEYSTORE_PASSSWORD: Password of the keystore
 * KEYSTORE_FILE: Filename of the keystore (Fileformat: .jks)
 * KEYSTORE_NAME:  Name of the imported keystore
 
+The following command import the java keystore into xyna-factory:
+
   ./xynafactory.sh importkeystore -file ${KEYSTORE_FILE} -keystoretype java.security -name ${KEYSTORE_NAME} -importParameters passphrase=${KEYSTORE_PASSSWORD}
   ./xynafactory.sh listkeystores
-
 
 = GuiHttp Application: Switch from http to https =
 
@@ -48,11 +53,13 @@ There are two possible options here:
 * Option 2: using the script: guihttp_app_switch_http_to_https.sh
 
 == Option 1: Manual steps == 
-The following parameters must be set
+The following parameters must be set:
 * GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore
 * PORT: Parameter Port of the https trigger. (for example: "4245")
 * SSL: Parameter ssl of the https trigger. (for example: "TLSv1.3")
+
+The following commands switch from http to https:
 
   ./xynafactory.sh stopapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
   ./xynafactory.sh deploytrigger -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -triggerName Http -triggerInstanceName Https -startParameters port=${PORT} https=KEY_MGMT clientauth=none keystorename=${KEYSTORENAME} ssl=${SSL}
@@ -68,12 +75,12 @@ The script guihttp_app_switch_http_to_https.sh can be found:
 * Delivery-Item: XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
 * https://github.com/Xyna-Factory/xyna-factory/tree/main/installation/scripts
 
-Usage:
+The following command show the usage of the script:
 
   ./guihttp_app_switch_http_to_https.sh -h
 Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
 
-Example Dry run
+The following command show an example dry run of the script:
 
   ./guihttp_app_switch_http_to_https.sh -d
   # dry run
@@ -90,7 +97,7 @@ Example Dry run
 
 == Rewrite-Rules ==
 
-The following parameters must be set
+The following parameters must be set:
 * PORT: Listing Port of the https trigger.
 
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
