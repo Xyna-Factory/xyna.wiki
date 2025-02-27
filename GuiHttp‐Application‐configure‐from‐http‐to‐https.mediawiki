@@ -6,10 +6,10 @@ the default http trigger instance with https.
 
 == Requirement ==
 
-You have die folollowing 3 files
-* SSL_CERTIFICATE_KEY_FILE: SSL certificate key file (Fileformat: .key)
-* SSL_CERTIFICATE_FILE: SSL certificate file (Fileformat: .crt)
-* SSL_CA_CERTIFICATE_FILE: SSL ca crtificate file (Fileformat .crt)
+You need die following 3 files:
+* SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file (Fileformat: .key)
+* SSL_CERTIFICATE_FILE: Path to SSL certificate file (Fileformat: .crt)
+* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file (Fileformat .crt)
 
 == Export key, certificate and ca-certificate into a PKCS12 bundle ==
 
@@ -88,7 +88,7 @@ The following command show the usage of the script:
   ./guihttp_app_switch_http_to_https.sh -h
 Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
 
-The following command show an example dry run of the script:
+The following command shows a dry run of the script:
 
   cd XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
   ./guihttp_app_switch_http_to_https.sh -d
