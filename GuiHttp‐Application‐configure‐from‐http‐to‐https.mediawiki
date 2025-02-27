@@ -55,8 +55,8 @@ The following command import the java keystore into xyna-factory:
 = GuiHttp Application: Switch from http to https =
 
 There are two possible options here:
-* Option 1: manual steps
-* Option 2: using the script: guihttp_app_switch_http_to_https.sh
+* Option 1: Manual steps
+* Option 2: Script: guihttp_app_switch_http_to_https.sh
 
 == Option 1: Manual steps == 
 The following parameters must be set:
