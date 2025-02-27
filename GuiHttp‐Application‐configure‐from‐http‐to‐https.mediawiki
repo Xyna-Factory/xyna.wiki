@@ -60,7 +60,6 @@ You have die folollowing 3 files
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
 /etc/apache2/sites-available/default-ssl.conf
 
-
   SSLProxyVerify none
   SSLProxyCheckPeerCN off
 
