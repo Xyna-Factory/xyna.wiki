@@ -101,8 +101,8 @@ The following commands switch from http to https:
 == Option 2: Script guihttp_app_switch_http_to_https.sh ==
 
 The script guihttp_app_switch_http_to_https.sh can be found:
-* Delivery-Item: XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
-* https://github.com/Xyna-Factory/xyna-factory/tree/main/installation/scripts
+* In the deliver-Item: XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
+* Online at https://github.com/Xyna-Factory/xyna-factory/tree/main/installation/scripts
 
 The following command show the usage of the script:
 
