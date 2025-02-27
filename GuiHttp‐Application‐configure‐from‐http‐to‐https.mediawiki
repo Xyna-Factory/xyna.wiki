@@ -44,10 +44,10 @@ The following parameters must be set
 = GuiHttp Application: Switch from http to https =
 
 The following parameters must be set
-* GUI_HTTP_APP_VERSION: Version of the application GuiHttp (./xynafactory.sh listapplications -applicationName GuiHttp)
+* GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore
-* PORT: Parameter Port of the https trigger.
-* SSL: Parameter ssl of the https trigger.
+* PORT: Parameter Port of the https trigger. (for example: "4245")
+* SSL: Parameter ssl of the https trigger. (for example: "TLSv1.3")
 
   ./xynafactory.sh stopapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
   ./xynafactory.sh deploytrigger -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -triggerName Http -triggerInstanceName Https -startParameters port=${PORT} https=KEY_MGMT clientauth=none keystorename=${KEYSTORENAME} ssl=${SSL}
