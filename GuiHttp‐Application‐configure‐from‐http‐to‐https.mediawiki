@@ -37,12 +37,14 @@ The following command creates a java keystore file from a PKCS12 bundle file:
 == Import java keystore into xyna-factory ==
 
 The following parameters must be set:
+* XYNA_SERVER_DIR: server directory of the xyna-factory
 * KEYSTORE_PASSSWORD: Password of the keystore
 * KEYSTORE_FILE: Filename of the keystore (Fileformat: .jks)
 * KEYSTORE_NAME:  Name of the imported keystore
 
 The following command import the java keystore into xyna-factory:
 
+  cd ${XYNA_SERVER_DIR}
   ./xynafactory.sh importkeystore -file ${KEYSTORE_FILE} -keystoretype java.security -name ${KEYSTORE_NAME} -importParameters passphrase=${KEYSTORE_PASSSWORD}
   ./xynafactory.sh listkeystores
 
@@ -54,6 +56,7 @@ There are two possible options here:
 
 == Option 1: Manual steps == 
 The following parameters must be set:
+* XYNA_SERVER_DIR: server directory of the xyna-factory
 * GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore
 * PORT: Parameter Port of the https trigger. (for example: "4245")
@@ -61,6 +64,7 @@ The following parameters must be set:
 
 The following commands switch from http to https:
 
+  cd ${XYNA_SERVER_DIR}
   ./xynafactory.sh stopapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
   ./xynafactory.sh deploytrigger -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -triggerName Http -triggerInstanceName Https -startParameters port=${PORT} https=KEY_MGMT clientauth=none keystorename=${KEYSTORENAME} ssl=${SSL}
   ./xynafactory.sh undeployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterInstanceName H5XdevFilterinstance
@@ -96,10 +100,12 @@ The following command show an example dry run of the script:
 == Fallback to http ==
 
 The following parameters must be set:
+* XYNA_SERVER_DIR: server directory of the xyna-factory
 * GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 
 The following commands fallback to http:
 
+  cd ${XYNA_SERVER_DIR}
   ./xynafactory.sh stopapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
   ./xynafactory.sh removeapplication -applicationName GuiHttp -versionName  ${GUI_HTTP_APP_VERSION}
   ./install_black_edition.sh -x GuiHttp
