@@ -69,12 +69,33 @@ The following parameters must be set:
 The following commands switch from http to https:
 
   cd ${XYNA_SERVER_DIR}
+
+=== Step 1: Stop the GuiHttp application ===
+
   ./xynafactory.sh stopapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
+
+=== Step 2: Deploy a new https trigger instance ===
+
   ./xynafactory.sh deploytrigger -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -triggerName Http -triggerInstanceName Https -startParameters port=${PORT} https=KEY_MGMT clientauth=none keystorename=${KEYSTORENAME} ssl=${SSL}
+
+=== Step 3: Remove the old filter instance H5XdevFilterinstance connected to the http trigger ===
+
   ./xynafactory.sh undeployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterInstanceName H5XdevFilterinstance
+
+=== Step 4: Remove the old filter instance HttpIni connected to the http trigger ===
+
   ./xynafactory.sh undeployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterInstanceName HttpIni
-  ./xynafactory.sh deployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
+
+=== Step 5: Deploy new filter instance HttpIni connected to the https trigger ===
+ 
+ ./xynafactory.sh deployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
+
+=== Step 6: Deploy new filter instance H5XdevFilterinstance connected to the https trigger ===
+
   ./xynafactory.sh deployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterName H5XdevFilter -filterInstanceName H5XdevFilterinstance -triggerInstanceName Https
+
+=== Step 7: Start the GuiHttp application ===
+
   ./xynafactory.sh startapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
 
 == Option 2: Script guihttp_app_switch_http_to_https.sh ==
