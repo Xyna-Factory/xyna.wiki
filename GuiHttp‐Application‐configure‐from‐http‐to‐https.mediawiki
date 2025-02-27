@@ -67,7 +67,7 @@ There are two possible options here:
 == Option 1: Manual steps == 
 The following parameters must be set:
 * XYNA_SERVER_DIR: Path to server directory of the xyna-factory. (for example: "/opt/xyna/xyna_001/server")
-* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
+* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (determine this version with the command: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore in the xyna-factory, which will be used für htts. (For example: "mysslkeystore")
 * PORT: Parameter Port of the https trigger, which have do be defined by yourself. (for example: "4245")
 * SSL: Parameter ssl of the https trigger, which have do be defined by yourself. (for example: "TLSv1.3")
@@ -137,7 +137,7 @@ The following command shows a dry run of the script:
 
 The following parameters must be set:
 * XYNA_SERVER_DIR: Path to server directory of the xyna-factory. (for example: "/opt/xyna/xyna_001/server")
-* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
+* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (determine this version with the command: ./xynafactory.sh listapplications -applicationName GuiHttp)
 
 The following commands fallback to http:
 
