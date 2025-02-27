@@ -43,6 +43,11 @@ The following parameters must be set
 
 = GuiHttp Application: Switch from http to https =
 
+There are two possible options here:
+* Option 1: manual steps
+* Option 2: using the script: guihttp_app_switch_http_to_https.sh
+
+== Option 1: Manual steps == 
 The following parameters must be set
 * GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore
@@ -56,6 +61,30 @@ The following parameters must be set
   ./xynafactory.sh deployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
   ./xynafactory.sh deployfilter -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION} -filterName H5XdevFilter -filterInstanceName H5XdevFilterinstance -triggerInstanceName Https
   ./xynafactory.sh startapplication -applicationName GuiHttp -versionName ${GUI_HTTP_APP_VERSION}
+
+== Option 2: Script guihttp_app_switch_http_to_https.sh ==
+
+The script guihttp_app_switch_http_to_https.sh can be found:
+* Delivery-Item: XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
+* https://github.com/Xyna-Factory/xyna-factory/tree/main/installation/scripts
+
+Usage:
+
+  /guihttp_app_switch_http_to_https.sh -h
+Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
+
+Example Dry run
+
+  ./guihttp_app_switch_http_to_https.sh -d
+  # dry run
+  # Configuration: (INSTANCE=001, KEYSTORENAME=sslkeystore, GUI_HTTP_APP_VERSION=1.3.12, PORT=4245, SSL=TLSv1.3)
+  /opt/xyna/xyna_001/server/xynafactory.sh stopapplication -applicationName GuiHttp -versionName 1.3.12
+  /opt/xyna/xyna_001/server/xynafactory.sh deploytrigger -applicationName GuiHttp -versionName 1.3.12 -triggerName Http -triggerInstanceName Https -startParameters port=4245 https=KEY_MGMT clientauth=none keystorename=sslkeystore ssl=TLSv1.3
+  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.12 -filterInstanceName H5XdevFilterinstance
+  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.12 -filterInstanceName HttpIni
+  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.12 -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
+  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.12 -filterName H5XdevFilter -filterInstanceName H5XdevFilterinstance -triggerInstanceName Https
+  /opt/xyna/xyna_001/server/xynafactory.sh startapplication -applicationName GuiHttp -versionName 1.3.12
 
 = Apache (OS Ubuntu) =
 
