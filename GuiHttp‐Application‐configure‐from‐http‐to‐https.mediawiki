@@ -7,19 +7,19 @@ the default http trigger instance with https.
 == Requirement ==
 
 You need die following 3 files:
-* SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file (Fileformat: .key)
-* SSL_CERTIFICATE_FILE: Path to SSL certificate file (Fileformat: .crt)
-* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file (Fileformat .crt)
+* SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file. (file format: .key)
+* SSL_CERTIFICATE_FILE: Path to SSL certificate file. (file format: .crt)
+* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file. (file format.crt)
 
 == Export key, certificate and ca-certificate into a PKCS12 bundle ==
 
 The following parameters must be set:
-* SSL_CERTIFICATE_KEY_FILE: SSL certificate key file (Fileformat: .key)
-* SSL_CERTIFICATE_FILE: SSL certificate file (Fileformat: .crt)
-* SSL_CA_CERTIFICATE_FILE: SSL ca certificate file (Fileformat: .crt)
-* PKCS12_BUNDLE_NAME: Name of the PKCS12 bundle, which have do be defined by yourself.(For example: "mypkcs12bundle")
-* PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle, which have do be defined by yourself. (Fileformat: .p12, for example: "mypkcs12bundle.p12")
-* PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle, which have do be defined by yourself. (For example: "mypass123")
+* SSL_CERTIFICATE_KEY_FILE: SSL certificate key file. (file format: .key)
+* SSL_CERTIFICATE_FILE: SSL certificate file. (file format: .crt)
+* SSL_CA_CERTIFICATE_FILE: SSL ca certificate file. (file format: .crt)
+* PKCS12_BUNDLE_NAME: Name of the PKCS12 bundle, which have do be defined by yourself. (for example: "mypkcs12bundle")
+* PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle, which have do be defined by yourself. (file format: .p12, for example: "mypkcs12bundle.p12")
+* PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle, which have do be defined by yourself. for example: "mypass123")
 
 The following command creates a PKCS12 bundle file:
 
@@ -28,10 +28,10 @@ The following command creates a PKCS12 bundle file:
 == Import the PKCS12 Bundle file into a java keystore ==
 
 The following parameters must be set:
-* PKCS12_BUNDLE_FILE: Filename of the PKCS12 bundle (Fileformat: .p12)
-* PKCS12_BUNDLE_PASSWORD: Password of the PKCS12 bundle
-* KEYSTORE_PASSSWORD: Password of the created keystore, which have do be defined by yourself. (For example: "mypass123")
-* KEYSTORE_FILE: Filename of the created keystore, which have do be defined by yourself. (Fileformat: .jks, for example: "mypkeystore.jks)
+* PKCS12_BUNDLE_FILE: Filename of the PKCS12 bundle. (file format: .p12)
+* PKCS12_BUNDLE_PASSWORD: Password of the PKCS12 bundle.
+* KEYSTORE_PASSSWORD: Password of the created keystore, which have do be defined by yourself. (for example: "mypass123")
+* KEYSTORE_FILE: Filename of the created keystore, which have do be defined by yourself. (file format: .jks, for example: "mypkeystore.jks)
 
 The following command creates a java keystore file from a PKCS12 bundle file:
 
@@ -41,9 +41,9 @@ The following command creates a java keystore file from a PKCS12 bundle file:
 == Import java keystore into xyna-factory ==
 
 The following parameters must be set:
-* XYNA_SERVER_DIR: server directory of the xyna-factory (for example: "/opt/xyna/xyna_001/server")
-* KEYSTORE_PASSSWORD: Password of the keystore
-* KEYSTORE_FILE: Filename of the keystore (Fileformat: .jks)
+* XYNA_SERVER_DIR: server directory of the xyna-factory. (for example: "/opt/xyna/xyna_001/server")
+* KEYSTORE_PASSSWORD: Password of the keystore.
+* KEYSTORE_FILE: Filename of the keystore (file format: .jks)
 * KEYSTORE_NAME:  Name of the keystore in the factory, which have do be defined by yourself. (For example: "mysslkeystore")
 
 The following command import the java keystore into xyna-factory:
@@ -65,7 +65,7 @@ There are two possible options here:
 == Option 1: Manual steps == 
 The following parameters must be set:
 * XYNA_SERVER_DIR: server directory of the xyna-factory
-* GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
+* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 * KEYSTORE_NAME: Name of the keystore in the xyna-factory, which will be used für htts. (
 * PORT: Parameter Port of the https trigger, which have do be defined by yourself. (for example: "4245")
 * SSL: Parameter ssl of the https trigger, which have do be defined by yourself. (for example: "TLSv1.3")
@@ -134,8 +134,8 @@ The following command shows a dry run of the script:
 == Fallback to http ==
 
 The following parameters must be set:
-* XYNA_SERVER_DIR: server directory of the xyna-factory
-* GUI_HTTP_APP_VERSION: Version of the application GuiHttp (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
+* XYNA_SERVER_DIR: server directory of the xyna-factory.
+* GUI_HTTP_APP_VERSION: Version of the application GuiHttp. (for example: ./xynafactory.sh listapplications -applicationName GuiHttp)
 
 The following commands fallback to http:
 
@@ -151,7 +151,7 @@ The following commands fallback to http:
 == Rewrite-Rules ==
 
 The following parameters must be set:
-* PORT: Listing Port of the https trigger.
+* PORT: Listing Port of the https trigger. (for example: 4245)
 
 Update /etc/apache2/sites-available/default-ssl.conf with the following content:
 
