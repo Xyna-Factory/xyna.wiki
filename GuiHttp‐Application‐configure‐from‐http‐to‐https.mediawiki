@@ -1,3 +1,7 @@
+The GuiHttp application deploys a http Trigger. To improve security you can change the 
+trigger configuration to https. This guide walks you through the steps necessary to replace
+the default http trigger instance with https.
+
 =Create and Import keystore into xyna-factory=
 
 == Requirement ==
