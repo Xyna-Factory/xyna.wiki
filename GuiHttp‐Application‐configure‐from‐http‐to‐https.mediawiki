@@ -70,7 +70,7 @@ The script guihttp_app_switch_http_to_https.sh can be found:
 
 Usage:
 
-  /guihttp_app_switch_http_to_https.sh -h
+  ./guihttp_app_switch_http_to_https.sh -h
 Usage: ./guihttp_app_switch_http_to_https.sh -d (Dry run) -i <INSTANCE> (Default: 001) -k <KEYSTORENAME> (Default: Select keystore with xynafactory.sh listkeystores) -p <PORT> (Default: 4245) -s <SSL> (Default: TLSv1.3)
 
 Example Dry run
