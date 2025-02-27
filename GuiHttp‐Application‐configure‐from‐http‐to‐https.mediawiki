@@ -62,6 +62,8 @@ There are two possible options here:
 * Option 1: Manual steps
 * Option 2: Script: guihttp_app_switch_http_to_https.sh
 
+'''Attention: The steps in option 1 or 2 must be carried out again after importing a new version of the application GuiHttp'''
+
 == Option 1: Manual steps == 
 The following parameters must be set:
 * XYNA_SERVER_DIR: server directory of the xyna-factory. (for example: "/opt/xyna/xyna_001/server")
