@@ -9,7 +9,7 @@ the default http trigger instance with https.
 You need die following 3 files:
 * SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file. (file format: .key)
 * SSL_CERTIFICATE_FILE: Path to SSL certificate file. (file format: .crt)
-* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file. (file format.crt)
+* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file. (file format .crt)
 
 == Export key, certificate and ca-certificate into a PKCS12 bundle ==
 
