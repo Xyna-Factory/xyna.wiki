@@ -120,6 +120,8 @@ The script performs the following steps:
 * Step 6: Deploy new filter instance H5XdevFilterinstance connected to the https trigger
 * Step 7: Start the GuiHttp application
 
+=== Usage ===
+
 The following command show the usage of the script:
 
   # ssh user xyna
@@ -138,6 +140,8 @@ The following command show the usage of the script:
                Default value: 4245
    -s <SSL> : Parameter ssl of the https trigger
               Default value: TLSv1.3
+
+=== Dry run ===
 
 The following command shows a dry run of the script:
 
