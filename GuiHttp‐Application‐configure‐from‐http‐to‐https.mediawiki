@@ -132,7 +132,7 @@ The following command shows a dry run of the script:
   # ssh user xyna
   cd XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
   ./guihttp_app_switch_http_to_https.sh -d
-  # dry run
+  # Dry run
   # Configuration: (INSTANCE=001, KEYSTORENAME=sslkeystore, GUI_HTTP_APP_VERSION=1.3.13, PORT=4245, SSL=TLSv1.3)
   # Step 1: Stop the GuiHttp application
   /opt/xyna/xyna_001/server/xynafactory.sh stopapplication -applicationName GuiHttp -versionName 1.3.13
