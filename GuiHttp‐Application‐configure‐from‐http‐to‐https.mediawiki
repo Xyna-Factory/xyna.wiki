@@ -139,7 +139,7 @@ The following command show the usage of the script:
    -v GUIHTTP_APP_VERSION : Version of the GuiHttp Application
                             Default value: the version is determined with the command: 'xynafactory.sh listapplications -applicationName GuiHttp'
    -k KEYSTORENAME : Name of the keystore in the xyna-factoy
-                     Default value: the keystore namedetermined with the command: 'xynafactory.sh listkeystores'
+                     Default value: the keystore name is determined with the command: 'xynafactory.sh listkeystores'
    -p PORT : Parameter Port of the https trigger
              Default value: 4245
    -s SSL : Parameter ssl of the https trigger
