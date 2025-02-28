@@ -130,16 +130,16 @@ The following command show the usage of the script:
   Usage: ./guihttp_app_switch_http_to_https.sh
    -h : print this help
    -d : Dry run, whih print the commands to be executed
-   -i <INSTANCE> : Instance of the xyna-factory
-                   Default value: 001
-   -v <GUIHTTP_APP_VERSION> : Version of the GuiHttp Application
-                              Default value: the version is determined with the command: 'xynafactory.sh listapplications -applicationName GuiHttp'
-   -k <KEYSTORENAME> : Name of the keystore in the xyna-factoy
-                       Default value: the keystore namedetermined with the command: 'xynafactory.sh listkeystores'
-   -p <PORT> : Parameter Port of the https trigger
-               Default value: 4245
-   -s <SSL> : Parameter ssl of the https trigger
-              Default value: TLSv1.3
+   -i INSTANCE : Instance of the xyna-factory
+                 Default value: 001
+   -v GUIHTTP_APP_VERSION : Version of the GuiHttp Application
+                            Default value: the version is determined with the command: 'xynafactory.sh listapplications -applicationName GuiHttp'
+   -k KEYSTORENAME : Name of the keystore in the xyna-factoy
+                     Default value: the keystore namedetermined with the command: 'xynafactory.sh listkeystores'
+   -p PORT : Parameter Port of the https trigger
+             Default value: 4245
+   -s SSL : Parameter ssl of the https trigger
+          Default value: TLSv1.3
 
 === Dry run ===
 
