@@ -111,6 +111,15 @@ The script guihttp_app_switch_http_to_https.sh can be found:
 * In the deliver-Item: XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
 * Online at https://github.com/Xyna-Factory/xyna-factory/tree/main/installation/scripts
 
+The script performs the following steps:
+* Step 1: Stop the GuiHttp application
+* Step 2: Deploy a new https trigger instance
+* Step 3: Remove the old filter instance H5XdevFilterinstance connected to the http trigger
+* Step 4: Remove the old filter instance HttpIni connected to the http trigger
+* Step 5: Deploy new filter instance HttpIni connected to the https trigger
+* Step 6: Deploy new filter instance H5XdevFilterinstance connected to the https trigger
+* Step 7: Start the GuiHttp application
+
 The following command show the usage of the script:
 
   # ssh user xyna
