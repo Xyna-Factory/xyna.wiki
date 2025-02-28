@@ -38,7 +38,7 @@ The following command creates a java keystore file from a PKCS12 bundle file:
   keytool -importkeystore -deststorepass ${KEYSTORE_PASSSWORD} -destkeystore ${KEYSTORE_FILE} -srcstorepass ${PKCS12_BUNDLE_PASSWORD} -srckeystore ${PKCS12_BUNDLE_FILE} -srcstoretype PKCS12 -noprompt
   keytool -v -list -keystore ${KEYSTORE_FILE} -storepass ${KEYSTORE_PASSSWORD}
 
-Note: The PKCS12 bundle file is no longer needed and can be removed.
+NOTE: The PKCS12 bundle file is no longer needed and can be removed.
 
 == Import java keystore into xyna-factory ==
 
@@ -58,7 +58,7 @@ The following command list the names of the available keystores in the xyna-fact
 
   ./xynafactory.sh listkeystores
 
-'''Importend: The keystore file is still needed and must not be removed !!!'''
+'''IMPORTANT: The keystore file is still needed and must not be removed !!!'''
 
 = GuiHttp Application: Switch from http to https =
 
@@ -66,7 +66,7 @@ There are two possible options here:
 * Option 1: Manual steps
 * Option 2: Script: guihttp_app_switch_http_to_https.sh
 
-'''Importend: The steps in option 1 or 2 must be carried out again after importing a new version of the application GuiHttp !!!'''
+'''IMPORTANT: The steps in option 1 or 2 must be carried out again after importing a new version of the application GuiHttp !!!'''
 
 == Option 1: Manual steps == 
 The following parameters must be set:
