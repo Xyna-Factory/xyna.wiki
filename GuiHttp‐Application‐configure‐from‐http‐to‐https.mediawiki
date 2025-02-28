@@ -124,14 +124,21 @@ The following command shows a dry run of the script:
   cd XynaFactory_<VERSION>_<TIMESTAMP>_bundle/XynaFactory_<VERSION>_<TIMESTAMP>/scripts
   ./guihttp_app_switch_http_to_https.sh -d
   # dry run
-  # Configuration: (INSTANCE=001, KEYSTORENAME=sslkeystore, GUI_HTTP_APP_VERSION=1.3.12, PORT=4245, SSL=TLSv1.3)
-  /opt/xyna/xyna_001/server/xynafactory.sh stopapplication -applicationName GuiHttp -versionName 1.3.12
-  /opt/xyna/xyna_001/server/xynafactory.sh deploytrigger -applicationName GuiHttp -versionName 1.3.12 -triggerName Http -triggerInstanceName Https -startParameters port=4245 https=KEY_MGMT clientauth=none keystorename=sslkeystore ssl=TLSv1.3
-  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.12 -filterInstanceName H5XdevFilterinstance
-  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.12 -filterInstanceName HttpIni
-  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.12 -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
-  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.12 -filterName H5XdevFilter -filterInstanceName H5XdevFilterinstance -triggerInstanceName Https
-  /opt/xyna/xyna_001/server/xynafactory.sh startapplication -applicationName GuiHttp -versionName 1.3.12
+  # Configuration: (INSTANCE=001, KEYSTORENAME=sslkeystore, GUI_HTTP_APP_VERSION=1.3.13, PORT=4245, SSL=TLSv1.3)
+  # Step 1: Stop the GuiHttp application
+  /opt/xyna/xyna_001/server/xynafactory.sh stopapplication -applicationName GuiHttp -versionName 1.3.13
+  # Step 2: Deploy a new https trigger instance
+  /opt/xyna/xyna_001/server/xynafactory.sh deploytrigger -applicationName GuiHttp -versionName 1.3.13 -triggerName Http -triggerInstanceName Https -startParameters port=4245 https=KEY_MGMT clientauth=none keystorename=sslkeystore ssl=TLSv1.3
+  # Step 3: Remove the old filter instance H5XdevFilterinstance connected to the http trigger
+  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.13 -filterInstanceName H5XdevFilterinstance
+  # Step 4: Remove the old filter instance HttpIni connected to the http trigger
+  /opt/xyna/xyna_001/server/xynafactory.sh undeployfilter -applicationName GuiHttp -versionName 1.3.13 -filterInstanceName HttpIni
+  # Step 5: Deploy new filter instance HttpIni connected to the https trigger
+  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.13 -filterName GUIHTTP -filterInstanceName HttpIni -triggerInstanceName Https
+  # Step 6: Deploy new filter instance H5XdevFilterinstance connected to the https trigger
+  /opt/xyna/xyna_001/server/xynafactory.sh deployfilter -applicationName GuiHttp -versionName 1.3.13 -filterName H5XdevFilter -filterInstanceName H5XdevFilterinstance -triggerInstanceName Https
+  # Step 7: Start the GuiHttp application
+  /opt/xyna/xyna_001/server/xynafactory.sh startapplication -applicationName GuiHttp -versionName 1.3.13
 
 == Fallback to http ==
 
