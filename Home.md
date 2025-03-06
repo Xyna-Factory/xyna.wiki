@@ -68,7 +68,7 @@ To build the Factory itself or to build the Xyna Modeller, use the Ant scripts f
 
 ### SCREENSHOTS
 
-<img width="1920" alt="Process Modeller" src="https://github.com/user-attachments/assets/1b5cbbd7-b023-451b-aedb-16acc5fd614a" />
-<img width="1920" alt="Process Monitor" src="https://github.com/user-attachments/assets/61a93593-f49f-478c-81fc-8f05ccf3f867" />
-<img width="1920" alt="Workflow Tester" src="https://github.com/user-attachments/assets/8160854f-3be1-4b3c-9f35-ada124e30836" />
-<img width="1920" alt="Xyna Propertys" src="https://github.com/user-attachments/assets/6de0a7dc-d7e7-4d3f-97ec-6bd9742b878f" />
+<img width="1920" alt="Process Modeller - Workflow" src="https://github.com/user-attachments/assets/a6335db4-10d3-4d30-a5bb-bf98de9a0d89" />
+<img width="1920" alt="Process Modeller - Data Type" src="https://github.com/user-attachments/assets/453ae627-736c-471a-9c64-f9f7a484e0b2" />
+<img width="1920" alt="Process Monitor - Audit" src="https://github.com/user-attachments/assets/35f83f0b-7687-499a-b1c2-22d50864d06a" />
+<img width="1920" alt="Process Modeller - Workflow Tester" src="https://github.com/user-attachments/assets/fa1f99f6-1f72-4263-a7dc-3c9bb9f3129f" />
