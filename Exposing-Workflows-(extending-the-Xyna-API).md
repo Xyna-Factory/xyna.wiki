@@ -67,7 +67,6 @@ Now it's time to perform the business logic to process the input data which the 
 ### Send response
 Since the response also needs to be sent as a JSON object, we need another Coded Service named `Write JSON with Options` or `Write JSON List with Options`. Use latter if you have a list of items to be sent as JSON response.
 
-<img width="1920" alt="Writer JSON with Options" src="https://github.com/user-attachments/assets/9242d282-b8b2-4c30-864c-9b25af69f91b" />
 <img width="1920" alt="Write JSON with Options" src="https://github.com/user-attachments/assets/68c23bab-84a7-4c7d-ae2f-c80bcacda15d" />
 
 ### Link dispatcher Workflow
