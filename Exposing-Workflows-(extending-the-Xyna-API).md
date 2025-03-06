@@ -57,7 +57,6 @@ Once the Type Choice has been set the `HTTP Method`, it will create all the supp
 ### Convert the input into a Xyna Data Type
 The Document input parameter contains the request as (JSON) text. Since we want to work with that data inside this Workflow, it has to be converted into Xyna Data Types. So in order to do that we need to add the [Coded Service](https://github.com/Xyna-Factory/xyna/wiki/Coded-Service) called `Parse Object From JSON with Options`. Search for it and drag the service in place.
 
-<img width="1920" alt="Dispatcher Type Choice Content" src="https://github.com/user-attachments/assets/e3c58648-e112-49a1-8770-efcae722c873" />
 <img width="1920" alt="1 - Parse Object From JSON (new)" src="https://github.com/user-attachments/assets/f947774a-fbf6-4d62-9303-f8eb889eafc0" />
 
 ### Perform business logic
