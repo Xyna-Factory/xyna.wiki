@@ -519,9 +519,7 @@ Login to Xyna on localhost:8000/modeller. Use XYNA/XYNAPW as credentials. These 
 Feel free to create a different user before continuing with the setup.
 Every user has to set up their own XyPilot Config under Factory Manager -> XyPilot Config as shown below.
 
-
-[[https://github.com/Xyna-Factory/xyna/assets/155728902/b20e1f44-4f56-41f8-ab52-e02822cd3951.png|alt=XyPilot Config]]
-
+<img width="1917" alt="Configuration" src="https://github.com/user-attachments/assets/212ebb84-89ec-44a1-88bb-f46dfa0bba76" />
 
 Enter a number like 2 for "Max Suggestions", set "URI" to https://apiserver:5000 and use copilot for "Model".
 Don't forget to press the save button after filling in the fields.
