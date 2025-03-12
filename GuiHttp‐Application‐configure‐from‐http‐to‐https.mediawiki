@@ -7,16 +7,16 @@ the default http trigger instance with https.
 == Requirement ==
 
 You need die following 3 files:
-* SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file. (file format: .key)
-* SSL_CERTIFICATE_FILE: Path to SSL certificate file. (file format: .crt)
-* SSL_CA_CERTIFICATE_FILE: Path to SSL ca crtificate file. (file format .crt)
+* SSL_CERTIFICATE_KEY_FILE: Path to Server PEM-encoded private key file.
+* SSL_CERTIFICATE_FILE: Path to Server PEM-encoded X.509 certificate data file or token identifier.
+* SSL_CA_CERTIFICATE_FILE: Path to file of concatenated PEM-encoded CA Certificates for Client Auth.
 
 == Export key, certificate and ca-certificate into a PKCS12 bundle ==
 
 The following parameters must be set:
-* SSL_CERTIFICATE_KEY_FILE: Path to SSL certificate key file. (file format: .key)
-* SSL_CERTIFICATE_FILE: Path to SSL certificate file. (file format: .crt)
-* SSL_CA_CERTIFICATE_FILE: Path to SSL ca certificate file. (file format: .crt)
+* SSL_CERTIFICATE_KEY_FILE: Path to Server PEM-encoded private key file.
+* SSL_CERTIFICATE_FILE: Path to Server PEM-encoded X.509 certificate data file or token identifier.
+* SSL_CA_CERTIFICATE_FILE: Path to file of concatenated PEM-encoded CA Certificates for Client Auth.
 * PKCS12_BUNDLE_NAME: Name of the PKCS12 bundle, which have do be defined by yourself. (for example: "mypkcs12bundle")
 * PKCS12_BUNDLE_FILE: Filename of the created PKCS12 bundle, which have do be defined by yourself. (file format: .p12, for example: "mypkcs12bundle.p12")
 * PKCS12_BUNDLE_PASSWORD: Password of the created PKCS12 bundle, which have do be defined by yourself. for example: "mypass123")
