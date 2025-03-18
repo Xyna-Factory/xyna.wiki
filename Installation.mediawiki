@@ -131,7 +131,7 @@ The following packages are installed based on the Docker image "ubuntu:22.04":
   groupadd -g 4242 xyna
   useradd -m -u 4242 -g 4242 -s /bin/bash xyna
   mkdir /var/log/xyna
-  chown -R xyna:xyna /var/log/xyna
+  chown -R syslog:xyna /var/log/xyna
 
 
 ===Prerequisites===
