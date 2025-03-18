@@ -293,8 +293,6 @@ The Modeller is installed using the following commands:
   XYNA_VERSION=v9.1.0.1_20240411_1454
   cd XynaFactory_${XYNA_VERSION}_bundle
   unzip modeller.war -d /var/www/html/modeller
-  systemctl restart httpd
-  systemctl status httpd
 
 ===Xyna-User===
 
