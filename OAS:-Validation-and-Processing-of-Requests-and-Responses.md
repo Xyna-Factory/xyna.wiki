@@ -44,7 +44,7 @@ You can create any number of derived client processing hooks with one or more ov
 ### _Validate Send Parameter_ and _Validate Response_
 
 The two services have the same function as _Validate during Decode_ and _Validate during Encode_ in the provider application.
-They read the property _xmcp.oas.validation.default_ by default and returns its value.
+They read the property _xmcp.oas.validation.default_ by default and return its value.
 Override these services to decide if the request or the response should be validated in the request workflow.
 
 ### _Preprocess Request_ and _Postprocess Response_
