@@ -121,8 +121,14 @@ components:
 
 </details>
 
+## Prerequisites
 
-## Step 1 - Import Specification File
+The generator is contained in the application "OAS_Base". 
+This application has to be imported into Xyna first. 
+If you already have the application file, you can import it via the tab "Applications" in the Xyna Factory Manager GUI, using the button  "Import Application...".
+Alternatively, the OAS_Base application is also contained in the xyna-factory delivery bundle. You can find instructions to install the application on the [installation page](https://github.com/Xyna-Factory/xyna/wiki/Installation#oas_base).
+
+## Step 1 - Import OAS/TMF Specification File
 
 The figure below shows the import mask for OAS/TMF specification files.
 
@@ -159,7 +165,7 @@ Give it a descriptive name related to your application.
 In this example we want to implement the provider application workflows, so the name of the workspace could be "Xyna Ping Service Provider Impl".
 The newly created workspace contains nothing and has no dependencies except for the "Processing" application.
 To be able to use the Objects from the generated Applications in your workspace, you have to add the correct dependency manually, in this case the generated provider application "Xyna_Ping_Service_Provider".
-Click then name of the workspace and then "Manage..." and add the application as dependency.
+Click the name of the workspace and then "Manage..." and add the application as dependency.
 
 The result should look like in the image below:
 
@@ -170,7 +176,7 @@ The result should look like in the image below:
 The import process generates abstract api data types which contain the methods your api will expose.
 These methods correspond to the defined methods and paths within your specification file (e.g. GET /ping) and are grouped according to the names given under the keyword "tags".
 For every tag defined in your specification file, one api datatype is created inside Xyna.
-These abstract data types are needed to dispatch incoming requests at runtime to the implemented business logic, which was not existent at generation time.
+These abstract data types are needed to dispatch incoming requests at runtime to the implemented business logic.
 
 1. Switch to the Process Modeller inside the Xyna GUI.
 First, change the active Workspace to the one you created in step 2 via the button in the top right-hand corner.
