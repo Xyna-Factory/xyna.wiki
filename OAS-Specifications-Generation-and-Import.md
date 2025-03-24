@@ -1,130 +1,282 @@
 ## Content
+
 This page provides an overview of the process of generating applications from OAS conform specifications and importing them into Xyna.
 
 ## Process Overview
 
-Below you can find an overview of import process of a specification file. The specification must be either a Yaml or JSON file. 
+Below you can find an overview of the import process of a specification file.
+The specification must either be a Yaml or JSON file.
 In the first step the generator reads the specification file and generates one or multiple applications, which are imported into Xyna automatically.
-Once all applications have been generated and imported into Xyna, several steps must be performed manually to implement business logic and to expose the api.
-
+Once all applications have been generated and imported into Xyna, several steps have to be performed manually to implement business logic and to expose the api.
 
 ![OpenApi Generator](https://github.com/Xyna-Factory/xyna/assets/152617491/efa88e5b-b524-430f-973c-4f5eee285607)
+
+In this tutorial we use a minimalist Xyna Ping Service api for clarity:
+
+<details>
+<summary>xyna_ping_v1.2.yaml</summary>
+
+```
+openapi: 3.0.3
+info:
+  title: Xyna Ping Service
+  description: |
+      Services for testing the availability of the system
+  version: "1.2"
+tags:
+- name: XynaPing
+servers:
+- url: https://serverRoot/pingservice/
+paths:
+  /ping:
+    get:
+      tags:
+      - XynaPing
+      summary: Ping Service
+      parameters:
+        - name: input
+          in: query
+          description: Optional Input
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResultObject'
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      tags:
+      - XynaPing
+      summary: Ping Service
+      requestBody:
+        description: The specification to be imported with control parameters
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PingBody'
+        required: true
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResultObject'
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  schemas:
+    PingBody:
+      type: object
+      properties:
+        inputStr:
+          type: string
+          description: Just an input body that is used as return value
+    ResultObject:
+      type: object
+      properties:
+        outputStr:
+          type: string
+          description: output object
+    Error:
+      required:
+      - code
+      type: object
+      properties:
+        code:
+          type: string
+          description: HTTP Error Code
+        reason:
+          type: string
+          description: Explanation of the reason for the error which can be shown to a client user.
+        message:
+          type: string
+          description: More details and corrective actions related to the error which can be shown to a client user.
+```
+
+</details>
 
 
 ## Step 1 - Import Specification File
 
-The figure below shows the import mask for OAS/TMF specification files. 
+The figure below shows the import mask for OAS/TMF specification files.
+
+![oas_import_tab](https://github.com/user-attachments/assets/0dbb7eca-5d1d-4f22-910a-ab7f0c6147ae)
+
 The generation and import process can be started by navigating to the tab "OAS Import" on the left-hand side in the Xyna Factory Manager GUI.
-To start the import process a specification file muste be passed to the generator. Therefore [WIP]...
+To start the import process click the button "Generate and Import OAS Applications" in the top right-hand corner, which opens an import dialog window.
+Here you can upload your specification file. Keep the default options for the other settings and click "Start generation and Import" to start the import process.
+Once the process has started you can safely close the dialog window.
 
-![XynaGUI-OASImport-01](https://github.com/Xyna-Factory/xyna/assets/152617491/61168022-d409-40cb-b356-29df43e986a0)
+Check the table if the import was successful.
+You might need to refresh the table via the button in the top right-hand corner.
+After the import process has completed successfully, three applications are available in Xyna:
 
-After the import process has completed successfully, three applications are available in Xyna. 
-* The datamodel application contains Xyna datatypes for every object defined in the specifications schema section (see content section of image below): 
-![oas_example_datamodel](https://github.com/Xyna-Factory/xyna/assets/152617491/d6627d93-4c13-4b25-98c2-015a9e006803)
+* __Data Model Application__: contains Xyna datatypes for every object defined in the specifications schema section
+![data_model_app](https://github.com/user-attachments/assets/eee40561-49ef-4b56-978d-51a0ce2944ad)
+* __Provider Application__: contains the "OAS Filter" instance, the api path instance datatypes, the response/request data types and the endpoint workflows
+![provider_app](https://github.com/user-attachments/assets/e04ba01e-62ec-4702-a6c9-8c0fca85437a)
+* __Client Application__: contains request/response data types and request workflows for the case Xyna acts as a client
+![client_app](https://github.com/user-attachments/assets/8ac9012f-9cb5-442a-a63b-e59e1eb1b3e2)
 
-* The provider application contains the "OAS Filter" instance, the abstract path instance datatype and the response/request datatypes (see content section of image below): ![oas_example_app_prov](https://github.com/Xyna-Factory/xyna/assets/152617491/ac9ef5c8-9a3f-4550-85db-2c06a54ce74b)
+## Step 2 - Create a new workspace for the implementation
 
-*  The client application contains request/response datatypes and workflows for the case Xyna acts as a client (see content section of image below): 
-![oas_example_client_app](https://github.com/Xyna-Factory/xyna/assets/152617491/189c2405-7fc3-4e02-afa1-6baaa0255d0b)
+As you saw in the previous step, the generated content is imported into applications by default.
+Applications in Xyna are readonly.
+With our generator we follow the approach to keep the generated content strictly separated form the implemented business logic.
+Therefore, the next step is to create a workspace that will be used for your implementation workflows.
+Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be found on the left hand side.
+Now click on the plus button in the top right corner to create a new workspace, see image below.
 
+![new_workspace](https://github.com/user-attachments/assets/b88952ce-5f46-4aba-8a2e-06d7753579b3)
 
-## Step 2 - Create new workspace for the implementation
+Give it a descriptive name related to your application.
+In this example we want to implement the provider application workflows, so the name of the workspace could be "Xyna Ping Service Provider Impl".
+The newly created workspace contains nothing and has no dependencies except for the "Processing" application.
+To be able to use the Objects from the generated Applications in your workspace, you have to add the correct dependency manually, in this case the generated provider application "Xyna_Ping_Service_Provider".
+Click then name of the workspace and then "Manage..." and add the application as dependency.
 
-The next step is to create a workspace that will be used for your implementation workflows. This is necessary because applications are readonly in Xyna.
-Inside the "Factory Manager" GUI click on the tab "Workspaces", which can be found on the left hand side (see image below).
+The result should look like in the image below:
 
-![CreateNewWorkspace](https://github.com/Xyna-Factory/xyna/assets/152617491/f71fb1fd-195c-4733-8c48-662168813a34)
+![workspace_dependencies](https://github.com/user-attachments/assets/ebb8bdc3-0a7b-489f-b3b0-1eef396b21ee)
 
-Now click on the plus button in the top right corner to create a new workspace (see image below). Give it a descriptive name related to your application.
-For instance, when implementing the provider application workflows for the example API, this could be "OAS_Example_API_Provider_Impl".
+## Step 3 - Derivation of the abstract api data types
 
-![CreateNewWorkspace2](https://github.com/Xyna-Factory/xyna/assets/152617491/2c5d9790-e87e-4a18-8104-2bf801950719)
+The import process generates abstract api data types which contain the methods your api will expose.
+These methods correspond to the defined methods and paths within your specification file (e.g. GET /ping) and are grouped according to the names given under the keyword "tags".
+For every tag defined in your specification file, one api datatype is created inside Xyna.
+These abstract data types are needed to dispatch incoming requests at runtime to the implemented business logic, which was not existent at generation time.
 
-The newly created workspace (OAS_Example_API_Provider_Impl) contains nothing and misses all dependencies except for the "Processing" application.
-Therfore you have to add the correct dependencies manually. In this case (implementation of provider application) following dependencies have to be added manually:
-* Generic_OAS_Backend (optional): This application contains a generic backend implementation that can be used for convenience. Normally this would be substituted with an preexisting backend implementation.
-* OAS_Example_API_Provider: This application has been generated by importing the specification file.
-* OAS_Order_Entry (optional): This workspace contains a shared trigger instance that can be conveniently used for multiple filter instances for multiple APIs.
+1. Switch to the Process Modeller inside the Xyna GUI.
+First, change the active Workspace to the one you created in step 2 via the button in the top right-hand corner.
+Click the search button on the right (magnifier) and search for "XynaPing Api" and open the data type with a double click.
+This is the generated api data type.
+You have to create a derived data type that you can modify.
+Copy the fully qualified name (FQN), see image below.
+![api_data_type](https://github.com/user-attachments/assets/0407dec1-820f-489f-8536-9931382eb3f8)
+1. Then, click on the "new file" symbol in the top left corner to create a new object and choose "Data Type". Paste the FQN into the field "Base Type".
+1. Fill in the field "Label" using the same label that is used for the abstract datatype and append "Impl". This is of course not strictly necessary, but it is good practice have to a clear naming convention to keep track of the data types.
+1. Fill in the field "path", e.g. with "oas.impl".
+Again, use a naming scheme that helps you to organize implemented data types and workflows.
+1. Hit the top cog symbol in the upper left corner to deploy the data type.
+The result should look like this:
+![derived_data_type](https://github.com/user-attachments/assets/ff65ca33-42b2-4dd5-8b7f-f1595d049142)
 
-The result should look similar:
+## Step 4 - Implementing the endpoints
 
-![workspace_oas_example_provider_impl02](https://github.com/Xyna-Factory/xyna/assets/152617491/4da28255-267a-4835-9093-6345ceef238c)
+The services of the derived data types must be overridden by your manual implementation.
+Let's implement the endpoint "GET /ping" as an example.
 
+1. Click on the path instance service under "Inherited Services" and hit the button "Override".
+The service is now listed under "Overridden Services".
+1. Switch to the "Implementation" tab and set the "Implementation Type" to "Reference".
+A Plus symbol should appear:
+![create_reference](https://github.com/user-attachments/assets/88dd69ec-7789-4819-a0eb-482eeb0baf19)
+1. Clicking on the plus symbol "Open new workflow with matching signature" opens a new blank workflow with the correct signature (inputs/outpus) for the manual implementation workflow.
+Leave the derived datatype open in the background.
+1. Implement the method.
+An example implementation may look as follows:
+![implementation_workflow](https://github.com/user-attachments/assets/4e08507d-4813-4831-a3b5-95372d91c5cb)
+The image shows a simple example implementation that checks if the query parameter of this endpoint is present in the request and copies the value to the output string of the response.
+If no value was given, the message "ping successful" is returned instead.
+An implementation workflow must return one of the generated response data types for this endpoint.
+In the implementation above, only "GET /ping Response 200 OK" is used.
 
-## Step 3 - Derivation of the abstract datatype
+    *Please note*: In more complex workflows, like database operations, file input/output, or connections to other devices, a workflow may throw different types of exceptions on errors. It is important to ensure that each implementation workflow handles all exception types, except for "Exception" and "Server Exception" to preserve the correct signature of the overridden service.
 
-The import process generates an abstract datatype which contains the methods your api will expose as abstract services.
-These methods are defined within your specification file (e.g. GET /resource) and structured via the "tags" keyword.
-For every tag defined in your specification one abstract datatype is created inside Xyna. 
-This abstract datatype is needed to dispatch incoming requests to the implemented business logic, which was not existent at generation time, at runtime.
+1. When the workflow is finished click on the cog symbol to save and deploy the workflow. Enter a descriptive name and path for the workflow.
+1. Switch back to the derived datatype and click in the field "Reference". Select the workflow you just deployed.
+1. Deploy the derived datatype and repeat steps (1) to (6) for all the services you want to implement.
 
-1. create a new datatype. Switch to the Process Modeller inside the Xyna GUI. Click on the plus symbol in the top left corner (see image below) to create a new object. Choose "Data Type". Leave the tab open and 
-2. navigate to the generated abstract datatype and open it. It is located directly under the folder "xmcp/oas".
-3. Click on the details symbol [i] on the right hand side of the screen. 
+## Step 5 - Trigger and filter deployment
 
-![AbstractDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/b43bc32a-f0a0-4c97-a027-10c7019a61ee)
+Finally, we need to expose the api and make Xyna listen to incoming requests.
+Xyna can react to external signals or requests via triggers and filters.
+A Trigger implements an interface and can listen on a server socket for incoming requests.
+For each request an event is created.
+The trigger then calls the filters connected to it.
+Filters take over the handling and dispatching of the events, usually by calling a Xyna-workflow.
+(For more information, please have a look at the wiki pages [Trigger](https://github.com/Xyna-Factory/xyna/wiki/Trigger) and [Filter](https://github.com/Xyna-Factory/xyna/wiki/Filter)).
 
-4. Copy the fully qualified name, switch back to the opened new datatype (step 1) and paste the fqn into the field Base Type. 
-5. Fill up the field "Label" using the same label that is used for the abstract datatype and append "Impl". This is not strictly necessary but a good naming convention to keep track of the datatypes.
-6. Fill up the field "path": xmcp.oas
-7. Hit the first cog symbol in the upper left corner to deploy the datatype
+Generated provider applications contain an OAS filter that calls the workflows labelled "Endpoint".
+As an example, the following image shows the endpoint workflow for the request "GET /ping".
+The generated endpoint workflow contains pre- and post-processing steps as well as decode and encode steps for parsing and validation of the request and response.
+Your implementation workflow is called in the third step.
 
-The result should look like:
+![endpoint_workflow](https://github.com/user-attachments/assets/152c61cc-dd52-4a63-9a8f-5762713232c2)
 
-![DerivedDatatype01](https://github.com/Xyna-Factory/xyna/assets/152617491/033b9081-0a3f-4ead-9340-d6e69e171807)
+Deploy new trigger and filter instances:
 
-## Step 4 - Implementing the endpoints 
-The derived datatype from step 3 is still abstract. The abstract services must be overriden by the manual implementation.
+1. Navigate to the Factory Manager and click on the tab "Trigger".
+You should see the Http trigger, which is part of the Http application.
+Click the plus button to deploy a new trigger instance.
+![deploy_trigger](https://github.com/user-attachments/assets/453451b9-ddef-463a-b8fe-8974510137ce)
+2. In the dialog window set a trigger instance name and set the workspace that contains your implementation as runtime context.
+You can optionally add a description.
+Click the plus button to add a new start parameter.
+Select the parameter "port" and set a port for the trigger, e.g. 4246.
+Use the image below to verify whether your settings are correct and hit "Deploy Trigger".
+![trigger_dialog](https://github.com/user-attachments/assets/e963a7ad-3dbc-424a-b174-32ade64051c6)\
+Check that the trigger instance is enabled, which is indicated by a "play" symbol next to the name.
 
-![ImplementationOfDerivedDatatype](https://github.com/Xyna-Factory/xyna/assets/152617491/d39ae049-cd25-45de-a258-187ff6965b53)
+3. Open the tab "Filter".
+There should be a OAS Filter which is part of the generated provider application, in this case "Xyna_Ping_Service_Provider".
+Click the plus button to deploy a new filter instance.
+4. Enter a name for the filter instance and set the workspace with your implementation as runtime context.
+Select the name of the trigger instance you just deployed to register this filter instance with the trigger instance.
+You can add a description which is optional.
+Compare your settings with those in the image below and click "Deploy Filter".\
+![filter_dialog](https://github.com/user-attachments/assets/1dd32218-7756-49bd-9fe3-372b9c41255f)\
+As before, check that the filter instance is enabled.
 
-1. Click on a path instance method under "Inherited Services" and hit the button "Override". The window should change:
+## Step 6 - Testing
 
-![OverriddenService](https://github.com/Xyna-Factory/xyna/assets/152617491/476d43ad-bb52-4fe2-ac04-1fa2a1dc9835)
+If you followed the steps in this tutorial, you should now be able to send requests to the api implemented in Xyna. This can be tested with a simple curl request. If you are on the same machine on which Xyna is running on, just execute:
+```bash
+$ curl localhost:4246/pingservice/ping
+```
+Use the correct port of your trigger instance.
+With the implementation provided above, the return message looks like this:
+```bash
+{
+    "outputStr" : "ping successful"
+  }
+```
+If the query parameter for this endpoint is specified, the value is passed through to the output:
+```bash
+$ curl localhost:4246/pingservice/ping?input="Hello"
+{
+    "outputStr" : "Hello"
+  }
+```
+You can also see in the Process Monitor that the endpoint workflow *xmcp.oas.provider.xynaPing.wf.GETPingEndpoint* is executed for each request.
 
-2. Set the "Implementation Type" to "Reference". A Plus symbol should appear:
+## Further reading
 
-![implementationtype](https://github.com/Xyna-Factory/xyna/assets/152617491/e583251c-ce35-4199-ac27-c4e515b51750)
-
-3. Clicking on the plus symbol "Open new workflow with matching signature" opens a new blank workflow with the correct signature (inputs/outpus) for the manual implementation workflow. Leave the derived datatype open in the background. The implementation workflow schould look like this:
-
-![BlankImplWf](https://github.com/Xyna-Factory/xyna/assets/152617491/f276cb78-b082-4245-8e43-f154769d6822)
-
-4. Implement the method. An example implementation may look as follows:
-
-![GET-Wf_Impl](https://github.com/Xyna-Factory/xyna/assets/152617491/2df805e3-16c7-4fec-8bc7-349767d84fd5)
-
-The image above shows a simple example implementation that queries a generic ressource storable from the database by its's provider app name and version and maps it to a generated response datatype (GET /resource1 Response 200 OK). This response datatype extends the generic response datatype "GET /resource1 Response".
-
-One important step that must be performed in every implementation workflow is to handle all exceptions except for "Server Exception" and "Exception". Since the imported specification file does not include a proper error response, the signature response datatype is returned instead.
-
-5. When the workflow is finished click on the cog symbol to save and deploy the workflow.
-
-6. Switch back to the derived datatype and click in the field "Reference". Select the workflow you deployed in step (5).
-
-7. Deploy the derived datatype and repeat steps (1) to (6) for every inherited service until all services are overridden.
-
-8. Click deploy to save and deploy the derived datatype.
-
-## Step 5 - Deployment of the filter instance
-
-`./xynafactory.sh deployfilter -workspaceName 'OAS_Example_API_Provider_Impl' -filterName 'OASFilter' -filterInstanceName 'OAS_Example_Filter' -triggerInstanceName 'OASEntry_4210'`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* [Validation, pre- and post-processing](https://github.com/Xyna-Factory/xyna/wiki/OAS:-Validation-and-Processing-of-Requests-and-Responses)
+* TMF import (WIP)
