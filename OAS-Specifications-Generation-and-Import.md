@@ -5,7 +5,7 @@ This page provides an overview of the process of generating applications from OA
 ## Process Overview
 
 Below you can find an overview of the import process of a specification file.
-The specification must either be a Yaml or JSON file.
+The specification must either be a YAML or JSON file.
 In the first step the generator reads the specification file and generates one or multiple applications, which are imported into Xyna automatically.
 Once all applications have been generated and imported into Xyna, several steps have to be performed manually to implement business logic and to expose the api.
 
@@ -231,7 +231,7 @@ Filters take over the handling and dispatching of the events, usually by calling
 
 Generated provider applications contain an OAS filter that calls the workflows labelled "Endpoint".
 As an example, the following image shows the endpoint workflow for the request "GET /ping".
-The generated endpoint workflow contains pre- and post-processing steps as well as decode and encode steps for parsing and validation of the request and response.
+The generated endpoint workflow contains pre- and post-processing steps as well as decode and encode steps for parsing and validation of the request and the response.
 Your implementation workflow is called in the third step.
 
 ![endpoint_workflow](https://github.com/user-attachments/assets/152c61cc-dd52-4a63-9a8f-5762713232c2)
@@ -251,7 +251,7 @@ Use the image below to verify whether your settings are correct and hit "Deploy 
 Check that the trigger instance is enabled, which is indicated by a "play" symbol next to the name.
 
 3. Open the tab "Filter".
-There should be a OAS Filter which is part of the generated provider application, in this case "Xyna_Ping_Service_Provider".
+There should be an OAS Filter which is part of the generated provider application, in this case "Xyna_Ping_Service_Provider".
 Click the plus button to deploy a new filter instance.
 4. Enter a name for the filter instance and set the workspace with your implementation as runtime context.
 Select the name of the trigger instance you just deployed to register this filter instance with the trigger instance.
