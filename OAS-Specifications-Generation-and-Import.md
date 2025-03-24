@@ -270,6 +270,8 @@ With the implementation provided above, the return message looks like this:
 If the query parameter for this endpoint is specified, the value is passed through to the output:
 ```bash
 $ curl localhost:4246/pingservice/ping?input="Hello"
+```
+```bash
 {
     "outputStr" : "Hello"
   }
