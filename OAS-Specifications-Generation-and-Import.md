@@ -126,7 +126,7 @@ components:
 The generator is contained in the application "OAS_Base". 
 This application has to be imported into Xyna first. 
 If you already have the application file, you can import it via the tab "Applications" in the Xyna Factory Manager GUI, using the button  "Import Application...".
-Alternatively, the OAS_Base application is also contained in the xyna-factory delivery bundle. You can find instructions to install the application on the [installation page](https://github.com/Xyna-Factory/xyna/wiki/Installation#oas_base).
+Alternatively, the OAS_Base application is also included in the xyna-factory delivery bundle. You can find instructions to install the application on the [installation page](https://github.com/Xyna-Factory/xyna/wiki/Installation#oas_base).
 
 ## Step 1 - Import OAS/TMF Specification File
 
