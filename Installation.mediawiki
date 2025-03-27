@@ -421,12 +421,12 @@ These tables should be configured to be stored in the DB:
   # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderarchive
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName orderbackup
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName codegroup -c
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName codepattern -c
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName idgeneration -c
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName cronlikeorders
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL2 -tableName cronlikeorders
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName orderbackup
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName codegroup -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName codepattern -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName idgeneration -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName cronlikeorders
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName cronlikeorders
 
 =Optional=
 
