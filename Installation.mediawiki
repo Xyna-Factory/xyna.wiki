@@ -404,17 +404,29 @@ The dbconnectionpool is created using the following commands:
 You may add additional parameters to the connect string. If the database is on a different server, setting tcp keep-alive can help prevent issues with dropped connections:
   ?tcpKeepAlive=true&tcpKeepIdle=10&tcpKeepInterval=5&tcpKeepCount=3
 
-===Persistancelayer===
+===Persistancelayers===
 
-The persistancelayer is created using the following commands:
+The persistancelayers are created using the following commands:
 
   # ssh user xyna
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType DEFAULT -persistenceLayerInstanceName Xyna-Infra-Default-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
   /opt/xyna/xyna_001/server/xynafactory.sh instantiatepersistencelayer -persistenceLayerName mysql -department xyna -connectionType HISTORY -persistenceLayerInstanceName Xyna-Infra-History-Inst -persistenceLayerSpecifics Xyna-Infra-Pool 4000
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
-  /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderarchive
   /opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaultpersistencelayerid $(/opt/xyna/xyna_001/server/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-Default-Inst | awk '{ print $2 }')
   /opt/xyna/xyna_001/server/xynafactory.sh set xnwh.persistence.xmom.defaulthistorypersistencelayerid $(/opt/xyna/xyna_001/server/xynafactory.sh listpersistencelayerinstances | grep Xyna-Infra-History-Inst | awk '{ print $2 }')
+
+===Tables===
+
+These tables should be configured to be stored in the DB:
+
+  # ssh user xyna
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderinfo
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -c -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName orderarchive
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName orderbackup
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName codegroup -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName codepattern -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName idgeneration -c
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL1 -tableName cronlikeorders
+  /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL2 -tableName cronlikeorders
 
 =Optional=
 
