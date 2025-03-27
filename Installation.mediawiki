@@ -428,6 +428,11 @@ These tables should be configured to be stored in the DB:
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-Default-Inst -tableName cronlikeorders
   /opt/xyna/xyna_001/server/xynafactory.sh registertable -persistenceLayerInstanceName Xyna-Infra-History-Inst -tableName cronlikeorders
 
+This will make sure that:
+* Xyna Exception Codes are generated uniquely, even after restarting the server
+* Audit data for executed orders is stored being compressed
+* The order backed is stored in the DB
+
 =Optional=
 
 Optional components can be installed with the command:
