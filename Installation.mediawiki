@@ -434,6 +434,8 @@ This will make sure that:
 * Audit data for executed orders is stored being compressed
 * The order backed is stored in the DB
 
+After executing these commands, the factory has to be restarted.
+
 =Optional=
 
 Optional components can be installed with the command:
