@@ -91,7 +91,10 @@ ant update-application-xml
 
 Download a template project via cli:
 ```bash
-./xynafactory.sh buildserviceproject
+./xynafactory.sh buildserviceprojectjava
+```
+```bash
+./xynafactory.sh buildserviceprojectpython
 ```
 ```bash
 ./xynafactory.sh buildfilterproject
