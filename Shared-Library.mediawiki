@@ -6,10 +6,10 @@ Shared Libs are defined in [[Runtime Context|Runtime Contexts]] and can be share
 
 ==Modify or Create a Shared Lib==
 The Shared Lib is stored in the folder <code>$XYNA_HOME/revisions/rev_<id>/saved/sharedLibs/<sharedlibname>/</code> in the [[Revision]] corresponding to the [[Workspace]] you are working in. Create it if necessary, then copy all JAR files into that folder.
-In order to activate the changes, execute the [[CLI]] command 
-<syntaxhighlight lang="bash">
- ./xynafactory.sh '''deploysharedlib''' -sharedLibName <arg> [-applicationName <arg>] [-versionName <arg>]
-</syntaxhighlight>
+In order to activate the changes, execute the [[CLI]] command
+```bash
+./xynafactory.sh deploysharedlib -sharedLibName <arg> [-applicationName <arg>] [-versionName <arg>] [-workspaceName <arg>]
+```
 
 ==See Also==
 *[[Eclipse]]
