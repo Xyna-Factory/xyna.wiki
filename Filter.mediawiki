@@ -34,16 +34,16 @@ When a Filter is used in an [[Application]], it can be enabled/disabled by stopp
 
 ==Implementation==
 If a Filter starts Xyna Orders it has to define the used objects ([[Data Type|Data Types]], [[Order Type|Order Types]], [[Exception Type|Exception Types]]) in a XML file. Syntax:
-<syntaxhighlight lang="xml">
- <Filter>
-   <AdditionalDependencies>
-     <Datatype>xact.http.URLPath</Datatype>
-     <Ordertype>someordertype</Ordertype>
-     <Datatype>xact.http.Method</Datatype>
-     <ExceptionType>xact.http.UnsupportedOperation</ExceptionType>   
-   </AdditionalDependencies>
- </Filter>
-</syntaxhighlight>
+```xml
+<Filter>
+  <AdditionalDependencies>
+    <Datatype>xact.http.URLPath</Datatype>
+    <Ordertype>someordertype</Ordertype>
+    <Datatype>xact.http.Method</Datatype>
+    <ExceptionType>xact.http.UnsupportedOperation</ExceptionType>   
+  </AdditionalDependencies>
+</Filter>
+```
 
 See also the javadoc of the [[Java Template]].
 
