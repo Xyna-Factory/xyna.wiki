@@ -3,13 +3,16 @@
 Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna, as well as own plugins.
 A plugin can either add a new section to the Factory Manager or introduce additional functionality to the Process Modeller.
 
-==Using an existing Plugin==
+## Using an existing Plugin
+
 Plugins are distributed as part of an [[Application]]. To install a plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
 TODO: Screenshots from XyPilot in FMAN/PMOD
 
-==Implementing a new plugin==
+## Implementing a new plugin
+
 To create a plugin, two steps are necessary:
-===Registering the plugin in Java===
+
+### Registering the plugin in Java
 A new plugin needs to be registered in Xyna via the `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework`as a dependency (see https://github.com/Xyna-Factory/xyna/wiki/Workspace-Management-in-the-Factory-Manager for details) and registering the plugin within a new [[Service Group]] https://github.com/Xyna-Factory/xyna/wiki/Service-Group within that Workspace. This Service Group may also contain additional Services that are used as part of a plugin. It would also be possible to register a plugin in the implementation of a [[Filter]] (https://github.com/Xyna-Factory/xyna/wiki/Filter), instead of a Service Group.
 To make sure the of a plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()`is good practice, which can be done like this:
 […]
@@ -41,5 +44,5 @@ return plugin.instance();
 
 This will make a plugin available in Xyna. TODO
 
-===Implementing the GUI===
+### Implementing the GUI
 The GUI components of a plugin are to be implemented via [[Workflow‐defined-UI]] https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI.
