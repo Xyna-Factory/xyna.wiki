@@ -46,6 +46,13 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 }
 ```
 
+The members of `Plugin` have the following meaning:
+* `navigationEntryLabel` TODO
+* `navigationEntryName` TODO
+* `definitionWorkflowFQN`
+* `pluginRTC`
+* `path`
+
 This will make a plugin available in Xyna. TODO
 
 ### Implementing the GUI
