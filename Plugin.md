@@ -50,7 +50,7 @@ The members of `Plugin` have the following meaning:
 * `navigationEntryLabel` TODO
 * `navigationEntryName` TODO
 * `definitionWorkflowFQN` The FQN of the Workflow that is used via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI) to define the GUI for the plugin
-* `pluginRTC`
+* `pluginRTC` The [[Runtime Context]] definitionWorkflowFQN is to be executed from
 * `path`
 
 This will make a plugin available in Xyna. TODO
