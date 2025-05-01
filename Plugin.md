@@ -12,9 +12,10 @@ TODO: Screenshots from XyPilot in FMAN/PMOD
 
 To create a plugin, two steps are necessary:
 
-### Registering the plugin in Java
-A new plugin needs to be registered in Xyna via the `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework`as a dependency (see https://github.com/Xyna-Factory/xyna/wiki/Workspace-Management-in-the-Factory-Manager for details) and registering the plugin within a new [[Service Group]] https://github.com/Xyna-Factory/xyna/wiki/Service-Group within that Workspace. This Service Group may also contain additional Services that are used as part of a plugin. It would also be possible to register a plugin in the implementation of a [[Filter]] (https://github.com/Xyna-Factory/xyna/wiki/Filter), instead of a Service Group.
-To make sure the of a plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()`is good practice, which can be done like this:
+### Registering the plugin
+A new plugin needs to be registered in Xyna via the `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. It would also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
+
+To make sure the plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()` is good practice, which can be done like this:
 
 ```java
 […]
@@ -24,12 +25,12 @@ import xmcp.forms.plugin.Plugin;
 public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploymentTask {
   public void onDeployment() throws XynaException {
     […]
-    xmcp.forms.plugin.Plugin plugin = createPlugin();
+    xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
     xmcp.forms.plugin.PluginManagement.registerPlugin(plugin);
     […]
   }
 
-  private Plugin createPlugin() {
+  private Plugin createFMANPlugin() {
     String entryName = "Role Usage Violations";
 
     RuntimeContext rtc = getOwnRtc();
