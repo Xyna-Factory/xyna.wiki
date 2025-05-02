@@ -79,8 +79,8 @@ The member `path` specified in the `Plugin.Builder` object defines where a plugi
     * `modeller/servicegroup/methods` Shown in the methods section
       * `modeller/servicegroup/methods/documentation` Shown in the documentation area of the methods
       * `modeller/servicegroup/methods/implementation` Shown in the implementaiton area of the methods
-* `modeller/workflow' TODO
-
+  * `modeller/workflow` Plugin for Workflows
+    * `modeller/workflow/mapping` Plugin for Mappings in Workflows
 
 TODO: Werden all diese Pfade unterstützt, oder teilweise nur die "Blätter" von diesem Baum?
 
