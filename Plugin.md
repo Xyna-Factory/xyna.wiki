@@ -47,8 +47,8 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 ```
 
 The members of `Plugin` have the following meaning:
-* `navigationEntryLabel` TODO
-* `navigationEntryName` TODO
+* `navigationEntryLabel` Label of the entry in the GUI
+* `navigationEntryName` Name of the entry
 * `definitionWorkflowFQN` The FQN of the Workflow that is used via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI) to define the GUI for the plugin
 * `pluginRTC` The [[Runtime Context]] `definitionWorkflowFQN` is to be executed from
 * `path` Defines the path in Xyna where the plugin is to be shown. Details, see section TODO
