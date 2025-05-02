@@ -13,7 +13,7 @@ TODO: Screenshots from XyPilot in FMAN/PMOD
 To create a plugin, two steps are necessary:
 
 ### Registering the plugin
-A new plugin needs to be registered in Xyna via the `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. It would also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
+A new plugin needs to be registered in Xyna via the class `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. It would also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
 
 To make sure the plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()` is good practice, which can be done like this:
 
@@ -83,11 +83,6 @@ The member `path` specified in the `Plugin.Builder` object defines where a plugi
     * `modeller/workflow/mapping` Plugin for Mappings in Workflows
 
 TODO: Werden all diese Pfade unterstützt, oder teilweise nur die "Blätter" von diesem Baum?
-
-
-
-
-
 
 ### Implementing the GUI
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI).
