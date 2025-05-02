@@ -62,9 +62,11 @@ The member `path` specified in the `Plugin.Builder` object defines where a plugi
   * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
     * `modeller/datatype/documentation` Plugin for the documentation area of a Data Type
     * `modeller/datatype/methods` Plugin for the methods
+      * `modeller/datatype/methods/documentation` Plugin for the documentation of the member methods
+      * `modeller/datatype/methods/implementation` Plugin for the implementaiton of the member methods
     * `modeller/datatype/members` Plugin for the member variables
       * `modeller/datatype/members/documentation` Plugin for the documentation of the member variables
-      * `modeller/datatype/members/documentation` Plugin for the documentation of the member variables
+
 
 
 *** `modeller/datatype/documentation' Plugin for the methods area
