@@ -80,7 +80,7 @@ This will make a plugin available in Xyna. TODO
 The member `path` specified in the `Plugin.Builder` object defines where a plugin is to be shown. It can be on of the following:
 * `manager` The plugin is shown as a new section in the Factory Manager
 
-* `modeller` The plugin is shown as a new section in the Process Modeller
+* Plugins for sections of the Process Modeller:
   * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
     * `modeller/datatype/documentation` Shown in the the documentation area of a Data Type
     * `modeller/datatype/methods` Shown in the member methods section
@@ -101,8 +101,6 @@ The member `path` specified in the `Plugin.Builder` object defines where a plugi
       * `modeller/servicegroup/methods/implementation` Shown in the implementaiton area of the methods
   * `modeller/workflow` Plugin for Workflows
     * `modeller/workflow/mapping` Plugin for Mappings in Workflows
-
-TODO: Werden all diese Pfade unterstützt, oder teilweise nur die "Blätter" von diesem Baum?
 
 ### Implementing the GUI
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI).
