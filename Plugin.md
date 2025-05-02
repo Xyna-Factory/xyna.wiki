@@ -50,10 +50,30 @@ The members of `Plugin` have the following meaning:
 * `navigationEntryLabel` Label of the entry in the GUI
 * `navigationEntryName` Name of the entry
 * `definitionWorkflowFQN` The FQN of the Workflow that is used via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI) to define the GUI for the plugin
-* `pluginRTC` The [[Runtime Context]] `definitionWorkflowFQN` is to be executed from
-* `path` Defines the path in Xyna where the plugin is to be shown. Details, see section TODO
+* `pluginRTC` The [[Runtime Context]] from which `definitionWorkflowFQN` is to be executed
+* `path` Defines the path in Xyna where the plugin is to be shown. Details, see the following section.
 
 This will make a plugin available in Xyna. TODO
+
+#### Plugin Path
+
+The member `path` specified in the `Plugin.Builder` object defines where a plugin is to be shown. It can be on of the following:
+* `manager` The plugin is shown as a new section in the Factory Manager
+** `modeller/datatype' A new tab is shown when editing a Data Type in the Process Modeller
+*** `modeller/datatype/documentation' Plugin for the documentation area of a Data Type
+*** `modeller/datatype/methods' Plugin for the methods
+*** `modeller/datatype/members' Plugin for the member variables
+**** `modeller/datatype/members/documentation' Plugin for the documentation of the member variables
+**** `modeller/datatype/members/documentation' Plugin for the documentation of the member variables
+
+
+*** `modeller/datatype/documentation' Plugin for the methods area
+* `modeller/exception' New tab in Exception Types
+* `modeller/servicegroup' New tab in Service Groups
+* `modeller/workflow' TODO
+
+
+
 
 ### Implementing the GUI
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI).
