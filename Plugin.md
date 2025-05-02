@@ -17,6 +17,8 @@ A new plugin needs to be registered in Xyna via the class `PluginManagement`, wh
 
 To make sure the plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()` is good practice. You also have to unregister it, which should be done in `onUndeployment()`.
 
+The following example shows how to add a Plugin that creates a new section for the Factory Manager.
+
 ```java
 […]
 import xmcp.forms.plugin.Plugin;
