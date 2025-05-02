@@ -15,7 +15,7 @@ To create a plugin, two steps are necessary:
 ### Registering the plugin
 A new plugin needs to be registered in Xyna via the class `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. It would also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
 
-To make sure the plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()` is good practice, which can be done like this:
+To make sure the plugin is available during the lifetime of this Service Group, adding the plugin registration to the method `onDeployment()` is good practice. You also have to unregister it, which should be done in `onUndeployment()`.
 
 ```java
 […]
@@ -27,6 +27,13 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
     […]
     xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
     xmcp.forms.plugin.PluginManagement.registerPlugin(plugin);
+    […]
+  }
+
+  public void onUndeployment() throws XynaException {
+    […]
+    xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
+    xmcp.forms.plugin.PluginManagement.unregisterPlugin(plugin);
     […]
   }
 
