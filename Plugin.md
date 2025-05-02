@@ -59,12 +59,12 @@ This will make a plugin available in Xyna. TODO
 
 The member `path` specified in the `Plugin.Builder` object defines where a plugin is to be shown. It can be on of the following:
 * `manager` The plugin is shown as a new section in the Factory Manager
- * `modeller/datatype' A new tab is shown when editing a Data Type in the Process Modeller
-*** `modeller/datatype/documentation' Plugin for the documentation area of a Data Type
-*** `modeller/datatype/methods' Plugin for the methods
-*** `modeller/datatype/members' Plugin for the member variables
-**** `modeller/datatype/members/documentation' Plugin for the documentation of the member variables
-**** `modeller/datatype/members/documentation' Plugin for the documentation of the member variables
+  * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
+    * `modeller/datatype/documentation` Plugin for the documentation area of a Data Type
+    * `modeller/datatype/methods` Plugin for the methods
+    * `modeller/datatype/members` Plugin for the member variables
+      * `modeller/datatype/members/documentation` Plugin for the documentation of the member variables
+      * `modeller/datatype/members/documentation` Plugin for the documentation of the member variables
 
 
 *** `modeller/datatype/documentation' Plugin for the methods area
