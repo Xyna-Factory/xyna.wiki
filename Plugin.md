@@ -26,6 +26,7 @@ import xmcp.forms.plugin.Plugin;
 
 public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploymentTask {
   […]
+
   public void onDeployment() throws XynaException {
     […]
     xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
@@ -60,6 +61,7 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 
     return RuntimeContextService.getRuntimeContextFromRevision(new IntegerNumber(revision));
   }
+
   […]
 }
 ```
