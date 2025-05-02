@@ -62,25 +62,23 @@ The member `path` specified in the `Plugin.Builder` object defines where a plugi
 
 * `modeller` The plugin is shown as a new section in the Process Modeller
   * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
-    * `modeller/datatype/documentation` Plugin for the documentation area of a Data Type
-    * `modeller/datatype/methods` Plugin for the member methods
-      * `modeller/datatype/methods/documentation` Plugin for the documentation of the methods
-      * `modeller/datatype/methods/implementation` Plugin for the implementaiton of the methods
-    * `modeller/datatype/members` Plugin for the member variables
-      * `modeller/datatype/members/documentation` Plugin for the documentation of the member variables
-    * `modeller/datatype/documentation` Plugin for the methods area
+    * `modeller/datatype/documentation` Shown in the the documentation area of a Data Type
+    * `modeller/datatype/methods` Shown in the member methods section
+      * `modeller/datatype/methods/documentation` Shown in the documentation area of the methods
+      * `modeller/datatype/methods/implementation` Shown in the implementaiton area of the methods
+    * `modeller/datatype/members` Shown in the member variables section
+      * `modeller/datatype/members/documentation` Shown in the documentation area of the member variables
 
   * `modeller/exception` New tab in Exception Types
-    * `modeller/exception/documentation` Plugin for the documentation area of an Exception Type
-    * `modeller/exception/members` Plugin for the member variables
-      * `modeller/exception/members/documentation` Plugin for the documentation of the member variables
-    * `modeller/exception/documentation` Plugin for the methods area
+    * `modeller/exception/documentation` Shown in the the documentation area of a Execption Type
+    * `modeller/exception/members` Shown in the member variables section
+      * `modeller/exception/members/documentation` Shown in the documentation area of the member variables
 
   * `modeller/servicegroup` New tab in Service Groups
-    * `modeller/servicegroup/documentation` Plugin for the documentation area of a Service Group
-    * `modeller/servicegroup/methods` Plugin for the member methods
-      * `modeller/servicegroup/methods/documentation` Plugin for the documentation of the methods
-      * `modeller/servicegroup/methods/implementation` Plugin for the implementaiton of the methods
+    * `modeller/servicegroup/documentation` Shown in the the documentation area of a Service Group
+    * `modeller/servicegroup/methods` Shown in the methods section
+      * `modeller/servicegroup/methods/documentation` Shown in the documentation area of the methods
+      * `modeller/servicegroup/methods/implementation` Shown in the implementaiton area of the methods
 * `modeller/workflow' TODO
 
 
