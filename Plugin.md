@@ -52,6 +52,13 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 
     return plugin.instance();
   }
+
+  private RuntimeContext getOwnRtc() {
+    ClassLoaderBase clb = (ClassLoaderBase) getClass().getClassLoader();
+    Long revision = clb.getRevision();
+
+    return RuntimeContextService.getRuntimeContextFromRevision(new IntegerNumber(revision));
+  }
 }
 ```
 
