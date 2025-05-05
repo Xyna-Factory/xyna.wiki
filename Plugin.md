@@ -123,3 +123,7 @@ private Plugin createPMODPlugin() {
 The corresponding Workflow could look something like this:
 
 <img width="1920" alt="WF to define Plugin for Data Type Modeller" src="https://github.com/user-attachments/assets/f5cb5d48-d85f-40ad-b05e-a401aa0ce2d3" />
+
+This would give you a new section for Data Types:
+
+<img width="1051" alt="DT Modeller Plugin" src="https://github.com/user-attachments/assets/65471eb8-cf2b-4b12-a078-c055f5560059" />
