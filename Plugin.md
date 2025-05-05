@@ -109,11 +109,22 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
 To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is deployed, an `AdditionalDependency` meta tag has to be added to the XML:
 
 ```xml
+<DataType xmlns="http://www.gip.com/xyna/xdev/xfractmod" Version="1.8" TypeName="DataTypeRoleServices" TypePath="xmcp" Label="Data Type Role Services" IsAbstract="false">
+
+  […]
+
+  <Service Label="ConstraintMgmt" TypeName="ConstraintMgmt">
     <Meta>
       <AdditionalDependencies>
         <Datatype>xmcp.forms.plugin.PluginManagement</Datatype>
       </AdditionalDependencies>
     </Meta>
+
+    […]
+
+  </Service>
+</DataType>
+
 ```
 
 ### Implementing the GUI
