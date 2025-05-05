@@ -1,9 +1,10 @@
 # !!! WORK IN PROGRESS !!!
 
-Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna, as well as creating own plugins.
-A plugin can add a new section to the Factory Manager or introduce additional functionality to the Process Modeller.
+Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna or create own plugins.
 
-## Using an existing Plugin
+A plugin can add a new section to the Factory Manager or introduce custom functionality to the Process Modeller.
+
+## Using an existing plugin
 
 Plugins are distributed as part of an [[Application]]. To install a plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
 
@@ -13,12 +14,20 @@ The following screenshot shows the plugin for OAS Imports in the Factory Manager
 
 ## Implementing a new plugin
 
-To create a plugin, two steps are necessary:
+Creating a plugin involves two main steps:
+1. Registering the plugin
+2. Implementing the GUI
 
 ### Registering the plugin
-A new plugin needs to be registered in Xyna via the class `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. This way, the Service Group can also contain further Services to be used in the implementation of the plugin. Alternatively, it's also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
+New plugins must be registered in Xyna via the `PluginManagement` class in the `ZetaFramework` application. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. This way, the Service Group can also contain further Services to be used in the implementation of the plugin. Alternatively, it's also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
 
-To make sure the plugin is available during the lifetime of this Service Group (or Filter), adding the plugin registration to the method `onDeployment()` is good practice. You also have to unregister it, which should be done in `onUndeployment()`.
+New plugins must be registered via the `PluginManagement` class in the ZetaFramework application. A recommended approach is:
+1. Creating a new Workspace that depends on `ZetaFramework` (see [[Workspace Management|Workspace Management in the Factory Manager]] for details)
+2. In that Workspace, adding a new Service Group (or, alternatively, a Filter)
+3. Registering/unregistering the plugin in the Service Group
+4. Making sure the deployment order is correct
+
+It’s best practice to register the plugin in `onDeployment()` and unregister it in `onUndeployment()`, ensuring the plugin is available during the lifetime of the Service Group (or Filter).
 
 The following example shows how to add a Plugin that creates a new section for the Factory Manager.
 
