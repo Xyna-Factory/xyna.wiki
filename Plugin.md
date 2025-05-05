@@ -113,6 +113,7 @@ private Plugin createPMODPlugin() {
   […]
   Plugin.Builder plugin = new Plugin.Builder();
   plugin.definitionWorkflowFQN("xmcp.dtroles.pmod.GetRoleDefinition");
+  plugin.path("modeller/datatype");
   […]
 
   return plugin.instance();
