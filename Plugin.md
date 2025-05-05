@@ -1,12 +1,15 @@
 # !!! WORK IN PROGRESS !!!
 
-Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna, as well as own plugins.
-A plugin can either add a new section to the Factory Manager or introduce additional functionality to the Process Modeller.
+Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna, as well as creating own plugins.
+A plugin can add a new section to the Factory Manager or introduce additional functionality to the Process Modeller.
 
 ## Using an existing Plugin
 
 Plugins are distributed as part of an [[Application]]. To install a plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
-TODO: Screenshots from XyPilot in FMAN/PMOD
+
+The following screenshot shows the plugin for OAS Imports in the Factory Manager
+
+<img width="974" alt="OAS Import" src="https://github.com/user-attachments/assets/adcd7f3a-3f74-4330-8879-e96e139053fa" />
 
 ## Implementing a new plugin
 
