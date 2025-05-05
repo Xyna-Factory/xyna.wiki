@@ -50,3 +50,6 @@ or refresh the whole workspace with `-d` option `./xynafactory.sh refreshworkspa
   3. Shutdown Factory `./xynafactory.sh stop`
   4. Delete Folder `revision/rev_<n>/sharedLib/<your_sharedLib>>`
   5. Start Factory `./xynafactory.sh`
+
+### See Also
+[[Git-Integration-Plugin]]
