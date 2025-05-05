@@ -92,14 +92,6 @@ This will make a plugin available in Xyna restarting the GUI.
 
 The member `path`, specified in the `Plugin.Builder` object, defines where a plugin is to be shown. It can be one of the following:
 
-<img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
-<img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
-<img width="1920" alt="Paths 3" src="https://github.com/user-attachments/assets/23233478-bffb-4b3a-85b5-e808779d9469" />
-
-The paths for Exception Types and Service Groups are analogous to the ones for Data Types and start with `modeller/exception` and `modeller/servicegroup` respectively. However, there are no Services in Exception Types and no member variables in Service Groups.
-
-<img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
-
 * `manager` The plugin is shown as a new section in the Factory Manager
 
 * Plugins for sections of the Process Modeller:
@@ -125,6 +117,14 @@ The paths for Exception Types and Service Groups are analogous to the ones for D
   * Plugins for Workflows:
     * `modeller/workflow/mapping` Plugins for Mappings in Workflows
   * `datatypes/navbar` Plugins for the [[Factory-Navigation]]
+
+<img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
+<img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
+<img width="1920" alt="Paths 3" src="https://github.com/user-attachments/assets/23233478-bffb-4b3a-85b5-e808779d9469" />
+
+The paths for Exception Types and Service Groups are analogous to the ones for Data Types and start with `modeller/exception` and `modeller/servicegroup` respectively. However, there are no Services in Exception Types and no member variables in Service Groups.
+
+<img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
 
 #### Ensuring availability of Plugin Management
 To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
