@@ -1,12 +1,12 @@
 Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna or create own plugins.
 
-A plugin can add a new section to the Factory Manager or introduce custom functionality to the Process Modeller.
+A Plugin can add a new section to the Factory Manager or introduce custom functionality to the Process Modeller.
 
-## Using an existing plugin
+## Using an existing Plugin
 
-Plugins are distributed as part of an [[Application]]. To install a plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
+Plugins are distributed as part of an [[Application]]. To install a Plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
 
-The following screenshot shows the plugin for OAS Imports in the Factory Manager:
+The following screenshot shows the Plugin for OAS Imports in the Factory Manager:
 
 <img width="1042" alt="OAS Import" src="https://github.com/user-attachments/assets/cc6c45f2-c3fb-4f90-bd3d-dd7518918916" />
 
@@ -14,21 +14,21 @@ It's available because the Application OAS_Base has been imported:
 
 <img width="967" alt="OAS_Base Application" src="https://github.com/user-attachments/assets/7bc6ddd2-1483-4162-aa89-f155ef011059" />
 
-## Implementing a new plugin
+## Implementing a new Plugin
 
-Creating a plugin involves two main steps:
-1. Registering the plugin in Xyna
+Creating a Plugin involves two main steps:
+1. Registering the Plugin in Xyna
 2. Implementing the GUI
 
-### Registering the plugin
+### Registering the Plugin
 
 New plugins must be registered via the `PluginManagement` class in the ZetaFramework application. A recommended approach is:
 1. Creating a new Workspace that depends on `ZetaFramework` (see [[Workspace Management|Workspace Management in the Factory Manager]] for details)
 2. In that Workspace, adding a new Service Group (or, alternatively, a Filter)
-3. Registering/unregistering the plugin in the Service Group
+3. Registering/unregistering the Plugin in the Service Group
 4. Making sure the deployment order is correct
 
-It’s best practice to register the plugin in `onDeployment()` and unregister it in `onUndeployment()`, ensuring the plugin is available during the lifetime of the Service Group (or Filter).
+It’s best practice to register the Plugin in `onDeployment()` and unregister it in `onUndeployment()`, ensuring the Plugin is available during the lifetime of the Service Group (or Filter).
 
 The following example shows how to add a Plugin that creates a new section for the Factory Manager.
 
@@ -82,17 +82,17 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 The members of `Plugin` have the following meaning:
 * `navigationEntryLabel` Label of the entry in the GUI
 * `navigationEntryName` Name of the entry
-* `definitionWorkflowFQN` The FQN of the Workflow that is used via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI) to define the GUI for the plugin
+* `definitionWorkflowFQN` The FQN of the Workflow that is used via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI) to define the GUI for the Plugin
 * `pluginRTC` The [[Runtime Context]] from which `definitionWorkflowFQN` is to be executed
-* `path` Defines the path in Xyna where the plugin is to be shown. For details, see the following section.
+* `path` Defines the path in Xyna where the Plugin is to be shown. For details, see the following section.
 
-This will make a plugin available in Xyna restarting the GUI.
+This will make a Plugin available in Xyna restarting the GUI.
 
 #### Plugin Path
 
-The member `path`, specified in the `Plugin.Builder` object, defines where a plugin is to be shown. It can be one of the following:
+The member `path`, specified in the `Plugin.Builder` object, defines where a Plugin is to be shown. It can be one of the following:
 
-* `manager` The plugin is shown as a new section in the Factory Manager
+* `manager` The Plugin is shown as a new section in the Factory Manager
 
 * Plugins for sections of the Process Modeller:
   * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
@@ -128,7 +128,7 @@ The paths for Exception Types and Service Groups are analogous to the ones for D
 <img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
 
 #### Ensuring availability of Plugin Management
-To make sure the Plugin Management has already been deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
+To make sure the Plugin Management has already been deployed at the time the Service Group (or Filter) with the Plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
 
 ```xml
 <DataType xmlns="http://www.gip.com/xyna/xdev/xfractmod" Version="1.8" TypeName="DataTypeRoleServices" TypePath="xmcp" Label="Data Type Role Services" IsAbstract="false">
@@ -146,7 +146,7 @@ To make sure the Plugin Management has already been deployed at the time the Ser
 ```
 
 ### Implementing the GUI
-The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined during the registration of the plugin (for details, see above):
+The GUI components of a Plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined during the registration of the Plugin (for details, see above):
 
 ```java
 private Plugin createPlugin() {
