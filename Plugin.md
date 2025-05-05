@@ -1,5 +1,3 @@
-# !!! WORK IN PROGRESS !!!
-
 Plugins can be used to add features to the Xyna Modeller. It’s possible to either use the ones provided with Xyna or create own plugins.
 
 A plugin can add a new section to the Factory Manager or introduce custom functionality to the Process Modeller.
