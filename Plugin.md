@@ -105,6 +105,17 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
   * `modeller/workflow` Plugin for Workflows
     * `modeller/workflow/mapping` Plugin for Mappings in Workflows
 
+#### Ensuring availability of Plugin Management
+To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is deployed, an `AdditionalDependency` meta tag has to be added to the XML:
+
+```xml
+    <Meta>
+      <AdditionalDependencies>
+        <Datatype>xmcp.forms.plugin.PluginManagement</Datatype>
+      </AdditionalDependencies>
+    </Meta>
+```
+
 ### Implementing the GUI
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined in the registration of the plugin (for details, see above):
 
@@ -127,6 +138,3 @@ The corresponding Workflow could look something like this:
 This would give you a new section for Data Types in which you can set whether it is used for the backend or the frontend:
 
 <img width="769" alt="DT Modeller Plugin" src="https://github.com/user-attachments/assets/43de972e-c2c5-42c2-8fca-8c3bf105233b" />
-
-## To-do
-To-do: AdditionalDependencies
