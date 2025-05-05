@@ -90,7 +90,7 @@ This will make a plugin available in Xyna after you restart the GUI.
 
 #### Plugin Path
 
-The member `path`, specified in the `Plugin.Builder` object, defines where a plugin is to be shown. It can be on of the following:
+The member `path`, specified in the `Plugin.Builder` object, defines where a plugin is to be shown. It can be one of the following:
 * `manager` The plugin is shown as a new section in the Factory Manager
 
 * Plugins for sections of the Process Modeller:
