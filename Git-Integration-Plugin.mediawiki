@@ -4,9 +4,16 @@ In order to work with the Git Integration Plugin, two major steps need to be don
 # Setting up Git repository and pushing the files necessary for developement in a [[Workspace]]
 # Adding the Workspace Connection with the Plugin
 
-==Setting up Git Repository==
+==Setting up Git repository==
 
-to do
+To setup the repository, the following steps are necessary:
+
+===Create a Workspace===
+Create the Workspace you want to share and optionally add Workflows, etc. to it.
+
+# Create a Workspace configuration
+
+To make it possible 
 
 ==Adding Workspace Connection==
 
