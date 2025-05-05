@@ -100,6 +100,32 @@ The paths for Exception Types and Service Groups are analogous to the ones for D
 
 <img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
 
+* `manager` The plugin is shown as a new section in the Factory Manager
+
+* Plugins for sections of the Process Modeller:
+  * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
+    * `modeller/datatype/documentation` Shown in the the documentation area of a Data Type
+    * `modeller/datatype/methods` Member methods section
+      * `modeller/datatype/methods/documentation` Documentation area of the methods
+      * `modeller/datatype/methods/implementation` Implementaiton area of the methods
+    * `modeller/datatype/members` Member variables section
+      * `modeller/datatype/members/documentation` Documentation area of the member variables
+    * `modeller/datatypes/rightnav` to do
+
+  * `modeller/exception` New tab in Exception Types
+    * `modeller/exception/documentation` Documentation area of a Execption Type
+    * `modeller/exception/members` Member variables section
+      * `modeller/exception/members/documentation` Documentation area of the member variables
+
+  * `modeller/servicegroup` New tab in Service Groups
+    * `modeller/servicegroup/documentation` Documentation area of a Service Group
+    * `modeller/servicegroup/methods` Methods section
+      * `modeller/servicegroup/methods/documentation` Documentation area of the methods
+      * `modeller/servicegroup/methods/implementation` Implementaiton area of the methods
+  * Plugins for Workflows:
+    * `modeller/workflow/mapping` Plugins for Mappings in Workflows
+  * `datatypes/navbar` Plugins for the [[Factory-Navigation]]
+
 #### Ensuring availability of Plugin Management
 To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
 
