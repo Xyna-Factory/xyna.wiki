@@ -19,7 +19,6 @@ Creating a plugin involves two main steps:
 2. Implementing the GUI
 
 ### Registering the plugin
-New plugins must be registered in Xyna via the `PluginManagement` class in the `ZetaFramework` application. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. This way, the Service Group can also contain further Services to be used in the implementation of the plugin. Alternatively, it's also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
 
 New plugins must be registered via the `PluginManagement` class in the ZetaFramework application. A recommended approach is:
 1. Creating a new Workspace that depends on `ZetaFramework` (see [[Workspace Management|Workspace Management in the Factory Manager]] for details)
