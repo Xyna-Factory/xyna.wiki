@@ -112,7 +112,7 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
     * `modeller/servicegroup/methods` Methods section
       * `modeller/servicegroup/methods/documentation` Documentation area of the methods
       * `modeller/servicegroup/methods/implementation` Implementaiton area of the methods
-  * `modeller/workflow` Plugin for Workflows
+  * Plugin for Workflows:
     * `modeller/workflow/mapping` Plugin for Mappings in Workflows
 
 #### Ensuring availability of Plugin Management
