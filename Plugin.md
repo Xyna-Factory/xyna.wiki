@@ -114,8 +114,7 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
     * `modeller/servicegroup/methods` Methods section
       * `modeller/servicegroup/methods/documentation` Documentation area of the methods
       * `modeller/servicegroup/methods/implementation` Implementaiton area of the methods
-  * Plugins for Workflows:
-    * `modeller/workflow/mapping` Plugins for Mappings in Workflows
+  * `modeller/workflow/mapping` Plugins for Mappings in Workflows
   * `datatypes/navbar` Plugins for the [[Factory-Navigation]]
 
 The paths correspond to the following locations:
