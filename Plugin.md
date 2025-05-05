@@ -110,18 +110,14 @@ To make sure the Plugin Management is deployed at the time the Service Group (or
 
 ```xml
 <DataType xmlns="http://www.gip.com/xyna/xdev/xfractmod" Version="1.8" TypeName="DataTypeRoleServices" TypePath="xmcp" Label="Data Type Role Services" IsAbstract="false">
-
   […]
-
   <Service Label="ConstraintMgmt" TypeName="ConstraintMgmt">
     <Meta>
       <AdditionalDependencies>
         <Datatype>xmcp.forms.plugin.PluginManagement</Datatype>
       </AdditionalDependencies>
     </Meta>
-
     […]
-
   </Service>
 </DataType>
 
