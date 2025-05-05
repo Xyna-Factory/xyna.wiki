@@ -115,7 +115,7 @@ The following packages are installed based on the Docker image "oraclelinux:8/9"
 
 ====Ubuntu 22.04/24.04====
 
-The following packages are installed based on the Docker image "ubuntu:22.04":
+The following packages are installed based on the Docker image "ubuntu:22.04/24.04":
 
   # ssh user root
   apt -y update
