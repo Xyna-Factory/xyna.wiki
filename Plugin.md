@@ -126,7 +126,7 @@ The corresponding Workflow could look something like this:
 
 This would give you a new section for Data Types:
 
-<img width="770" alt="DT Modeller Plugin" src="https://github.com/user-attachments/assets/a9bad4c8-db8d-482f-889f-96f08657ac0c" />
+<img width="769" alt="DT Modeller Plugin" src="https://github.com/user-attachments/assets/43de972e-c2c5-42c2-8fca-8c3bf105233b" />
 
 ## To-do
 To-do: AdditionalDependencies
