@@ -101,6 +101,7 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
       * `modeller/datatype/methods/implementation` Implementaiton area of the methods
     * `modeller/datatype/members` Member variables section
       * `modeller/datatype/members/documentation` Documentation area of the member variables
+    * `modeller/datatypes/rightnav` to do
 
   * `modeller/exception` New tab in Exception Types
     * `modeller/exception/documentation` Documentation area of a Execption Type
