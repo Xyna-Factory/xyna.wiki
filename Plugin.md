@@ -118,6 +118,8 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
     * `modeller/workflow/mapping` Plugins for Mappings in Workflows
   * `datatypes/navbar` Plugins for the [[Factory-Navigation]]
 
+The paths correspond to the following locations:
+
 <img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
 <img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
 <img width="1920" alt="Paths 3" src="https://github.com/user-attachments/assets/23233478-bffb-4b3a-85b5-e808779d9469" />
