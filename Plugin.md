@@ -120,6 +120,9 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
 <img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
 <img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
 <img width="1920" alt="Paths 3" src="https://github.com/user-attachments/assets/23233478-bffb-4b3a-85b5-e808779d9469" />
+
+The paths for Exception Types and Service Groups are analogous to the ones for Data Types and start with `modeller/exception` and `modeller/servicegroup` respectively. However, there are no Services in Exception Types and now member variables in Service Groups.
+
 <img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
 
 #### Ensuring availability of Plugin Management
