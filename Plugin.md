@@ -91,31 +91,6 @@ This will make a plugin available in Xyna restarting the GUI.
 #### Plugin Path
 
 The member `path`, specified in the `Plugin.Builder` object, defines where a plugin is to be shown. It can be one of the following:
-* `manager` The plugin is shown as a new section in the Factory Manager
-
-* Plugins for sections of the Process Modeller:
-  * `modeller/datatype` A new tab is shown when editing a Data Type in the Process Modeller
-    * `modeller/datatype/documentation` Shown in the the documentation area of a Data Type
-    * `modeller/datatype/methods` Member methods section
-      * `modeller/datatype/methods/documentation` Documentation area of the methods
-      * `modeller/datatype/methods/implementation` Implementaiton area of the methods
-    * `modeller/datatype/members` Member variables section
-      * `modeller/datatype/members/documentation` Documentation area of the member variables
-
-  * `modeller/exception` New tab in Exception Types
-    * `modeller/exception/documentation` Documentation area of a Execption Type
-    * `modeller/exception/members` Member variables section
-      * `modeller/exception/members/documentation` Documentation area of the member variables
-
-  * `modeller/servicegroup` New tab in Service Groups
-    * `modeller/servicegroup/documentation` Documentation area of a Service Group
-    * `modeller/servicegroup/methods` Methods section
-      * `modeller/servicegroup/methods/documentation` Documentation area of the methods
-      * `modeller/servicegroup/methods/implementation` Implementaiton area of the methods
-  * Plugins for Workflows:
-    * `modeller/workflow/mapping` Plugin for Mappings in Workflows
-  * Plugins for the [[Factory-Navigation]]:
-   * `datatypes/rightnav` to do
 
 <img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
 <img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
