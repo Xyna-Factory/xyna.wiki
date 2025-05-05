@@ -101,7 +101,6 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
       * `modeller/datatype/methods/implementation` Implementaiton area of the methods
     * `modeller/datatype/members` Member variables section
       * `modeller/datatype/members/documentation` Documentation area of the member variables
-    * `modeller/datatypes/rightnav` to do
 
   * `modeller/exception` New tab in Exception Types
     * `modeller/exception/documentation` Documentation area of a Execption Type
@@ -115,6 +114,8 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
       * `modeller/servicegroup/methods/implementation` Implementaiton area of the methods
   * Plugins for Workflows:
     * `modeller/workflow/mapping` Plugin for Mappings in Workflows
+  * Plugins for the Navigation bar:
+   * `datatypes/rightnav` to do
 
 #### Ensuring availability of Plugin Management
 To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
