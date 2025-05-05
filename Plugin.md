@@ -117,6 +117,11 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
   * Plugins for the [[Factory-Navigation]]:
    * `datatypes/rightnav` to do
 
+<img width="1920" alt="Paths 1" src="https://github.com/user-attachments/assets/980a0ca9-4e03-4733-ada0-f9fdae0ef5ce" />
+<img width="1920" alt="Paths 2" src="https://github.com/user-attachments/assets/39f0a322-25f6-439f-9817-ff10453e1dd9" />
+<img width="1920" alt="Paths 3" src="https://github.com/user-attachments/assets/23233478-bffb-4b3a-85b5-e808779d9469" />
+<img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
+
 #### Ensuring availability of Plugin Management
 To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
 
