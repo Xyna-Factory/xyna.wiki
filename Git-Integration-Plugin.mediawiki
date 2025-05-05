@@ -2,6 +2,12 @@ The Git Integration [[Plugin]] (contained in the [[Application]] <code>GitIntegr
 
 In order to work with the Git Integration Plugin, two major steps need to be done:
 # Setting up Git repository and pushing the files necessary for developement in a [[Workspace]]
-# Using the Plugin connect to the remote Workspace
+# Adding the Workspace Connection with the Plugin
 
-==Setting up Git repository==
+==Setting up Git Repository==
+
+to do
+
+==Adding Workspace Connection==
+
+to do
