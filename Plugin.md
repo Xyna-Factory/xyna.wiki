@@ -109,19 +109,13 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined in the registration of the plugin (for details, see above):
 
 ```java
-public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploymentTask {
+private Plugin createPMODPlugin() {
+  […]
+  Plugin.Builder plugin = new Plugin.Builder();
+  plugin.definitionWorkflowFQN("xmcp.dtroles.pmod.GetRoleDefinition");
   […]
 
-  private Plugin createPMODPlugin() {
-    […]
-    Plugin.Builder plugin = new Plugin.Builder();
-    plugin.definitionWorkflowFQN("xmcp.dtroles.pmod.GetRoleDefinition");
-    […]
-
-    return plugin.instance();
-  }
-
-  […]
+  return plugin.instance();
 }
 ```
 
