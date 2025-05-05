@@ -128,7 +128,7 @@ The paths for Exception Types and Service Groups are analogous to the ones for D
 <img width="1920" alt="Paths 4" src="https://github.com/user-attachments/assets/9ebd5374-05f1-4fb0-86fe-61fcb9df2a8b" />
 
 #### Ensuring availability of Plugin Management
-To make sure the Plugin Management is deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
+To make sure the Plugin Management has already been deployed at the time the Service Group (or Filter) with the plugin is being deployed, an `AdditionalDependency` meta tag has to be added to the XML of the Service Group / Filter:
 
 ```xml
 <DataType xmlns="http://www.gip.com/xyna/xdev/xfractmod" Version="1.8" TypeName="DataTypeRoleServices" TypePath="xmcp" Label="Data Type Role Services" IsAbstract="false">
