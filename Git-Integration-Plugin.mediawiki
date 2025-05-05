@@ -11,9 +11,10 @@ To setup the repository, the following steps are necessary:
 ===Create a Workspace===
 Create the Workspace you want to share and optionally add Workflows, etc. to it.
 
-# Create a Workspace configuration
+===Create a Workspace configuration===
 
-To make it possible 
+The plugin needs one or more configuration file that contain meta information about the workspace. These can be created via the CLI, using the command
+<code>createworkspacexml</code>. There are two variants of configuration file you can create.
 
 ==Adding Workspace Connection==
 
