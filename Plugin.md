@@ -10,6 +10,10 @@ The following screenshot shows the plugin for OAS Imports in the Factory Manager
 
 <img width="1042" alt="OAS Import" src="https://github.com/user-attachments/assets/cc6c45f2-c3fb-4f90-bd3d-dd7518918916" />
 
+It's available because the Application OAS_Base has been imported:
+
+<img width="967" alt="OAS_Base Application" src="https://github.com/user-attachments/assets/7bc6ddd2-1483-4162-aa89-f155ef011059" />
+
 ## Implementing a new plugin
 
 Creating a plugin involves two main steps:
