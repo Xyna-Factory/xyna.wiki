@@ -2,6 +2,7 @@ Plugins can be used to add features to the Xyna Modeller. It’s possible to eit
 
 A plugin can add a new section to the Factory Manager or introduce custom functionality to the Process Modeller.
 
+==Using bla==
 ## Using an existing plugin
 
 Plugins are distributed as part of an [[Application]]. To install a plugin, it’s sufficient to import the corresponding Application and restart the GUI in the browser.
