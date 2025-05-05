@@ -1,0 +1,3 @@
+The Git Integration [[Plugin]] provides functionality to connect a Workspace with a Git repository and coordinate joint developement.
+
+to do
