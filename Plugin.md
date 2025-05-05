@@ -9,7 +9,7 @@ Plugins are distributed as part of an [[Application]]. To install a plugin, itâ€
 
 The following screenshot shows the plugin for OAS Imports in the Factory Manager:
 
-<img width="974" alt="OAS Import" src="https://github.com/user-attachments/assets/adcd7f3a-3f74-4330-8879-e96e139053fa" />
+<img width="1042" alt="OAS Import" src="https://github.com/user-attachments/assets/cc6c45f2-c3fb-4f90-bd3d-dd7518918916" />
 
 ## Implementing a new plugin
 
