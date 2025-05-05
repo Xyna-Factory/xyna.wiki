@@ -122,4 +122,4 @@ private Plugin createPMODPlugin() {
 
 The corresponding Workflow could look something like this:
 
-<img width="911" alt="WF-defined UI for PMOD Plugin" src="https://github.com/user-attachments/assets/44d331dd-a15f-4745-81f2-bffba9140128" />
+<img width="1286" alt="WF to define Plugin for Data Type Modeller" src="https://github.com/user-attachments/assets/276132a7-386c-45cd-86c1-9b2699d81c1d" />
