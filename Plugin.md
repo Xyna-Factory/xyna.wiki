@@ -16,7 +16,7 @@ The following screenshot shows the plugin for OAS Imports in the Factory Manager
 To create a plugin, two steps are necessary:
 
 ### Registering the plugin
-A new plugin needs to be registered in Xyna via the class `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. It would also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
+A new plugin needs to be registered in Xyna via the class `PluginManagement`, which is contained in the application `ZetaFramework`. A recommended way to implement a plugin is by creating a new [[Workspace]] with `ZetaFramework` as a dependency (see [[Workspace Management|Workspace Management in the Factory Manager]] for details) and registering the plugin in the code of a new [[Service Group]] within that Workspace. This way, the Service Group can also contain further Services to be used in the implementation of the plugin. Alternatively, it's also be possible to register a plugin via the implementation of a [[Filter]] instead of a Service Group.
 
 To make sure the plugin is available during the lifetime of this Service Group (or Filter), adding the plugin registration to the method `onDeployment()` is good practice. You also have to unregister it, which should be done in `onUndeployment()`.
 
