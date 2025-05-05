@@ -7,7 +7,7 @@ To get the required BundleItem follow the instructions of the ReadMe in [[Instal
 |+Prerequisites
 ! What !! Version
 |-
-| OS || Oracle Linux or RHEL 8.x/9.x, Ubuntu 22.x 64bit
+| OS || Oracle Linux or RHEL 8.x/9.x, Ubuntu 22.04/24.04 64bit
 |- 
 | RAM || 1024 MB is minimum
 |-
