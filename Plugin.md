@@ -135,7 +135,7 @@ To make sure the Plugin Management is deployed at the time the Service Group (or
 ```
 
 ### Implementing the GUI
-The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined in the registration of the plugin (for details, see above):
+The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined during the registration of the plugin (for details, see above):
 
 ```java
 private Plugin createPlugin() {
