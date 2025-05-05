@@ -1,3 +1,5 @@
+=WORK IN PROGRESS=
+
 The Git Integration [[Plugin]] (contained in the [[Application]] <code>GitIntegration</code>) provides functionality to connect a Workspace with a Git repository and coordinate joint developement.
 
 In order to work with the Git Integration Plugin, two major steps need to be done:
