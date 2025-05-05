@@ -32,19 +32,19 @@ public class DataTypeRoleServicesServiceOperationImpl implements ExtendedDeploym
 
   public void onDeployment() throws XynaException {
     […]
-    xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
+    xmcp.forms.plugin.Plugin plugin = createPlugin();
     xmcp.forms.plugin.PluginManagement.registerPlugin(plugin);
     […]
   }
 
   public void onUndeployment() throws XynaException {
     […]
-    xmcp.forms.plugin.Plugin plugin = createFMANPlugin();
+    xmcp.forms.plugin.Plugin plugin = createPlugin();
     xmcp.forms.plugin.PluginManagement.unregisterPlugin(plugin);
     […]
   }
 
-  private Plugin createFMANPlugin() {
+  private Plugin createPlugin() {
     String entryName = "Role Usage Violations";
 
     RuntimeContext rtc = getOwnRtc();
@@ -109,7 +109,7 @@ The member `path`, specified in the `Plugin.Builder` object, defines where a plu
 The GUI components of a plugin are to be implemented via [Workflow-defined UI](https://github.com/Xyna-Factory/xyna-zeta/wiki/Workflow%E2%80%90defined-UI). The Workflow being called is defined in the registration of the plugin (for details, see above):
 
 ```java
-private Plugin createPMODPlugin() {
+private Plugin createPlugin() {
   […]
   Plugin.Builder plugin = new Plugin.Builder();
   plugin.definitionWorkflowFQN("xmcp.dtroles.pmod.GetRoleDefinition");
