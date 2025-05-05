@@ -17,7 +17,7 @@ It's available because the Application OAS_Base has been imported:
 ## Implementing a new plugin
 
 Creating a plugin involves two main steps:
-1. Registering the plugin
+1. Registering the plugin in Xyna
 2. Implementing the GUI
 
 ### Registering the plugin
