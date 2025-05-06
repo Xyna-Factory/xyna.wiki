@@ -17,7 +17,7 @@ On the [[CLI]]
 * In <code>server/server.policy</code> near the end of the file, but before <code>permission com.gip.xyna.XynaUsagePermission</code>, add the following lines:
 
 <code>permission java.nio.file.LinkPermission "symbolic";
-permission java.lang.RuntimePermission "accessUserInformation";</code>
+ permission java.lang.RuntimePermission "accessUserInformation";</code>
 
 
 ==Setting up Git repository==
