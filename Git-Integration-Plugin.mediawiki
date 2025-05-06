@@ -1,22 +1,29 @@
 =WORK IN PROGRESS=
 
-The Git Integration [[Plugin]] (contained in the [[Application]] <code>GitIntegration</code>) provides functionality to connect a Workspace with a Git repository and coordinate joint developement.
+The Git Integration [[Plugin]] provides functionality to connect a Workspace with a Git repository and coordinate joint developement.
 
-In order to work with the Git Integration Plugin, two major steps need to be done:
-# Setting up Git repository and pushing the files necessary for developement in a [[Workspace]]
+In order to work with the Git Integration Plugin, three major steps need to be done:
+# Installung the Plugin
+# Setting up a Git repository and pushing the files necessary for shared developement
 # Adding the Workspace Connection with the Plugin
+
+==Importing
+To install the Plugin, these steps are necessary:
+* Import the [[Application]] <code>GitIntegration</code>
+* todo
 
 ==Setting up Git repository==
 
 To setup the repository, the following steps are necessary:
 
-===Create a Workspace===
-Create the Workspace you want to share and optionally add Workflows, etc. to it.
+===Creating a Workspace===
+Create the [[Workspace]] you want to share and optionally add Workflows, etc. to it.
 
-===Create a Workspace configuration===
+===Creating Workspace configuration files===
 
-The plugin needs one or more configuration file that contain meta information about the workspace. These can be created via the CLI, using the command
-<code>createworkspacexml</code>. There are two variants of configuration file you can create.
+The Plugin needs configuration files in the repository that contain meta information about the Workspace. These can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which these meta information can be stored:
+* <code>createworkspacexml</code> all information in one file, called <code>workspace.xml</code>
+* distributed among multiple files
 
 ==Adding Workspace Connection==
 
