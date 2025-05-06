@@ -14,11 +14,13 @@ The following chapters describe how to implement those steps.
 On the [[CLI]]
 * <code>.\xynafactory.sh importapplication GitIntegration.VERSION</code> Import a current version of the [[Application]] <code>GitIntegration</code>
 * <code>.\xynafactory.sh stop</code> Stop the Factory
-* In <code>server/server.policy</code> near the end of the file, but before <code>permission com.gip.xyna.XynaUsagePermission</code>, add the following lines:
+* In <code>server/server.policy</code>, near the end of the file, but before <code>permission com.gip.xyna.XynaUsagePermission</code>, add the following lines:
 <code>permission java.nio.file.LinkPermission "symbolic";</code>
 
 <code>permission java.lang.RuntimePermission "accessUserInformation";</code>
 * <code>.\xynafactory.sh start</code> Start the Factory
+* <code>XynaBlackEdition/install_black_edition.sh -b</code> In the directory with the Xyna installer, reinstall the bash completion to make new CLI commands from plugin available for auto completion via tab key
+* <code>source ~/.bashrc</code> Rerun .bashrc (or restart console) to make code completion available
 
 ==Setting up Git repository==
 
