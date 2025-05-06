@@ -1,18 +1,18 @@
 =WORK IN PROGRESS=
 
-The Git Integration [[Plugin]] provides functionality to connect a Workspace with a Git repository and coordinate joint developement.
+The Git Integration [[Plugin]] provides functionality to connect a Workspace with a Git repository and coordinate shared developement.
 
 In order to work with the Git Integration Plugin, three major steps need to be done:
-# Installung the Plugin
-# Setting up a Git repository and pushing the files necessary for shared developement
-# Adding the Workspace Connection with the Plugin
+# Installing the Plugin
+# Setting up a Git repository
+# Configuring the Workspace connection with the Plugin
 
-The following chapters describe how to do those steps.
+The following chapters describe how to implement those steps.
 
 ==Installing the Plugin==
 
 * Import a current version of the [[Application]] <code>GitIntegration</code>
-* 
+* Restart the Xyna Factory
 
 ==Setting up Git repository==
 
