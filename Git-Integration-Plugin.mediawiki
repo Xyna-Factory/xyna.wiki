@@ -7,10 +7,12 @@ In order to work with the Git Integration Plugin, three major steps need to be d
 # Setting up a Git repository and pushing the files necessary for shared developement
 # Adding the Workspace Connection with the Plugin
 
-==Importing
-To install the Plugin, these steps are necessary:
-* Import the [[Application]] <code>GitIntegration</code>
-* todo
+The following chapters describe how to do those steps.
+
+==Installing the Plugin==
+
+* Import a current version of the [[Application]] <code>GitIntegration</code>
+* 
 
 ==Setting up Git repository==
 
