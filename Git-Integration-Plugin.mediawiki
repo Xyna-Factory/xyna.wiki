@@ -26,13 +26,13 @@ On the [[CLI]]
 
 To setup the repository, the following steps are necessary:
 
-===Creating a Workspace===
+===Creating Workspace===
 Create the [[Workspace]] you want to share and optionally add Workflows, etc. to it.
 
 ===Creating Workspace configuration files===
 
 The Plugin needs configuration files in the repository that contain meta information about the Workspace. These can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which these meta information can be stored:
-* <code>createworkspacexml</code> all information in one file, called <code>workspace.xml</code>
+* <code>./xynafactory.sh createworkspacexml -workspaceName NAME - </code> all information in one file, called <code>workspace.xml</code>
 * distributed among multiple files
 
 ==Adding Workspace Connection==
