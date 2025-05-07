@@ -40,9 +40,11 @@ Variant (2) is only recommended for small Workspaces.
 * <code>git init</code> Initialize a new repository
 * Create a folder for a client repository, e.g. <code>xyna_001/repositories/clients/client1</code> and switch to it
 * Clone repository to be used by a client: <code>git clone file://[...]/repositories/server/my_repo</code>
-* In case you haven't set up your user, yet:
+* Switch to the correct branch, e.g. <code>git checkout -b main</code>
+* In case you haven't set up your Git user, yet:
 ** <code>git config --local user.email "MAIL_ADDRESS"</code> with your e-mail-address substituted for MAIL_ADDRESS
 ** <code>git config --local user.name "NAME"</code> with your name substituted for NAME
+
 
 ==Adding Workspace Connection==
 
