@@ -35,6 +35,12 @@ The Plugin needs one or more configuration files in the repository, containing m
 
 Variant (2) is only recommended for small Workspaces.
 
+===Creating the Git repository===
+* Create a folder for the server repository, e.g. <code>xyna_001/repositories/server/my_repo</code> and switcht to it
+* <code>git init</code> Initialize a new repository
+* Create a folder for a client repository, e.g. <code>xyna_001/repositories/clients/client1</code> and switch to it
+* Clone to do
+
 ==Adding Workspace Connection==
 
 to do
