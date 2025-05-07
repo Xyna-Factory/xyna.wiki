@@ -11,7 +11,7 @@ The following chapters describe how to implement those steps.
 
 ==Installing the Plugin==
 
-* <code>.\xynafactory.sh importapplication GitIntegration.VERSION</code> via [[CLI]] Import a current version of the [[Application]] <code>GitIntegration</code>
+* <code>.\xynafactory.sh importapplication GitIntegration.VERSION</code> via [[CLI]]: Import a current version of the [[Application]] <code>GitIntegration</code>
 * <code>.\xynafactory.sh stop</code> Stop the Factory
 * In <code>server/server.policy</code>, near the end of the file, but before <code>permission com.gip.xyna.XynaUsagePermission</code>, add the following lines:
 <code>permission java.nio.file.LinkPermission "symbolic";</code>
