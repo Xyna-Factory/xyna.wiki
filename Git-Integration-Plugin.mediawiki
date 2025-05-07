@@ -55,5 +55,4 @@ Variant (2) is only recommended for small Workspaces.
 *** <code>git push</code>
 
 ==Adding Workspace Connection==
-
-to do
+* <code>./xynafactory.sh removeworkspace -workspaceName "Bla" -c</code> If you already have the Workspace in your Factory, delete it to be able to re-add it via the Plugin as a connected repository
