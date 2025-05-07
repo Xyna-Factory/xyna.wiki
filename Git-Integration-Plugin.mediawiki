@@ -32,8 +32,8 @@ Create the [[Workspace]] you want to share and optionally add Workflows, etc. to
 ===Creating Workspace configuration files===
 
 The Plugin needs one or more configuration files in the repository, containing meta data about the Workspace. These can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which this information can be stored:
-# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files, being stored in revisions/rev_XY/config. Force (-f) is necessary, because the Workspace is not connected, yet.
-# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f</code> All meta data will be stored in one file, called workspace.xml. 
+# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files (workspace.xml and others), being stored in revisions/rev_XY/config. Force (-f) is necessary, because the Workspace is not connected, yet.
+# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f</code> All meta data will be stored in one file: workspace.xml. 
 
 Variant (2) is only recommended for small Workspaces.
 
