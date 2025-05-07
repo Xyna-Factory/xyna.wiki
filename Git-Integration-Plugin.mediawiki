@@ -11,8 +11,7 @@ The following chapters describe how to implement those steps.
 
 ==Installing the Plugin==
 
-On the [[CLI]]
-* <code>.\xynafactory.sh importapplication GitIntegration.VERSION</code> Import a current version of the [[Application]] <code>GitIntegration</code>
+* <code>.\xynafactory.sh importapplication GitIntegration.VERSION</code> via [[CLI]] Import a current version of the [[Application]] <code>GitIntegration</code>
 * <code>.\xynafactory.sh stop</code> Stop the Factory
 * In <code>server/server.policy</code>, near the end of the file, but before <code>permission com.gip.xyna.XynaUsagePermission</code>, add the following lines:
 <code>permission java.nio.file.LinkPermission "symbolic";</code>
@@ -28,7 +27,7 @@ To setup the repository, the following steps are necessary:
 
 ===Creating Workspace configuration files===
 
-If not already done, create the [[Workspace]] you want to share and optionally add Workflows and other [[XMOM-Object]]s to it.
+If not already done, create the [[Workspace]] you want to share and optionally add Workflows and other [[XMOM-Object|XMOM-Objects]] to it.
 
 The Plugin needs one or more configuration files in the repository, containing meta data about the Workspace. These can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which this information can be stored:
 # <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files (workspace.xml and others), being stored in revisions/rev_XY/config. Force (-f) is necessary, because the Workspace is not connected, yet.
