@@ -28,7 +28,7 @@ To setup the repository, the following steps are necessary:
 
 ===Creating Workspace configuration files===
 
-If not already done, create the [[Workspace]] you want to share and optionally add Workflows, etc. to it.
+If not already done, create the [[Workspace]] you want to share and optionally add Workflows and other [[XMOM-Object]]s to it.
 
 The Plugin needs one or more configuration files in the repository, containing meta data about the Workspace. These can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which this information can be stored:
 # <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files (workspace.xml and others), being stored in revisions/rev_XY/config. Force (-f) is necessary, because the Workspace is not connected, yet.
