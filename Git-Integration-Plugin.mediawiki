@@ -117,5 +117,7 @@ You can trigger a comparison between the Workspace-XML in your local repository 
 
 <img width="1179" alt="05 Manage Config" src="https://github.com/user-attachments/assets/c0f00b8b-562b-4ea3-9ceb-d1e572ee2bc7" />
 
+Here you can resolve the conflict by deleting the additional dependency that you have in your local Workspace Configuration. That would reset your local changes. Alternatively, you can click <code>Overwriter workspace-xml with current config</code> which will persist the Workspace Configuration from your Factory in the Workspace-XML in your local repository, leading to a new status <code>Remote changes</code>. You can then push those changes via the button <code>push</code>.
+
 ==Refresh Workspace==
 To do
