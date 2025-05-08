@@ -112,7 +112,10 @@ The shown Workspace Xml Status can be one of the following:
 * <code>Remote changes</code> There are differences between the remote Workspace-XML and the negotiating Workspace-XML that is stored in your local repository.
 * <code>Synchronous</code> There are no differences.
 
-You can trigger a new comparison between the 
+You can trigger a comparison between the Workspace-XML in your local repository and the Configuration of your local Workspace via the button <code>Compare workspace-xml and current config</code>. In case this will lead to a status other than <code>Synchronous</code>, you will get a difference list. For instance, changing a Requirement of your Workspace would lead to this situation. Clicking the button <code>Show</code> in that list will let you handle this difference, as shown in the following screenshot.
+
+
+<img width="1179" alt="05 Manage Config" src="https://github.com/user-attachments/assets/c0f00b8b-562b-4ea3-9ceb-d1e572ee2bc7" />
 
 ==Refresh Workspace==
 To do
