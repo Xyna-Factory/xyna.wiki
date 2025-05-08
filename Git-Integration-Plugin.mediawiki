@@ -72,7 +72,7 @@ Next, you can add the Workspace connection - either via the CLI command <code>ad
 <img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/35074cd2-f1b1-4d3b-aaf5-bef29829d040" />
 After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the Factory Manager, you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
 
-The content of a connected Workspace is '''not''' stored in a directory in revisions/rev_REVISION. Instead, it is stored in the local repository you specified during adding and revisions/rev_REVISION is just a symbolic link.
+'''Hint''': The content of a connected Workspace is '''not''' stored in a directory in revisions/rev_REVISION. Instead, it is stored in the local repository you specified during adding and revisions/rev_REVISION is just a symbolic link.
 
 ===Removing a Workspace Connection===
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
