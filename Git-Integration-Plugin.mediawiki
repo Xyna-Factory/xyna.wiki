@@ -78,7 +78,7 @@ In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has setti
 * [[Order Input Source|Order Input Sources]]
 * [[Order Type|Order Types]]
 * Setup for [[Storable|Storables]] (which DB tables/columns to use)
-* Data Types that are implemented  (-> nur 'referenzen') => also für services, die über ein java-Projekt implementiert sind
+* References to  Data Types that are implemented  (-> nur 'referenzen') => also für services, die über ein java-Projekt implementiert sind
 
 ==Refresh Workspace==
 To do
