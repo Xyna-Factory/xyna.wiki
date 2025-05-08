@@ -58,10 +58,10 @@ Variant (2) is only recommended for small Workspaces.
 If you already have the Workspace in your Factory, delete it to be able to re-add it via the Plugin as a connected repository:
 <code>./xynafactory.sh removeworkspace -workspaceName "WORKSPACE_NAME" -c</code> with <code>WORKSPACE_NAME</code> substituted by the name of your Workspace
 
-Next, you can add the Workspace connection in the GUI, as shown in the following screenshots:
+Next, you can add the Workspace connection - either via the CLI command <code>addrepositoryconnection</code> or in the [[Xyna Factory Manager|Factory Manager]], as shown in the following screenshots:
 
 <img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/35074cd2-f1b1-4d3b-aaf5-bef29829d040" />
-After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the [[Xyna Factory Manager]], you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
+After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the Factory Manager, you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
 
 ==Removing a Workspace Connection==
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
