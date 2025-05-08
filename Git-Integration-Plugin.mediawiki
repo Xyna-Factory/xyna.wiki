@@ -69,9 +69,8 @@ In case you need to remove a Workspace Connection, you have to do this via the C
 <code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
 
 ==Workspace Configuration==
-!!! TODO !!!
+In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the so-called Workspace Configuration. These settings are:
 
-In addition to the [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the Workspace Configuration. These settings are:
 * [[Requirement|Runtime Context Requirements]]
 * [[Application Definition|Application Definitions]]
 * [[Trigger|Trigger and Trigger Istances]]
