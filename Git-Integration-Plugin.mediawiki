@@ -30,7 +30,7 @@ To setup the repository, the following steps are necessary:
 If not already done, create the [[Workspace]] you want to share and optionally add Workflows and other [[XMOM-Object|XMOM-Objects]] to it.
 
 The Plugin needs a serialized version of the [[Git-Integration-Plugin#Workspace Configuration|Workspace Configuration]] written into one or more files to be committed to the repository. This is necessary for comparing the condition of the local and the remote version of the Workspace, as explained in TODO. These files can be created via the CLI, using the command <code>createworkspacexml</code>. There are two variants in which this information can be stored:
-# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files (one of them named workspace.xml), being stored in revisions/rev_XY/config. Force (-f) is necessary, because the Workspace is not connected, yet.
+# <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f -s</code> The meta data is distributed among multiple files (one of them named workspace.xml), being stored in revisions/rev_REVISION/config. Force (-f) is necessary, because the Workspace is not connected, yet.
 # <code>./xynafactory.sh createworkspacexml -workspaceName WORKSPACE_NAME -f</code> All meta data will be stored in the file: workspace.xml. 
 
 Variant (2) is only recommended for small Workspaces.
@@ -57,7 +57,7 @@ Variant (2) is only recommended for small Workspaces.
 *** <code>git commit -m "MESSAGE"</code> with a commit message for <code>MESSAGE</code>
 *** <code>git push</code>
 
-==Workspace Connection==
+==Workspace Connections==
 
 To manage shared developement in a Workspace with the Git Integration Plugin, a Workspace Connection needs to be added. This allows to sync changes to the Workspace, which can be:
 * Changes to the Workspace content (Workflows and other [[XMOM-Object|XMOM-Objects]])
@@ -71,6 +71,8 @@ Next, you can add the Workspace connection - either via the CLI command <code>ad
 
 <img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/35074cd2-f1b1-4d3b-aaf5-bef29829d040" />
 After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the Factory Manager, you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
+
+The content of a connected Workspace is '''not''' stored in a directory in revisions/rev_REVISION. Instead, it is stored in the local repository you specified during adding and revisions/rev_REVISION is just a symbolic link.
 
 ===Removing a Workspace Connection===
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
