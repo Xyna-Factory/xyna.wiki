@@ -54,7 +54,13 @@ Variant (2) is only recommended for small Workspaces.
 *** <code>git commit -m "MESSAGE"</code> with a commit message for <code>MESSAGE</code>
 *** <code>git push</code>
 
-==Adding Workspace Connection==
+==Workspace Connection==
+
+To manage shared developement in a Workspace with the Git Integration Plugin, a Workspace Connection needs to be added. This allows to sync changes to the Workspace, which can be:
+* Changes to the Workspace content (Workflows and other [[XMOM-Object|XMOM-Objects]])
+* Changes to the [[Git-Integration-Plugin#Workspace Configuration|Workspace Configuration]]
+
+===Adding a Workspace Connection===
 If you already have the Workspace in your Factory, delete it to be able to re-add it via the Plugin as a connected repository:
 <code>./xynafactory.sh removeworkspace -workspaceName "WORKSPACE_NAME" -c</code> with <code>WORKSPACE_NAME</code> substituted by the name of your Workspace
 
@@ -63,7 +69,7 @@ Next, you can add the Workspace connection - either via the CLI command <code>ad
 <img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/35074cd2-f1b1-4d3b-aaf5-bef29829d040" />
 After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the Factory Manager, you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
 
-==Removing a Workspace Connection==
+===Removing a Workspace Connection===
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
 
 <code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
