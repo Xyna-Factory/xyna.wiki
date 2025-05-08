@@ -105,9 +105,11 @@ To check for changes to the Workspace Configuration and sync them in either dire
 <img width="1915" alt="04 Manage Config" src="https://github.com/user-attachments/assets/e42a9ffe-afb4-4d64-9744-156f3b3a0719" />
 
 The shown Workspace Xml Status can be one of the following:
-* <code>Local changes</code>
-* <code>Remote changes</code>
-* <code>Synchronized</code>
+* <code>Local changes</code> There are differences between the local Workspace Configuration and the negotiating Workspace-XML.
+* <code>Remote changes</code> There are differences between the remote Workspace-XML and the negotiating Workspace-XML that is stored in your local repository.
+* <code>Synchronous</code> There are no differences.
+
+You can trigger a new comparison between the 
 
 ==Refresh Workspace==
 To do
