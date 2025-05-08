@@ -25,7 +25,7 @@ The following chapters describe how to implement those steps.
 
 To setup the repository, the following steps are necessary:
 
-===Creating Workspace configuration files===
+===Creating Workspace-XML===
 
 If not already done, create the [[Workspace]] you want to share and optionally add Workflows and other [[XMOM-Object|XMOM-Objects]] to it.
 
@@ -35,7 +35,8 @@ The Plugin needs a serialized version of the [[Git-Integration-Plugin#Workspace 
 
 Variant (2) is only recommended for small Workspaces.
 
-'''Keep in mind:''' Thes information - regardless of being stored in only a file workspace.xml or distributed between that file and some others - is commonly referred to as Workspace-XML, regardles of the mode being used.
+
+'''Keep in mind:''' This information - regardless of being stored in only a file workspace.xml or distributed between that file and some others - is commonly referred to as Workspace-XML, regardles of the mode being used.
 
 ===Setting up Git repository===
 * Create a folder for the server repository, e.g. <code>xyna_001/repo/server/gittest</code> and switcht to it
@@ -87,6 +88,8 @@ In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has setti
 * [[Order Type|Order Types]]
 * Setup for [[Storable|Storables]] (which DB tables/columns to use)
 * References to used libraries in Data Types and Service Groups
+
+The current Workspace Configuration can be written in a Workspace-XML, as described in [[Git-Integration-Plugin#Creating Workspace-XML|Creating Workspace-XML]]. When changes are done to the Workspace Configuration, the Workspace-XML is not up-to-date, anymore. This is important for the synchronization with the remote version, which is going to be described in the following chapter.
 
 ==Refresh Workspace==
 To do
