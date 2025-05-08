@@ -96,11 +96,11 @@ The current Workspace Configuration can be written in a Workspace-XML, as descri
 ==Synchronization between local and remote Workspace==
 The plugin manages three versions for synchronization, as shown in the following picture.
 
-<img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/ebe3d853-36c5-4729-ae58-40a59a85d277" />
+<img width="1920" alt="03 Synchronization" src="https://github.com/user-attachments/assets/b3884aaa-b403-4f87-b02c-59e6b37e4f23" />
 
-* <code>Local Workspace</code> is the Workspace in your Xyna Factory, containing the Workspace Configuration and XMOM Objects you can see in the Factory Manager and Process Modeller.
-* <code>Remote Workspace</code> is the current version of the Workspace in the Git repository. In that version, the Workspace Configuration is represented by a Workspace-XML, because for the repository, a serialized file-based version is necessary.
-* <code>Local Workspace-XML</code> is stored in your local Git repository and holds a pending version of the Workspace Configuration to negotiate changes in either direction.
+* <code>Local Factory</code> manages the Workspace. The Workspace Configuration is stored within the Factory, while the XMOM Objects are stored in your local repository and just linked from revisions/rev_REVISION.
+* <code>Remote Repository</code> holds the current version of the Workspace in the Git repository. In that version, the Workspace Configuration is represented by a Workspace-XML, because for the repository, a serialized file-based version is necessary.
+* <code>Local Repository</code> holds the XMOM Objects and a pending version of the Workspace Configuration to negotiate changes in either direction.
 
 ===Managing the Workspace Configuration===
 To check for changes to the Workspace Configuration and sync them in either direction, click the Button "manage config". This will give you the following view:
