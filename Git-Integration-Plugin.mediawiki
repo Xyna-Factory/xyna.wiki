@@ -65,4 +65,21 @@ After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration
 
 ==Removing a Workspace Connection==
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
+
 <code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
+
+==Workspace Configuration==
+!!! TODO !!!
+
+In addition to the [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the Workspace Configuration. These settings are:
+* Runtime Context Dependencies
+* Application Definitions
+* Trigger and Trigger Istances
+* Filter and Filter Instances
+* Order Input Sources
+* Order Types
+* Setup for Storables (which DB tables/columns to use)
+* Data Types that are implemented  (-> nur 'referenzen') => also für services, die über ein java-Projekt implementiert sind
+
+==Refresh Workspace==
+To do
