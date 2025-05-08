@@ -72,13 +72,13 @@ In case you need to remove a Workspace Connection, you have to do this via the C
 !!! TODO !!!
 
 In addition to the [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the Workspace Configuration. These settings are:
-* Runtime Context Dependencies
-* Application Definitions
-* Trigger and Trigger Istances
-* Filter and Filter Instances
-* Order Input Sources
-* Order Types
-* Setup for Storables (which DB tables/columns to use)
+* [[Requirement|Runtime Context Requirements]
+* [[Application Definitions|Application Definition]]
+* [[Trigger|Trigger and Trigger Istances]]
+* [[Filter|Filter and Filter Instances]]
+* [[Order Input Source|Order Input Sources]]
+* [[Order Type|Order Types]]
+* Setup for [[Storable|Storables]] (which DB tables/columns to use)
 * Data Types that are implemented  (-> nur 'referenzen') => also für services, die über ein java-Projekt implementiert sind
 
 ==Refresh Workspace==
