@@ -56,7 +56,7 @@ Variant (2) is only recommended for small Workspaces.
 
 ==Adding Workspace Connection==
 If you already have the Workspace in your Factory, delete it to be able to re-add it via the Plugin as a connected repository:
-<code>./xynafactory.sh removeworkspace -workspaceName "Bla" -c</code>
+<code>./xynafactory.sh removeworkspace -workspaceName "WORKSPACE_NAME" -c</code> with <code>WORKSPACE_NAME</code> substituted by the name of your Workspace
 
 Next, you can add the Workspace connection in the GUI, as shown in the following screenshots:
 
