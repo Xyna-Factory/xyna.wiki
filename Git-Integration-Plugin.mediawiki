@@ -62,3 +62,7 @@ Next, you can add the Workspace connection in the GUI, as shown in the following
 
 <img width="1919" alt="01 Add Workspace Connection" src="https://github.com/user-attachments/assets/35074cd2-f1b1-4d3b-aaf5-bef29829d040" />
 After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration</code> section of the [[Xyna Factory Manager]], you need to enter the path to your repository. You can either specify a Workspace you want to add in <code>Workspace Name (Optional)</code> or set the checkbox <code>Full (Optional)</code> to add all Workspaces that are stored at the specified path.
+
+==Removing a Workspace Connection==
+In case you need to remove a Workspace Connection, you have to do this via the CLI:
+<code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
