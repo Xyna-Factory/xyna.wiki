@@ -47,7 +47,7 @@ Variant (2) is only recommended for small Workspaces.
 * In case you haven't set up your Git user, yet:
 ** <code>git config --local user.email "MAIL_ADDRESS"</code> with your e-mail-address substituted for MAIL_ADDRESS
 ** <code>git config --local user.name "NAME"</code> with your name substituted for NAME
-* Add XMOM objects and meta data from your Workspace to repository
+* Add XMOM objects and meta data from your Workspace to the repository
 ** Create an appropriate directory structure in your local clone - e.g. create <code>workspaces/WORKSPACE_NAME</code> in <code>xyna_001/repo/client1</code> (with the name of your Workspace for WORKSPACE_NAME)
 ** Copy the meta data from your Workspace to this directory - e.g. <code>cp -r /opt/xyna/xyna_001/revisions/rev_REVISION/config /opt/xyna/xyna_001/repo/client1/gittest/</code> (with REVISION being the revision number of your Workspace, as shown via <code>listworkspaces -t</code>)
 ** Copy the XMOM XMLs - e.g. <code>cp -r /opt/xyna/xyna_001/revisions/rev_REVISION/saved/XMOM /opt/xyna/xyna_001/repo/client1/gittest/</code>
@@ -77,6 +77,9 @@ After clicking <code>Add Workspace Connection</code> in the <code>GitIntegration
 In case you need to remove a Workspace Connection, you have to do this via the CLI:
 
 <code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
+
+==Adding Credentials==
+In order to push changes, you need to set up your git credentials. TODO
 
 ==Workspace Configuration==
 In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the so-called Workspace Configuration. These settings are:
