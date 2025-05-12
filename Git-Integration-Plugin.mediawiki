@@ -38,7 +38,7 @@ Variant (2) is only recommended for small Workspaces.
 '''Keep in mind:''' This information - regardless of being stored in only a file workspace.xml or distributed between that file and some others - is commonly referred to as Workspace-XML, regardles of the mode being used.
 
 ===Setting up Git repository===
-* Create a folder for the server repository, e.g. <code>xyna_001/repo/server/gittest</code> and switcht to it
+* Create a folder for the server repository, e.g. <code>xyna_001/repo/server/gittest</code> and switch to it
 * <code>git init</code> Initialize a new repository
 * Create a folder for a client repository, e.g. <code>xyna_001/repo/client1</code> and switch to it
 * Clone repository to be used by a client: <code>git clone file://[...]/repo/server/gittest</code>
