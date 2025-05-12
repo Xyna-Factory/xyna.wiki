@@ -7,7 +7,7 @@ In order to work with the Git Integration Plugin, three major steps need to be d
 # Setting up a Git repository
 # Configuring the Workspace connection with the Plugin
 
-The following chapters describe how to implement those steps.
+The following chapters describe how to implement these steps.
 
 ==Installing the Plugin==
 
