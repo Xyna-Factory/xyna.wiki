@@ -79,9 +79,11 @@ In case you need to remove a Workspace Connection, you have to do this via the C
 <code>./xynafactory.sh removerepositoryconnection -d -workspace WORKSPACE_NAME</code> The parameter <code>-d</code> leads to the Workspace also being deleted.
 
 ==Adding Credentials==
-In order to push changes, you need to set up your git credentials. This can be done via the CLI command TODO or in the GUI.
+In order to push changes, you need to set up your git credentials. This can be done in the GUI as shown below.
 
-<img width="1912" alt="06 Manage Credentials" src="https://github.com/user-attachments/assets/e84baf86-f810-456f-9855-46290cdc2e78" />
+<img width="1913" alt="06 Manage Credentials" src="https://github.com/user-attachments/assets/1afd0b3e-f357-4bb3-bbbe-29047e4ef3ba" />
+
+The entered credentials will be used for commits to your Git repository. You need to enter at least the user name and the e-mail-address.
 
 ==Workspace Configuration==
 In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has settings that make up the so-called Workspace Configuration. These settings are:
