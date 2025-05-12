@@ -125,5 +125,10 @@ You can trigger a comparison between the Workspace-XML in your local repository 
 
 Here you can resolve the conflict by deleting the additional dependency that you have in your local Workspace Configuration. That would reset your local changes. Alternatively, you can click <code>Overwriter workspace-xml with current config</code> which will persist the Workspace Configuration from your Factory in the Workspace-XML in your local repository, leading to a new status <code>Remote changes</code>. You can then push those changes via the button <code>push</code>.
 
+==Pushing changes==
+If you have changes to your Workspace (either to the contained XMOM objects or the Workspace Configuration), you can push them via the <code>push</code> button. Here you can see the changes, select the ones you want to push and enter a commit message.
+
+<img width="1915" alt="07 Pushing changes" src="https://github.com/user-attachments/assets/fbacf7fd-00b2-402f-9368-b7606d01d607" />
+
 ==Refresh Workspace==
 To do
