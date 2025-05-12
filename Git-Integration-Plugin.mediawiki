@@ -41,7 +41,6 @@ Variant (2) is only recommended for small Workspaces.
 * Create a folder for a client repository, e.g. <code>xyna_001/repo/client1</code> and switch to it
 * Clone repository to be used by a client: <code>git clone file://[...]/repo/server/gittest</code>
 * Switch to the correct branch, e.g. <code>git checkout -b main</code>
-* <code>git push --set-upstream origin main</code> Connect branch with upstream
 * In case you haven't set up your Git user, yet:
 ** <code>git config --local user.email "MAIL_ADDRESS"</code> with your e-mail-address substituted for MAIL_ADDRESS
 ** <code>git config --local user.name "NAME"</code> with your name substituted for NAME
@@ -52,7 +51,7 @@ Variant (2) is only recommended for small Workspaces.
 ** Add, commit and push the folders:
 *** <code>git add .</code>
 *** <code>git commit -m "MESSAGE"</code> with a commit message for <code>MESSAGE</code>
-*** <code>git push</code>
+*** <code>git push</code> (execute <code>git push --set-upstream origin main</code> when pushing for the first time)
 
 ==Workspace Connections==
 
