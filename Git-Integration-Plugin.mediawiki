@@ -35,7 +35,6 @@ The Plugin needs a serialized version of the [[Git-Integration-Plugin#Workspace 
 
 Variant (2) is only recommended for small Workspaces.
 
-
 '''Keep in mind:''' This information - regardless of being stored in only a file workspace.xml or distributed between that file and some others - is commonly referred to as Workspace-XML, regardles of the mode being used.
 
 ===Setting up Git repository===
