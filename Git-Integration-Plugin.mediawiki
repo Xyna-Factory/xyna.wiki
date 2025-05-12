@@ -121,7 +121,7 @@ You can trigger a comparison between the Workspace-XML in your local repository 
 
 <img width="1179" alt="05 Manage Config" src="https://github.com/user-attachments/assets/c0f00b8b-562b-4ea3-9ceb-d1e572ee2bc7" />
 
-Here you can resolve the conflict by deleting the additional dependency that you have in your local Workspace Configuration. That would reset your local changes. Alternatively, you can click <code>Overwriter workspace-xml with current config</code> which will persist the Workspace Configuration from your Factory in the Workspace-XML in your local repository, leading to a new status <code>Remote changes</code>. You can then push those changes via the button <code>push</code>.
+Here you can resolve the conflict by deleting the additional dependency that you have in your local Workspace Configuration. That would reset your local changes. Alternatively, you can click <code>Overwrite workspace-xml with current config</code> which will persist the Workspace Configuration from your Factory in the Workspace-XML in your local repository, leading to a new status <code>Remote changes</code>. You can then push those changes via the button <code>push</code>.
 
 ==Pushing changes==
 If you have changes to your Workspace (either to the contained XMOM objects or the Workspace Configuration), you can push them via the <code>push</code> button. Here you can see the changes, select the ones you want to push and enter a commit message.
@@ -134,4 +134,7 @@ You can switch to a different Git branch - e.g. to create your changes in a sepa
 <img width="1911" alt="08 Checkout" src="https://github.com/user-attachments/assets/72448bc2-a08c-4f03-9aa2-0aa1b8f4ec87" />
 
 ==Refresh Workspace==
-To do
+After adding a workspace connection, the workspace appears empty. To sync the workspace with the file system, first compare the Workspace-XML with the current config and resolve all runtime context dependency differences. This ensures that the workspace is property connected and has access to all objects it depends on. Next, execute the refreshworkspace command from the cli:
+<code>./xynafactory.sh refreshworkspace -d -workspace WORKSPACE_NAME</code>. That will register all xmom objects. Finally, you can resolve the remaining differences between the Workspace-XML and the current workspace configuration.
+
+When pulling remote updates from the repository, new xmom objects are deployed and removed xmom objects are deleted automatically. You do not need to execute refreshworkspace again.
