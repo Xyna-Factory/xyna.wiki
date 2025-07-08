@@ -203,6 +203,7 @@ Update /etc/apache2/sites-available/default-ssl.conf with the following content:
 
   SSLProxyVerify none
   SSLProxyCheckPeerCN off
+  SSLProxyEngine on
   RewriteRule   "^modeller-api/(.*)$" "https://localhost:${PORT}/$1"  [P]
 
 == httpd-Service ==
