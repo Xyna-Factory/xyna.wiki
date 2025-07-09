@@ -5,7 +5,7 @@
 
 # Get your Docker Container Running
 
-You can find our Docker Images [here](https://hub.docker.com/orgs/xynafactory/repositories) &nbsp; &nbsp;
+You can find our Docker Images [here](https://hub.docker.com/u/xynafactory) &nbsp; &nbsp;
 
 The easiest way to get your first factory running is via `docker-compose.yml` file.
 Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
