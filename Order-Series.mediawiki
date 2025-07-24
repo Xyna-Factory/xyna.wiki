@@ -13,7 +13,6 @@ When defining the predecessors and successors of an Order it is possible to conf
 The [[Scheduler]] enforces that Orders are only started when all their predecessors have been executed.
 
 ==Java Example==
-<syntaxhighlight lang="java">
  XynaOrder firstOrder = new XynaOrder();
  XynaOrder secondOrder = new XynaOrder();
  SeriesInformation si1 = new SeriesInformation(firstOrder);
@@ -22,4 +21,3 @@ The [[Scheduler]] enforces that Orders are only started when all their predecess
  SeriesInformation si2 = new SeriesInformation(secondOrder);
  secondOrder.setSeriesInformation(si2);
  si2.addPredecessor(firstOrder);
-</syntaxhighlight>
