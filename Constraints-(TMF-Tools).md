@@ -5,6 +5,7 @@ Each constraint consists of three parts:
 1) **conditional expression**: When will this constraint be checked?
 2) **rule expression**: The actual constraint that creates the validation result
 3) **json paths**: JsonPath expressions that point to the values to be used inside the conditional and the rule expression. They are evaluated against the service JSON document.
+
 Combined this allows for validation of arbitrary consistency requirements for field values, count of fields, etc.
 
 Additional features:
