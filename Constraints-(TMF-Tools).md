@@ -16,4 +16,4 @@ Example: LEN(EVAL($0))>=2 OR EVAL($1)=="value"
 
 Syntax of supported json path expressions can be found here: [[JSON-Path | https://github.com/json-path/JsonPath/blob/master/README.md]]
 
-Constraints are specified in the service specification (TMF633), or as an annotation of your Xyna service data type if you use the "Create Service" Tool.
+Constraints are specified in the service specification (TMF633), or as an [[Annotation | Annotations (TMF Tools)]] of your Xyna service data type if you use the "Create Service" Tool.
