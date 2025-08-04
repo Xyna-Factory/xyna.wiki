@@ -3,10 +3,10 @@
 * You want to implement TMF640 API but use a differently structured service data model in Xyna Data Types as the "backend".
 * You are ok with using the TMFv4 extension of TMF633 and TMF640 that are present in the OAS schema files: (https://github.com/Xyna-Factory/xyna-factory/tree/main/modules/xfmg/tmf/datamodels)
 These changes include:
-* Backport of TMFv5 typed characteristics
-* Characteristics in ServiceRelationships
-* ExternalIdentifiers
-* Validation: [[Constraints | Constraints (TMF Tools)]] and [[AllowedChanges | Allowed Changes (TMF Tools)]]
+    * Backport of TMFv5 typed characteristics
+    * Characteristics in ServiceRelationships
+    * ExternalIdentifiers
+    * Validation: [[Constraints | Constraints (TMF Tools)]] and [[AllowedChanges | Allowed Changes (TMF Tools)]]
 
 TMF Tools are designed to support 4 use cases, including workflows for each of them to call from your TMF640 request handler workflows.
 1) "Instantiate" (**xfmg.tmf640.ParseAndInstantiateService**): Map a TMF640 service representation to your own service data model in Xyna
