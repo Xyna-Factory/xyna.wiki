@@ -6,7 +6,7 @@ These changes include:
 * Backport of TMFv5 typed characteristics
 * Characteristics in ServiceRelationships
 * ExternalIdentifiers
-* Validation: Constraints and AllowedChanges
+* Validation: [[Constraints | Constraints (TMF Tools)]] and AllowedChanges
 
 TMF Tools are designed to support 4 use cases, including workflows for each of them to call from your TMF640 request handler workflows.
 1) "Instantiate" (**xfmg.tmf640.ParseAndInstantiateService**): Map a TMF640 service representation to your own service data model in Xyna
