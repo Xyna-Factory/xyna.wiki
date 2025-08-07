@@ -1,0 +1,114 @@
+The [[Xyna Factory]] provides a set of ''Standard Applications'', which are [[Application|Applications]] with related functionality that can be reused. The lists below show the Applications that may be included in a Xyna Factory installation in contrast to Applications that are specific to the project realized with Xyna Factory.
+
+===Xyna Modeller===
+The following Applications are mandatory for running the [[Xyna Modeller]]:
+
+{| class="wikitable" 
+|+Applications
+! Name !! Requirements !! Paths !! Description
+|-
+| ''Base'' || - ||  
+* <code>base.*</code>
+* <code>core.exception</code>
+* <code>xact.templates.*</code>
+* <code>xnwh.persistence</code>
+* ...
+|| Components used by the [[Xyna Process Modeller]]: [[Synchronization]] [[Service|Services]], [[Wait]] Services, [[Manual Interaction]], etc.
+|-
+| ''GlobalApplicationMgmt'' || ''Node'', ''Processing'' || <code>xfmg.xfctrl.appmgmt</code> || Application related stuff; used by [[Xyna Factory Manager]]
+|-
+| ''GUIHttp'' || ''HTTP'' (and therefore the [[HTTP Trigger]]) || - || Used by Xyna Modeller for file uploads and downloads
+|-
+| ''Node'' || ''Base'' || <code>xfmg.xfctrl.*</code> || Remote Utils for Factory Management
+|-
+| ''Processing'' || ''Base'' ||
+* <code>xprc</code>
+* <code>xprc.xpce</code>
+* <code>xprc.xsched</code>
+|| Common objects; some of them are used for advanced modeling use cases
+|}
+
+===Protocols et al===
+
+{| class="wikitable" 
+|+Applications
+! Name !! Requirements !! Paths !! Description !! Role
+|-
+| ''ActiveMQ'' || ''Queue'' || <code>xact.queue.*</code> || Active MQ Access || TODO
+|-
+| ''Connection'' || ''Base'' || <code>xact.connection.*</code> || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || TODO
+|-
+| ''FileMgmt'' || ''Base'' || - || File Management for text-based I/O || || TODO
+|-
+| ''HTTP'' || ''Base'' || <code>xact.http.*</code> || HTTP Services, HTTP Trigger/Filter, etc. || TODO
+|-
+| ''IOSDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS Device Type || TODO
+|-
+| ''IOSXEDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS XE Device Type || TODO
+|-
+| ''IOSXRDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS XR Device Type || TODO
+|-
+| ''Json'' || ''Base'' || <code>xfmg.xfctrl.datamodel.json</code> || Allows decoding JSON strings into XMOM Objects of matching structure and again encoding XMOM Objects into JSON strings. || TODO
+|-
+| ''JunOSDevice'' || ''Connection'', ''SSHTools'' || - || Juniper: JUNOS Device Type || TODO
+|-
+| ''Mail'' || ''Base'' || - || Mail Service || TODO
+|-
+| ''Net'' || ''Base'' || <code>base.net.*</code> || Common network-based objects || TODO
+|-
+| ''OneOSDevice'' || ''Connection'', ''SSHTools'' || - || OneAccess: OneOS Device Type || TODO
+|-
+| ''OracleAQ'' || ''Queue'' || <code>xact.queue.*</code> ||  Oracle AQ Access || TODO
+|-
+| ''Queue'' || ''Base'' || <code>xact.queue.*</code> || Common queueing management || TODO
+|-
+| ''Radius'' || ''UserSessionMgmt'' || - || Radius Service, Radius Trigger || TODO
+|-
+| ''RegExp'' || ''Base'' || <code>xint.*</code> || Evaluation support for regular expressions || TODO
+|-
+| ''Script Executor'' || ''Base'' || <code>xact.XScrpt.*</code> || Script Executor Service || TODO
+|-
+| ''SNMP'' || ''Base'' || <code>xact.snmp.*</code> || SNMP Service, SNMP Trigger || TODO
+|-
+| ''Soap'' || ''Base'' || <code>xact.*</code> || Soap Service || TODO
+|-
+| ''SSH'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Service || TODO
+|-
+| ''SSH File Transfer'' || ''Connection'' || <code>xact.ssh.*</code> || SCP client services || TODO
+|-
+| ''SSH Mock'' || ''SSH Server'' || <code>xact.ssh.mock.*</code> || Tools for creating a SSH Server Mock || TODO
+|-
+| ''SSH Server'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Trigger/Filter || TODO
+|-
+| ''SSH Tools'' || - || - || Shared Library for Device Types || TODO
+|-
+| ''Telnet'' || ''Connection'' || <code>xact.telnet.*</code> || Telnet Service || TODO
+|-
+| ''WebsphereMQ'' || ''Queue'' || <code>xact.queue.*</code> || Websphere MQ Access || TODO
+|-
+| ''XSD Datamodel Base'' || ''Base'' ||
+* <code>xdnc.model.xsd</code>
+* <code>xfmg.xfctrl.datamodel.xsd.*</code>
+|| Helper Services for the XSD-based [[Data Model|Data Models]] || TODO
+|}
+
+===Factory Management===
+
+{| class="wikitable" 
+|+Applications
+! Name !! Requirements !! Paths !! Description
+|-
+| ''BatchProcessMgmt'' || ''Processing'' || <code>xprc.xbatchmgmt.*</code> || [[Time-Controlled Order]] Management
+|-
+| ''CapacityMgmt'' || ''Base'' || <code>xfmg.capacitymanagement</code> || [[Capacity]] Management
+|-
+| ''TimeSeries'' || ''Base'' || <code>xnwh.timeseries</code> || [[Time Series]] Management
+|-
+| ''SNMPStatistics'' || ''SNMP'' || <code>xact.snmp.*</code> || [[SNMP Monitoring]], SNMP Statistics Filter (-Instance)
+|-
+| ''UserSessionMgmt'' || ''Base''  || || User Session Management
+|-
+| ''XynaPropertyMgmt'' || ''Base'' || <code>xfmg.xods.configuration.*</code> || [[Xyna Property]] Management
+|}
+
+<!-- [[Category:Project Design]] -->
