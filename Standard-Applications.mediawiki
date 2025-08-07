@@ -34,57 +34,57 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |+Applications
 ! Name !! Requirements !! Paths !! Description !! Role
 |-
-| ''ActiveMQ'' || ''Queue'' || <code>xact.queue.*</code> || Active MQ Access || TODO
+| ''ActiveMQ'' || ''Queue'' || <code>xact.queue.*</code> || Active MQ Access || Client/server
 |-
-| ''Connection'' || ''Base'' || <code>xact.connection.*</code> || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || TODO
+| ''Connection'' || ''Base'' || <code>xact.connection.*</code> || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || Utilities
 |-
-| ''FileMgmt'' || ''Base'' || - || File Management for text-based I/O || || TODO
+| ''FileMgmt'' || ''Base'' || - || File Management for text-based I/O || || Client
 |-
-| ''HTTP'' || ''Base'' || <code>xact.http.*</code> || HTTP Services, HTTP Trigger/Filter, etc. || TODO
+| ''HTTP'' || ''Base'' || <code>xact.http.*</code> || HTTP Services, HTTP Trigger/Filter, etc. || Client/server
 |-
-| ''IOSDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS Device Type || TODO
+| ''IOSDevice'' || ''Connection'', ''SSHTools'' || xact.devicetypes || Cisco: IOS Device Type || Client
 |-
-| ''IOSXEDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS XE Device Type || TODO
+| ''IOSXEDevice'' || ''Connection'', ''SSHTools'' || xact.devicetypes || Cisco: IOS XE Device Type || Client
 |-
-| ''IOSXRDevice'' || ''Connection'', ''SSHTools'' || - || Cisco: IOS XR Device Type || TODO
+| ''IOSXRDevice'' || ''Connection'', ''SSHTools'' || xact.devicetypes || Cisco: IOS XR Device Type || Client
 |-
-| ''Json'' || ''Base'' || <code>xfmg.xfctrl.datamodel.json</code> || Allows decoding JSON strings into XMOM Objects of matching structure and again encoding XMOM Objects into JSON strings. || TODO
+| ''Json'' || ''Base'' || <code>xfmg.xfctrl.datamodel.json</code> || Allows decoding JSON strings into XMOM Objects of matching structure and again encoding XMOM Objects into JSON strings. || Client
 |-
-| ''JunOSDevice'' || ''Connection'', ''SSHTools'' || - || Juniper: JUNOS Device Type || TODO
+| ''JunOSDevice'' || ''Connection'', ''SSHTools'' || - || Juniper: JUNOS Device Type || Client
 |-
-| ''Mail'' || ''Base'' || - || Mail Service || TODO
+| ''Mail'' || ''Base'' || xact.mail || Mail Service || Client/server
 |-
-| ''Net'' || ''Base'' || <code>base.net.*</code> || Common network-based objects || TODO
+| ''Net'' || ''Base'' || <code>base.net.*</code> || Common network-based objects || Client
 |-
-| ''OneOSDevice'' || ''Connection'', ''SSHTools'' || - || OneAccess: OneOS Device Type || TODO
+| ''OneOSDevice'' || ''Connection'', ''SSHTools'' || xact.devicetypes || OneAccess: OneOS Device Type || Client
 |-
-| ''OracleAQ'' || ''Queue'' || <code>xact.queue.*</code> ||  Oracle AQ Access || TODO
+| ''OracleAQ'' || ''Queue'' || <code>xact.queue.*</code> ||  Oracle AQ Access || Client/server
 |-
-| ''Queue'' || ''Base'' || <code>xact.queue.*</code> || Common queueing management || TODO
+| ''Queue'' || ''Base'' || <code>xact.queue.*</code> || Common queueing management || Client/server
 |-
-| ''Radius'' || ''UserSessionMgmt'' || - || Radius Service, Radius Trigger || TODO
+| ''Radius'' || ''UserSessionMgmt'' || xfmg.radius || Radius Service, Radius Trigger || Client
 |-
-| ''RegExp'' || ''Base'' || <code>xint.*</code> || Evaluation support for regular expressions || TODO
+| ''RegExp'' || ''Base'' || <code>xint.*</code> || Evaluation support for regular expressions || Client
 |-
-| ''Script Executor'' || ''Base'' || <code>xact.XScrpt.*</code> || Script Executor Service || TODO
+| ''Script Executor'' || ''Base'' || <code>xact.XScrpt.*</code> || Script Executor Service || Client
 |-
-| ''SNMP'' || ''Base'' || <code>xact.snmp.*</code> || SNMP Service, SNMP Trigger || TODO
+| ''SNMP'' || ''Base'' || <code>xact.snmp.*</code> || SNMP Service, SNMP Trigger || Client/server
 |-
-| ''Soap'' || ''Base'' || <code>xact.*</code> || Soap Service || TODO
+| ''Soap'' || ''Base'' || <code>xact.*</code> || Soap Service || Client
 |-
-| ''SSH'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Service || TODO
+| ''SSH'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Service || Client
 |-
-| ''SSH File Transfer'' || ''Connection'' || <code>xact.ssh.*</code> || SCP client services || TODO
+| ''SSH File Transfer'' || ''Connection'' || <code>xact.ssh.*</code> || SCP client services || Client
 |-
-| ''SSH Mock'' || ''SSH Server'' || <code>xact.ssh.mock.*</code> || Tools for creating a SSH Server Mock || TODO
+| ''SSH Mock'' || ''SSH Server'' || <code>xact.ssh.mock.*</code> || Tools for creating a SSH Server Mock || Client
 |-
-| ''SSH Server'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Trigger/Filter || TODO
+| ''SSH Server'' || ''Connection'' || <code>xact.ssh.*</code> || SSH Trigger/Filter || Server
 |-
-| ''SSH Tools'' || - || - || Shared Library for Device Types || TODO
+| ''SSH Tools'' || - || - || Shared Library for Device Types || Utils
 |-
-| ''Telnet'' || ''Connection'' || <code>xact.telnet.*</code> || Telnet Service || TODO
+| ''Telnet'' || ''Connection'' || <code>xact.telnet.*</code> || Telnet Service || Client
 |-
-| ''WebsphereMQ'' || ''Queue'' || <code>xact.queue.*</code> || Websphere MQ Access || TODO
+| ''WebsphereMQ'' || ''Queue'' || <code>xact.queue.*</code> || Websphere MQ Access || Client/server
 |-
 | ''XSD Datamodel Base'' || ''Base'' ||
 * <code>xdnc.model.xsd</code>
