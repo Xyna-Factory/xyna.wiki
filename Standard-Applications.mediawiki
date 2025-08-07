@@ -89,7 +89,7 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 | ''XSD Datamodel Base'' || ''Base'' ||
 * <code>xdnc.model.xsd</code>
 * <code>xfmg.xfctrl.datamodel.xsd.*</code>
-|| Helper Services for the XSD-based [[Data Model|Data Models]] || TODO
+|| Helper Services for the XSD-based [[Data Model|Data Models]] || Client
 |}
 
 ===Factory Management===
