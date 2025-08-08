@@ -36,7 +36,7 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |-
 | ''ActiveMQ'' || ''Queue'' || Active MQ Access || Client/Server
 |-
-| ''Connection'' || ''Base'' || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || Utilities
+| ''Connection'' || ''Base'' || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || Utils
 |-
 | ''FileMgmt'' || ''Base'' || File Management for text-based I/O || || Client
 |-
