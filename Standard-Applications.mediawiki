@@ -34,13 +34,13 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |+Applications
 ! Name !! Requirements !! Description !! Role
 |-
-| ''ActiveMQ'' || ''Queue'' || Active MQ Access || Client/server
+| ''ActiveMQ'' || ''Queue'' || Active MQ Access || Client/Server
 |-
 | ''Connection'' || ''Base'' || [[Protocol Message Store]], Protocol independent command based send services to be used for SSH, Telnet, NETCONF. || Utilities
 |-
 | ''FileMgmt'' || ''Base'' || File Management for text-based I/O || || Client
 |-
-| ''HTTP'' || ''Base'' || HTTP Services, HTTP Trigger/Filter, etc. || Client/server
+| ''HTTP'' || ''Base'' || HTTP Services, HTTP Trigger/Filter, etc. || Client/Server
 |-
 | ''IOSDevice'' || ''Connection'', ''SSHTools'' || Cisco: IOS Device Type || Client
 |-
@@ -52,23 +52,21 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |-
 | ''JunOSDevice'' || ''Connection'', ''SSHTools'' || Juniper: JUNOS Device Type || Client
 |-
-| ''Mail'' || ''Base'' || Mail Service || Client/server
+| ''Mail'' || ''Base'' || Mail Service || Client/Server
 |-
 | ''Net'' || ''Base'' || Common network-based objects || Client
 |-
 | ''OneOSDevice'' || ''Connection'', ''SSHTools'' || OneAccess: OneOS Device Type || Client
 |-
-| ''OracleAQ'' || ''Queue'' || Oracle AQ Access || Client/server
+| ''OracleAQ'' || ''Queue'' || Oracle AQ Access || Client/Server
 |-
-| ''Queue'' || ''Base'' || Common queueing management || Client/server
-|-
-| ''Radius'' || ''UserSessionMgmt'' || Radius Service, Radius Trigger || Client
+| ''Queue'' || ''Base'' || Common queueing management || Client/Server
 |-
 | ''RegExp'' || ''Base'' || Evaluation support for regular expressions || Client
 |-
 | ''Script Executor'' || ''Base'' || Script Executor Service || Client
 |-
-| ''SNMP'' || ''Base'' || SNMP Service, SNMP Trigger || Client/server
+| ''SNMP'' || ''Base'' || SNMP Service, SNMP Trigger || Client/Server
 |-
 | ''Soap'' || ''Base'' || Soap Service || Client
 |-
@@ -84,7 +82,7 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |-
 | ''Telnet'' || ''Connection'' || Telnet Service || Client
 |-
-| ''WebsphereMQ'' || ''Queue'' || Websphere MQ Access || Client/server
+| ''WebsphereMQ'' || ''Queue'' || Websphere MQ Access || Client/Server
 |-
 | ''XSD Datamodel Base'' || ''Base'' || Helper Services for the XSD-based [[Data Model|Data Models]] || Client
 |}
