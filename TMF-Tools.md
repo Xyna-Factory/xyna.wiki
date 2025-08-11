@@ -2,7 +2,7 @@
 [[TMF | https://www.tmforum.org/]] Tools are based on the following assumptions:
 * You want to implement TMF640 API but use a differently structured service data model in Xyna Data Types as the "backend".
 * You are ok with using the TMFv4 extension of TMF633 and TMF640 that are present in the OAS schema files: (https://github.com/Xyna-Factory/xyna-factory/tree/main/modules/xfmg/tmf/datamodels)
-These changes include:
+* These changes include:
     * Backport of TMFv5 typed characteristics
     * Characteristics in ServiceRelationships
     * ExternalIdentifiers
