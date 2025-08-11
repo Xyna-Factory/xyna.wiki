@@ -12,7 +12,7 @@ Additional features:
 * **dependencies** (list of the names of other constraints): A constraint is only checked if all of its dependencies have been resolved successfully
 * **context**: A constraint can be assigned to different contexts. It will only be checked if the currently active context (input of the validation workflow) is included in the list of contexts of the constraint (or it has no contexts). you can provide contexts of different types. Example: Assigning a constraint the context {type=Weekday, value=Monday}, it will only be checked on mondays, assuming you provide the correct day of the week.
 
-Syntax of conditional and rule expressions are specified in the documentation field of expression member variable in the [[Data Type]] _xfmg.tmf.validation.JSONPathExpressionV2_, i.e. open the [[Xyna Process Modeller]] and look at the documentation there.
+Syntax of conditional and rule expressions are specified in the documentation field of **expression** member variable in the [[Data Type]] **xfmg.tmf.validation.JSONPathExpressionV2**, i.e. open the [[Xyna Process Modeller]] and look at the documentation there.
 Example: LEN(EVAL($0))>=2 OR EVAL($1)=="value"
 
 Syntax of supported json path expressions can be found here: [[JSON-Path | https://github.com/json-path/JsonPath/blob/master/README.md]]
