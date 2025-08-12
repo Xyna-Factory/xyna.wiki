@@ -74,7 +74,7 @@ The following Applications are mandatory for running the [[Xyna Modeller]]:
 |-
 | ''SSH File Transfer'' || ''Connection'' || SCP client services || Client
 |-
-| ''SSH Mock'' || ''SSH Server'' || Tools for creating a SSH Server Mock || Client
+| ''SSH Mock'' || ''SSH Server'' || Tools for creating a SSH Server Mock || Server
 |-
 | ''SSH Server'' || ''Connection'' || SSH Trigger/Filter || Server
 |-
