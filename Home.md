@@ -1,5 +1,6 @@
 ## First Steps
-* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [[Easy installation via Docker]]
+* [installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [[Hello World]]
 * [[Roundtrip]]
 
