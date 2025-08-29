@@ -21,7 +21,7 @@ xyna
 modeller
 mariadb
 ```
-Now you can open http://localhost:8000/modeller in your web browser and start working with your own local Xyna-Factory. The Login credentials are user `xyna` with the password `example` (Customizable in 'example.env' file)
+Now you can open http://localhost:8000/modeller in your web browser and start working with your own local Xyna-Factory. The Login credentials are user: `xyna` with the password: `example` (Customizable in 'example.env' file)
 
 # Get Xyna applications
 
