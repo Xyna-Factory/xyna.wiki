@@ -5,7 +5,7 @@
 * [YouTube: 1.0 Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 
 ## Tutorials
-* [[OAS-Specifications-Generation-and-Import]]
+* [[OAS-Specifications-Generation-and Import|OAS-Specifications-Generation-and-Import]]
 
 
 ## Xyna-Modeller
