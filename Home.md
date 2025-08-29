@@ -8,6 +8,7 @@
 * [[HTTP Forwarding Filter]]
 
 ## YouTube
+* [XynaTV](https://www.youtube.com/@XynaTV/videos)
 * [Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 
 ## Xyna-Modeller
