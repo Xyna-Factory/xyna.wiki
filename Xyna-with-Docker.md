@@ -29,7 +29,7 @@ The official Xyna applications are included in the Xyna-Factory bundle, which is
 The file has the following format: `XynaFactory_<version>_<timestamp>.zip`.
 Execute the command
 ```bash
-docker cp <docker-compose-dir>-xyna-1:/tmp/XynaFactoryBundle/XynaFactory_<version>_<timestamp>.zip .  
+docker cp xyna:/tmp/XynaFactoryBundle/XynaFactory_<version>_<timestamp>.zip .  
 ```
 to copy the bundle to your local machine. 
 Unzip the archive and use ``find . -name "*.app"`` to locate the applications.
