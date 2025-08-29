@@ -4,9 +4,12 @@
 * [[Roundtrip]]
 * [YouTube: 1.0 Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 
+## Tutorials
+* [[OAS-Specifications-Generation-and-Import]]
+
 
 ## Xyna-Modeller
-* [Tutorials](https://github.com/Xyna-Factory/xyna/wiki/Tutorials)
+
 * [[Xyna Process Modeller]]
 * [[Xyna Factory Manager]]
 
