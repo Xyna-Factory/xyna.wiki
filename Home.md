@@ -9,11 +9,16 @@
 * [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
 
 ## Quicklinks
-[[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
-
-[[Workflow|Workflow]] &nbsp;&nbsp; [[Data Type|Data Type]] &nbsp;&nbsp; [[XMOM Object|XMOM Object]] &nbsp;&nbsp; [[Order Type]] &nbsp;&nbsp; [[Workspace]]
-
-[[Xyna Process Modeller]] &nbsp;&nbsp;&nbsp; [[Order Overview]] &nbsp;&nbsp;&nbsp;  [[Xyna Factory Manager]] &nbsp;&nbsp;&nbsp; [[Installation]]
+* [[Control Structures]]
+* [[Modeling Blocks]] 
+* [[Workflow|Workflow]]
+* [[Data Type|Data Type]]
+* [[XMOM Object|XMOM Object]]
+* [[Order Type]] 
+* [[Workspace]]
+* [[Xyna Process Modeller]]
+* [[Order Overview]]
+* [[Xyna Factory Manager]]
 
 ## Repository overview
 * [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
@@ -21,6 +26,8 @@
 * [Xyna-Images](https://github.com/Xyna-Factory/xyna-images) This repository holds pre-built images that are ready to run.
 * [Zeta](https://github.com/Xyna-Factory/xyna-zeta) This repository holds a library based on angular.
 
+## Contribute
+* [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution) &nbsp; &nbsp;
 
 ## What is Xyna
 
