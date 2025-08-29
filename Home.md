@@ -11,17 +11,10 @@
 [[Xyna Process Modeller]] &nbsp;&nbsp;&nbsp; [[Order Overview]] &nbsp;&nbsp;&nbsp;  [[Xyna Factory Manager]] &nbsp;&nbsp;&nbsp; [[Installation]]
 
 ## Repository overview
-[Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) 
-This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
-
-[Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller) 
-This repository holds the Zeta-frontend of the Xyna-Modeller.
-
-[Xyna-Images](https://github.com/Xyna-Factory/xyna-images) 
-This repository holds pre-built images that are ready to run.
-
-[Zeta](https://github.com/Xyna-Factory/xyna-zeta) 
-This repository holds a library based on angular.
+* [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
+* [Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller) This repository holds the Zeta-frontend of the Xyna-Modeller.
+* [Xyna-Images](https://github.com/Xyna-Factory/xyna-images) This repository holds pre-built images that are ready to run.
+* [Zeta](https://github.com/Xyna-Factory/xyna-zeta) This repository holds a library based on angular.
 
 
 ## What is Xyna
