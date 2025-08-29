@@ -2,11 +2,12 @@
 * [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [[Hello World]]
 * [[Roundtrip]]
-* [YouTube: 1.0 Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 
 ## Tutorials
 * [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import)
 
+## YouTube
+* [1.0 Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 
 ## Xyna-Modeller
 
