@@ -7,7 +7,7 @@
 
 You can find our Docker Images [here](https://hub.docker.com/u/xynafactory) &nbsp; &nbsp;
 
-The easiest way to get your first factory running is via `docker-compose.yml` file and the associated example.env file.
+The easiest way to get your first factory running is via `docker-compose.yml` file and the associated 'example.env' file.
 Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
 
 After you've done that you'll need to execute 
@@ -21,7 +21,7 @@ xyna
 modeller
 mariadb
 ```
-Now you can open http://localhost:8000/modeller/ in your web browser and start working with your own local Xyna-Factory.
+Now you can open http://localhost:8000/modeller in your web browser and start working with your own local Xyna-Factory. The Login credentials are user `xyna` with the password `example` (Customizable in 'example.env' file)
 
 # Get Xyna applications
 
