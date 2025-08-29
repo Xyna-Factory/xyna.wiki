@@ -7,31 +7,19 @@
 
 You can find our Docker Images [here](https://hub.docker.com/u/xynafactory) &nbsp; &nbsp;
 
-The easiest way to get your first factory running is via `docker-compose.yml` file.
+The easiest way to get your first factory running is via `docker-compose.yml` file and the associated example.env file.
 Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
-
-When using the docker-compose.yml, change the username to your preferred username, the userpassword to your preferred password and the userrole to ADMIN or MODELLER or use the example file with user XYNA password XYNAPW and userrole ADMIN.
 
 After you've done that you'll need to execute 
 ```bash
-docker-compose up -d
+docker-compose --env-file example.env up -d
 ``` 
 (To stop, use  `docker-compose stop`). Wait until it's finished loading the images from docker Hub and the containers are running. Use the command `docker ps` to get a list of the running containers. You should see three containers with names similar to:
 ```text
-<docker-compose-dir>-xyna-1
-<docker-compose-dir>-modeller-1
-<docker-compose-dir>-mariadb-1
+xyna
+modeller
+mariadb
 ```
-
-To add your first user, enter the xyna container:
-```bash
-docker exec -it <docker-compose-dir>-xyna-1 bash
-```
-and execute the `creatuser` command like 
-```bash
-./xynafactory.sh createuser -domainName XYNA -password $USERPASSWORD -roleName ADMIN -userName $USERNAME
-```
-
 Now you can open http://localhost:8000/modeller/ in your web browser and start working with your own local Xyna-Factory.
 
 # Get Xyna applications
