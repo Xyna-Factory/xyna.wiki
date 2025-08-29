@@ -14,7 +14,8 @@ After you've done that you'll need to execute
 ```bash
 docker-compose --env-file example.env up -d
 ``` 
-(To stop, use  `docker-compose stop`). Wait until it's finished loading the images from docker Hub and the containers are running. Use the command `docker ps` to get a list of the running containers. You should see three containers with names similar to:
+
+Wait until it's finished loading the images from docker Hub and the containers are running. Use the command `docker ps` to get a list of the running containers. You should see three containers with names similar to:
 ```text
 xyna
 modeller
