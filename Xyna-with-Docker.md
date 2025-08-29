@@ -19,7 +19,7 @@ In the "Xyna Factory Manager" you can click "Import Application" to add the appl
 
 ![grafik](https://github.com/Xyna-Factory/xyna/assets/155728902/8df53f24-7138-49a5-baa1-e3a4b619e649)
 
-# Developing Xyna with containers
+# Debuging Xyna with containers
 
 When using the containers for developing and testing Xyna, a few configuration changes in the `docker-compose.yml` are helpful.
 By default, the xyna container stops when the Xyna-Factory shuts down.
