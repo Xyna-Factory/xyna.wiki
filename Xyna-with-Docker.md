@@ -1,7 +1,6 @@
 ## Requirements
 - docker
 - docker-compose
-- vi/vim/nano/any text editor
 
 # Get your Docker Container Running
 
