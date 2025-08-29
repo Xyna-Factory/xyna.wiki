@@ -16,10 +16,10 @@ After you've done that you'll need to execute
 docker-compose --env-file example.env up -d
 ``` 
 
-Wait until it's finished loading the images from docker Hub and the containers are running. Use the command `docker ps` to get a list of the running containers. You should see three containers with names similar to:
+Wait until it's finished loading the images from docker Hub and the containers are running and the status of mariadb and xyna are 'Up (healthy)'. Use the command `docker ps --format '{{.Names}},{{.Status}}'` to get a list of the running containers and their status. You should see three containers with names similar to:
 ```text
-xyna
-modeller
-mariadb
+modeller,Up 31 seconds
+xyna,Up 32 seconds (healthy)
+mariadb,Up 54 seconds (healthy)
 ```
 Now you can open http://localhost:8000/modeller in your web browser login as user: `xyna` and password: `example` (Customizable in 'example.env' file)  and start working with your own local Xyna-Factory.
