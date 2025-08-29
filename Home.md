@@ -1,5 +1,5 @@
 ## First Steps
-* [Easy installaion via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [Tutorials](https://github.com/Xyna-Factory/xyna/wiki/Tutorials)
 * [YouTube](https://www.youtube.com/@XynaTV/videos)
 
