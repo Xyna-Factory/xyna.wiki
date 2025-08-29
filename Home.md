@@ -4,13 +4,13 @@
 * [YouTube: 1.0 Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
 * [[Roundtrip]]
 
-## Installation
-* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
-* [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
-
 ## Xyna-Modeller
 * [[Xyna Process Modeller]]
 * [[Xyna Factory Manager]]
+
+## Installation
+* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
 
 ## Repository overview
 * [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
