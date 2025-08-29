@@ -8,16 +8,8 @@
 * [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
 
-## Quicklinks
-* [[Control Structures]]
-* [[Modeling Blocks]] 
-* [[Workflow|Workflow]]
-* [[Data Type|Data Type]]
-* [[XMOM Object|XMOM Object]]
-* [[Order Type]] 
-* [[Workspace]]
+## Xyna-Modeller
 * [[Xyna Process Modeller]]
-* [[Order Overview]]
 * [[Xyna Factory Manager]]
 
 ## Repository overview
