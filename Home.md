@@ -18,7 +18,7 @@
 
 ## Installation
 * [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
-* [Installation Applications/ Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [Installation Applications / Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
 
 ## Repository overview
