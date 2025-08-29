@@ -5,6 +5,7 @@
 
 ## Tutorials
 * [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import)
+* [HTTP Forwarding Filter]
 
 ## YouTube
 * [Xyna Basics - Xyna Paradigms](https://www.youtube.com/watch?v=fdWKCDTPA9E)
