@@ -5,7 +5,7 @@
 # Get your Docker Container Running
 
 The easiest way to get your first factory running is via `docker-compose.yml` file and the associated `example.env` file.
-Pull one of the compose files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
+Pull both files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub . 
 
 After you've done that you'll need to execute 
 ```bash
