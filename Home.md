@@ -1,7 +1,7 @@
 ## First Steps
-[Easy installaion via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
-[Tutorials](https://github.com/Xyna-Factory/xyna/wiki/Tutorials)
-[YouTube](https://www.youtube.com/@XynaTV/videos)
+* [Easy installaion via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [Tutorials](https://github.com/Xyna-Factory/xyna/wiki/Tutorials)
+* [YouTube](https://www.youtube.com/@XynaTV/videos)
 
 ## Quicklinks
 [[Tutorials]] &nbsp;&nbsp;&nbsp; [[Control Structures]] &nbsp;&nbsp;&nbsp; [[Modeling Blocks]] 
