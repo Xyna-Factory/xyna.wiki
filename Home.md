@@ -1,5 +1,5 @@
 ## First Steps
-* [[Easy installation via Docker]] Easy installation of xyna with docker.
+* [[Easy installation via Docker]] Easy installation of xyna via docker.
 * [[Hello World]] Hello world tutorial to run your first xyna workflow.
 * [[Roundtrip]] Roundtrip from starting a little project to the creation of an up-and-running, exportable and reusable application.
 
