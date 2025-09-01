@@ -20,6 +20,7 @@ Wait until it's finished loading the images from docker Hub and the containers a
 
 ```text
 docker ps --format '{{.Names}},{{.Status}}'
+```
 
 You should see three containers with names similar to:
 ```text
