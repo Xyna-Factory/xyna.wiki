@@ -24,8 +24,8 @@
 * [Zeta 5 Zeta Components walk-through](https://www.youtube.com/watch?v=uN1PlNAQwuo)
 
 ## Xyna-Modeller
-* [[Xyna Process Modeller]] Detailed description of the graphical tool "Xyna Process Modeller".
-* [[Xyna Factory Manager]] Detailed description of the gui component  "Xyna Factory Modeller"
+* [[Xyna Process Modeller]] Detailed description of the graphical modelling tool "Xyna Process Modeller".
+* [[Xyna Factory Manager]] Detailed description of the graphical management tool "Xyna Factory Modeller"
 
 ## Installation
 * [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker) Easy installation of xyna via docker.
