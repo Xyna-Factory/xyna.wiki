@@ -40,6 +40,7 @@
 * [Zeta](https://github.com/Xyna-Factory/xyna-zeta) This repository holds a library based on angular.
 
 ## Images on Dockerhub
-* [xynafactory](https://hub.docker.com/u/xynafactory)
+* [xynafactory](https://hub.docker.com/u/xynafactory) The images of xyna ca be found on dockerhub
+
 ## Contribute
-* [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution) &nbsp; &nbsp;
+* [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution)
