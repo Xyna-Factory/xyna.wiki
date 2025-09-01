@@ -5,7 +5,7 @@
 
 ## Tutorials
 * [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import) Generating applications from OAS conform specifications and importing them into Xyna.
-* [[HTTP Forwarding Filter]]
+* [[HTTP Forwarding Filter]] How to use the Xyna HTTPForwarding Filter to publish a service.
 
 ## YouTube
 * [XynaTV](https://www.youtube.com/@XynaTV/videos)
