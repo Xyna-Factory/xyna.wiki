@@ -1,6 +1,6 @@
 ## First Steps
-* [[Easy installation via Docker]]
-* [[Hello World]]
+* [[Easy installation via Docker]] Easy installation of xyna with docker.
+* [[Hello World]] 
 * [[Roundtrip]]
 
 ## Tutorials
