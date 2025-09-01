@@ -43,4 +43,4 @@
 * [xynafactory](https://hub.docker.com/u/xynafactory) The images of xyna can be found on dockerhub
 
 ## Contribute
-* [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution)
+* [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution) You want to contribute to Xyna, ...
