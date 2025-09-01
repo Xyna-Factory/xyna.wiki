@@ -28,8 +28,8 @@
 * [[Xyna Factory Manager]]
 
 ## Installation
-* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
-* [Installation Applications / Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
+* [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker) Easy installation of xyna via docker.
+* [Installation Applications / Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker) Installation Applications / Debuging via Docker
 * [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
 * [GuiHttp Application: Configure from http to https](https://github.com/Xyna-Factory/xyna/wiki/GuiHttp%E2%80%90Application%E2%80%90configure%E2%80%90from%E2%80%90http%E2%80%90to%E2%80%90https)
 
