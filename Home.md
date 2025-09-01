@@ -30,7 +30,8 @@
 ## Installation
 * [Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
 * [Installation Applications / Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker)
-* [On-Premise-Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
+* [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation)
+* [GuiHttp Application: Configure from http to https](https://github.com/Xyna-Factory/xyna/wiki/GuiHttp%E2%80%90Application%E2%80%90configure%E2%80%90from%E2%80%90http%E2%80%90to%E2%80%90https)
 
 ## Repository overview
 * [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
