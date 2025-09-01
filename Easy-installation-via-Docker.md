@@ -28,4 +28,6 @@ modeller,Up 31 seconds (healthy)
 xyna,Up 32 seconds (healthy)
 mariadb,Up 53 seconds (healthy)
 ```
-Now you can open http://localhost:8000/modeller in your web browser login as user: `xyna` and password: `example` (Customizable in 'example.env' file)  and start working with your own local Xyna-Factory.
+Now you can open http://localhost:8000/modeller in your web browser.
+Login as user: `xyna` and password: `example` 
+(Customizable in 'example.env' file) and start working with your own local Xyna-Factory.
