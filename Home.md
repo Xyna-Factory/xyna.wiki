@@ -17,7 +17,7 @@
 * [Modeling Basics 4 Concurrency Handling](https://www.youtube.com/watch?v=q2_jGB5humk)
 * [Modeling Basics 5 Templates](https://www.youtube.com/watch?v=0C9ie8zAIW4)
 * [Modeling Basics 6 Storables](https://www.youtube.com/watch?v=cf_6vsKq4ZY)
-* [Coding with Xyna 01 Services](https://www.youtube.com/watch?v=AjP-KbE4k1E)
+* [Coding with Xyna 1 Services](https://www.youtube.com/watch?v=AjP-KbE4k1E)
 * [Zeta 1 Configure Xyna Community Instance for local GUI development](https://www.youtube.com/watch?v=MDMmfJKGu5Y)
 * [Zeta 2 First Zeta project](https://www.youtube.com/watch?v=dksoQxXpZIo)
 * [Zeta 4 Zeta Data Model](https://www.youtube.com/watch?v=HuHk4v7lG9M)
