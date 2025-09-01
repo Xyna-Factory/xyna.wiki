@@ -1,7 +1,7 @@
 ## First Steps
 * [[Easy installation via Docker]] Easy installation of xyna with docker.
 * [[Hello World]] Hello world tutorial to run your first xyna workflow.
-* [[Roundtrip]]
+* [[Roundtrip]] Roundtrip from starting a little project to the creation of an up-and-running, exportable and reusable application.
 
 ## Tutorials
 * [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import)
