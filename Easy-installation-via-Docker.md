@@ -16,7 +16,7 @@ After you've done that you'll need to execute
 docker-compose --env-file example.env up -d
 ``` 
 
-Wait until it's finished loading the images from docker Hub and the containers are running and the status of `mariadb`, `xyna` und `modeller` are `Up (healthy)`. Use the following command to get a list of the running containers and their status. 
+Wait until it's finished loading the images from docker Hub and the containers are running and the status of `mariadb`, `xyna` and `modeller` are `Up (healthy)`. Use the following command to get a list of the running containers and their status. 
 
 ```text
 docker ps --format '{{.Names}},{{.Status}}'
