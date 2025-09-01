@@ -24,7 +24,7 @@
 * [Zeta 5 Zeta Components walk-through](https://www.youtube.com/watch?v=uN1PlNAQwuo)
 
 ## Xyna-Modeller
-* [[Xyna Process Modeller]] Detailed description of the gui component "Xyna Process Modeller".
+* [[Xyna Process Modeller]] Detailed description of the graphical tool "Xyna Process Modeller".
 * [[Xyna Factory Manager]] Detailed description of the gui component  "Xyna Factory Modeller"
 
 ## Installation
