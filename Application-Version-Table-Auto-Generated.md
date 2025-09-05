@@ -1,6 +1,6 @@
 
 
-## Xyna Applications in Release Version 10.4.0.0
+## Xyna Applications in Release Version 10.4.0.3
 
 | Application-Name |Version |
 |--- | --- | 
@@ -14,7 +14,7 @@
 | FileMgmt | 1.0.10 | 
 | GitIntegration | 1.0.11 | 
 | GlobalApplicationMgmt | 1.0.10 | 
-| GuiHttp | 1.3.23 | 
+| GuiHttp | 1.3.23.1 | 
 | Http | 1.5.0 | 
 | IOSDevice | 1.0.2 | 
 | IOSXEDevice | 1.0.3 | 
@@ -46,7 +46,7 @@
 | Timeseries | 1.0.1 | 
 | UserRoleManagement | 1.0.7 | 
 | UserSessionMgmt | 1.0.2 | 
-| VelocityTemplateEngine | 1.2.3 | 
+| VelocityTemplateEngine | 1.2.5 | 
 | WebSphereMQ | 1.0.14 | 
 | XyPilot | 1.1.12 | 
 | XyPilotMetrics | 1.0.8 | 
