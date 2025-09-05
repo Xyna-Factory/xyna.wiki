@@ -33,6 +33,9 @@
 * [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation) On Premise Installation on linux server.
 * [GuiHttp Application: Configure from http to https](https://github.com/Xyna-Factory/xyna/wiki/GuiHttp%E2%80%90Application%E2%80%90configure%E2%80%90from%E2%80%90http%E2%80%90to%E2%80%90https) This guide walks you through the steps necessary to replace the default http trigger instance with https.
 
+## 
+* [Applications] https://github.com/Xyna-Factory/xyna/wiki/Application-Version-Table-Auto-Generated Available Applications
+
 ## Repository overview
 * [Xyna-Factory](https://github.com/Xyna-Factory/xyna-factory) This repository holds the server code, the Xyna-Applications and the buildfiles of Xyna.
 * [Xyna-Modeller](https://github.com/Xyna-Factory/xyna-modeller) This repository holds the Zeta-frontend of the Xyna-Modeller.
