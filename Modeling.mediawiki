@@ -31,6 +31,7 @@ You can undo (<kbd>Ctrl+Z</kbd>) and redo (<kbd>Ctrl+Y</kbd>) your modeling step
 *[[Workflow#Create a Workflow|How to create a Workflow]]
 *[[Data Type#Create a Data Type|How to create a Data Type]]
 *[[Coded Service#Create a Coded Service|How to create a Coded Service]]
+*[[Python-Code-Snippets]]
 *[[Modeling Hints]]
 *[[Xyna Process Modeller]]
 *[[Keyboard Shortcuts]]
