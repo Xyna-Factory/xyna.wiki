@@ -1,6 +1,6 @@
 
 
-## Xyna Applications in Release Version 10.4.0.3
+## Xyna Applications in Release Version 10.4.0.4
 
 | Application-Name |Version |
 |--- | --- | 
@@ -14,12 +14,12 @@
 | FileMgmt | 1.0.10 | 
 | GitIntegration | 1.0.11 | 
 | GlobalApplicationMgmt | 1.0.10 | 
-| GuiHttp | 1.3.23.1 | 
+| GuiHttp | 1.3.23.2 | 
 | Http | 1.5.0 | 
 | IOSDevice | 1.0.2 | 
 | IOSXEDevice | 1.0.3 | 
 | IOSXRDevice | 1.0.1 | 
-| Json | 1.4.0 | 
+| Json | 1.4.0.1 | 
 | JunOSDevice | 1.0.3 | 
 | LDAP | 1.0.5 | 
 | Mail | 1.4.4 | 
