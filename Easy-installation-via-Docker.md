@@ -24,9 +24,9 @@ docker ps --format '{{.Names}},{{.Status}}'
 
 You should see three containers with names similar to:
 ```text
-modeller,Up About a minute (healthy)
-xyna,Up About a minute (healthy)
-mariadb,Up About a minute (healthy)
+modeller,Up 2 minutes (healthy)
+xyna,Up 2 minutes (healthy)
+mariadb,Up 2 minutes (healthy)
 ```
 Now you can open http://localhost:8000/modeller in your web browser.
 Login as user: `xyna` and password: `example` 
