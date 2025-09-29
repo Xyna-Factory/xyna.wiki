@@ -1,6 +1,6 @@
 
 
-## Xyna Applications in Release Version 10.5.0.0
+## Xyna Applications in Release Version 10.5.0.1
 
 | Application-Name |Version |
 |--- | --- | 
