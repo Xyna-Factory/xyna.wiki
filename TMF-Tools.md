@@ -1,15 +1,15 @@
 ## General
 The [[TMF | https://www.tmforum.org/]] Tools split into 2 applications:
-* TMF Mapping Tools: Provide help mapping between TMF data model and a service based Xyna data model
+* TMF Mapping Tools: Provide help mapping between TMF640/633 data model and a service based Xyna data model
 * TMF Validation Tools: Validate TMF640 Services against TMF633 Service Specifications
 
-These can be used both, separately or together.
+These can be used separately as well as together.
 
 ## TMF Mapping Tools
 The TMF Mapping Tools are based on the following assumptions:
 * You want to implement TMF640 API but use a differently structured service data model in Xyna Data Types as the "backend"
 * You are ok with using the TMFv4 extension of TMF633 and TMF640 that are present in the OAS schema files: (https://github.com/Xyna-Factory/xyna-factory/tree/main/modules/xfmg/tmf/datamodels)
-* These changes include:
+* These extensions/changes include:
     * Backport of TMFv5 typed characteristics
     * Characteristics in ServiceRelationships
     * ExternalIdentifiers
@@ -31,7 +31,7 @@ There are also variants that use JSON documents as inputs/outputs where suitable
 ** OAS_Base (implicitely)
 
 ### Usage
-The typical steps to setup TMF Mapping Tools are: 
+The typical steps to setup TMF Mapping Tools are:
 * You generate the Service Provider application using the OAS Importer (Factory Manager) from the TMF 640 OAS schema file.
 * You add TMF Tools and Service Provider as additional dependencies to your workspace
 * You implement the OAS API "tmf640.provider.ServiceApi" and override the methods you need, for example "POST /service". In the Workflow implementing this method you call the "validation" and "instantiate" workflows from TMF Tools. Then you call the service activation logic based on your own data model.
