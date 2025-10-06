@@ -2,6 +2,7 @@
 The [[TMF | https://www.tmforum.org/]] Tools split into 2 applications:
 * TMF Mapping Tools: Provide help mapping between TMF data model and a service based Xyna data model
 * TMF Validation Tools: Validate TMF640 Services against TMF633 Service Specifications
+
 These can be used both, separately or together.
 
 ## TMF Mapping Tools
