@@ -19,6 +19,7 @@ TMF Mapping Tools are designed to support the following use cases, including wor
 1) "Instantiate" (**xfmg.tmf640.InstantiateService**): Map a TMF640 service representation to your own service data model in Xyna
 2) "Create Spec" (**xfmg.tmf633.CreateServiceSpecification**): Generate the TMF633 specification json for the corresponding services, based on the Xyna data types of the services
 3) "Transform" (**xfmg.tmf640.TransformService**): Reverse direction of 1)
+
 There are also variants that use JSON documents as inputs/outputs where suitable instead of instances of OAS generated data types: InstantiateServiceJSON, TransformServiceJSON
 
 ### Dependencies
