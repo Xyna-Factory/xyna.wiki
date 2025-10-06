@@ -43,7 +43,7 @@ For the TMF Mapping Tools to work you have to add [[Annotations | Annotations (T
 Compared to the TMF Mapping Tools the TMF Validation Tools use less assumptions. They are designed to validate TMF640 services, but do not depend on many specifics of the data model.
 The main Workflows are:
 * "Validation" (**xfmg.tmf640.validation.ValidateService**): Validate TMF640 services against service specification, including [[Constraints | Constraints (TMF Tools)]]
-** Variant that does not retrieve specification dynamically: **xfmg.tmf640.validation.ValidateServiceAgainstServiceSpecificationV3**
+    * Variant that does not retrieve specification dynamically: **xfmg.tmf640.validation.ValidateServiceAgainstServiceSpecificationV3**
 * "Validate changes" (**xfmg.tmf640.validation.ValidateAllowedChanges**): Validate changes from previous "version" of service to changed "version" against white lists.
 * "Set defaults" (**xfmg.tmf640.SetDefaultsForMissingCharacteristics**): Adds characteristics that are not present in a service if the specification provides a default for them
 * JSON based variants: ValidateServiceJSON, ValidateServiceAgainstServiceSpecificationJSON, SetDefaultsForMissingCharacteristicsJSON
