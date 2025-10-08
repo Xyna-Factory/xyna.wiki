@@ -1,6 +1,6 @@
 
 
-## Xyna Applications in Release Version 10.6.0.0
+## Xyna Applications in Commit 09bfb3142077aae309d308b7be51bbf7a458e3ca (08.10.2025)
 
 | Application-Name |Version |Description |
 |--- | --- | --- | 
