@@ -27,7 +27,7 @@
 | LDAP | 1.0.6 | Tools for interacting with LDAP services | 
 | OracleAQ | 1.0.2 | Using JMS-queues with (external) OracleAQ servers | 
 | SSHFile | 1.0.6 | SSH file transfer (SCP) | 
-| SSHTools | 1.0 | SSHTools f??r die Ger??tetypen | 
+| SSHTools | 1.0 | SSHTools for devicetypes | 
 | UserRoleManagement | 1.0.8 | Functionality to manage Xyna Factory user roles | 
 | Service_Catalog_Management_Client | 1.1.15 |  | 
 | Service_Activation_and_Configuration_Data_Model | 1.1.8 |  | 
