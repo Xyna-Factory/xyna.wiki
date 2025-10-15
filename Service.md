@@ -1,4 +1,5 @@
 ![Service used as Process Step](images/XPM_Service_marks.png)
+
 Service used as Process Step
 
 _Services_ in the context of the [[Xyna Factory]] are the foundation of a process-oriented automation of technical business processes. Services can be realized either as a [[Workflow]], [[Coded Service]] or [[Instance Service]]. 
