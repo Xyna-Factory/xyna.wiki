@@ -1,6 +1,3 @@
-[[images/ModelingBlock_CodedService.png|thumbnail|right|312px|<strong>Figure 1: </strong> Coded Service]]
-[[images/Modeling_CodedService.png|thumbnail|right|312px|<strong>Figure 2: </strong> Modeling a Coded Service]]
-
 A _Coded Service_ is an [[XMOM Object]] and can be used as a [[Modeling Block|Modeling Blocks]] of a [[Workflow]]. It is part of a [[Service Group]] and is a [[Java]] implementation of a [[Service]] in contrast to a realization as a [[Workflow]].
 
 ### Distinguish from an Instance Service
@@ -52,7 +49,7 @@ A Coded Service can be renamed from inside the Factory Navigation by using the S
 With this action, all references to the moved object will be adjusted.
 
 ## Remove a Coded Service
-To remove a Coded Service, you have to open its service group and press the ![Delete](images/Button_Delete.svg|24px) icon next to it.
+To remove a Coded Service, you have to open its service group and press the ![Delete](images/Button_Delete.svg) icon next to it.
 
 
 ## See Also
