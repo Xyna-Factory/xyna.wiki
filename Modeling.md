@@ -8,8 +8,8 @@ Modeled objects are:
  are special Data Types that only contain [[Coded Services|Coded Service]], coded in Java, either inline or by referencing an external jar file.
 
 ### Create
-[(A) Modeling Area, (B)  Tab Bar, (C) Icon Bar, (D) Side Panels](images/XPM_Overview_marks.png)
-
+![(A) Modeling Area, (B)  Tab Bar, (C) Icon Bar, (D) Side Panels](images/XPM_Overview_marks.png)
+(A) Modeling Area, (B)  Tab Bar, (C) Icon Bar, (D) Side Panels
 
 With the [[Xyna Process Modeller]], you are able to model all kinds of XMOM Objects. Opening the Xyna Process Modeller provides an empty Workflow to get started. For more details on how to create Workflows, see [[Create a Workflow|Workflow#Create a Workflow]].
 
