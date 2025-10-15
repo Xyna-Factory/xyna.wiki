@@ -31,7 +31,7 @@ Please note: For minimalistic Services or for testing and demonstration purposes
 The check mark at _Is abortable_ marks a Coded Service as abortable. This means that the downloaded Java Template for implementing the Service includes a method to define the behavior of the Service when aborted during runtime.
 
 ### Deploy the Service
-To store the Coded Service and to make changes taking effect, deploy the Service using the _Deployment_ symbol ![deploy](images/Toolbar_Icon_Deploy.svg|24px) in the left icon bar. The Deployment can only be executed successfully, if the library used in the Code Snippet of the Service was uploaded to the Service Group.
+To store the Coded Service and to make changes taking effect, deploy the Service using the _Deployment_ symbol ![deploy](images/Toolbar_Icon_Deploy.svg) in the left icon bar. The Deployment can only be executed successfully, if the library used in the Code Snippet of the Service was uploaded to the Service Group.
 
 Please note: Deploying a single Coded Service actually deploys the whole Service Group, the Coded Service is defined in.
 
