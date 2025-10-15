@@ -17,4 +17,4 @@ A Service can have one of the following manifestations:
 * [[Workflow]]
 * [[Prototype Service]]
 * [[Service Group]]
-* [https://en.wikipedia.org/wiki/Service-oriented_architecture Wikipedia:Service-Oriented Architecture]
+* [[https://en.wikipedia.org/wiki/Service-oriented_architecture Wikipedia:Service-Oriented Architecture]]
