@@ -11,6 +11,8 @@ A Service can have one of the following manifestations:
 * [[Instance Service]]: An Instance Service is an action of a [[Data Type]]. It can be implemented as Workflow, Java code, Python code or it can be abstract.
 * [[Prototype Service]]: Service, that is used throughout [[Rapid Prototyping]] before the implementation decision has been taken
 
+Java and Python implementations of Coded Services and Instance Services can be provided as an inline code snippet, or by referencing an implementation that is provided by a library. [[Template projects|Developing Template Projects]] can be generated to ensure a consistent interface between the XMOM and service implementation.
+
 ## See Also
 * [[Workflow]]
 * [[Prototype Service]]
