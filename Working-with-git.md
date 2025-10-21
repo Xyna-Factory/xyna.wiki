@@ -61,16 +61,16 @@ Modelled objects show up as "saved/XMOM/path/to/object.xml"
 ```
     cd path/to/git/workspaces
     git status
-    #see whats changed
+    # see whats changed
     git diff path/to/object.xml
-    #add changed object to staging (the set of objects that are to be committed soon)
+    # add changed object to staging (the set of objects that are to be committed soon)
     git add path/to/object.xml
-    #add/rm other other changes
-    #check you changes are what you want
+    # add/rm other other changes
+    # check you changes are what you want
     git diff --stashed
-    #commit the changes
+    # commit the changes
     git commit -m "my message"
-    #push
+    # push
     git push
 ```
  
