@@ -32,18 +32,18 @@ This comes together in the following overview of top level use cases:
 **2. Synchronize Workspace meta information with git**
 * Sync with file system
     * outgoing: ./xynafactory.sh createworkspacexml -split fine
-    * incoming: on CLI manually - this is where the gitintegration GUI shines
+    * incoming: Via CLI manually - this is where the gitintegration GUI shines
 * Sync with git
-    * outgoing: config directory in revisions dir contains output of createworkspacexml command
+    * outgoing: Config directory in revisions dir contains output of createworkspacexml command
     * incoming: git pull
 
 **3. Synchronize application.xml with git (needed for build process, contains version number of application)**
 * Sync with file system
     * outgoing: ./xynafactory.sh createapplicationxml
-    * incoming: nothing to do (relevant Xyna changes are contained in "workspace-xml")
+    * incoming: Nothing to do (relevant Xyna changes are contained in "workspace-xml")
 * Sync with git:
-    * outgoing: copy file into git manually
-    * incoming: nothing to do
+    * outgoing: Copy file into git manually
+    * incoming: Nothing to do
 
 ## Details
 The following adds more details on how to handle changes with or without usage of the gitintegration GUI (only called "GUI" later in this article). The GUI is available at "Factory Manager" -> Bottom left "GitIntegration".
