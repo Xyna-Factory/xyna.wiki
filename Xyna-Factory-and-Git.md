@@ -53,3 +53,4 @@ or refresh the whole workspace with `-d` option `./xynafactory.sh refreshworkspa
 
 ### See Also
 [[Git-Integration-Plugin]]
+[[Working-with-git]]: Covers more details about Git-Integration usage
