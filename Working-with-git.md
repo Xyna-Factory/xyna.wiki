@@ -170,7 +170,7 @@ The GUI will execute `git stash push -u` automatically before pulling and applyi
 ```
 You now have to follow the conflict resolution as described above.
 
-If files were merged during the pull resulting in conflicting files that contain the merge conflict markers (">>>>>>>>>>>>", "<<<<<<<<<<<<", etc), this will be shown in the textual output after "Conf:". You'll then have to look into these conflicts manually.
+If the merging of files would result in conflicting files that contain the merge conflict markers (">>>>>>>>>>>>", "<<<<<<<<<<<<", etc), this merge will be aborted and the files will be shown in the textual output after "Conf:". 
 
 
 
