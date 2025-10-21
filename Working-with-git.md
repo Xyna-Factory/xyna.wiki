@@ -85,7 +85,7 @@ Pull will _not_ automatically apply changes from workspace-xml to Xyna.
 ```
     cd path/to/git/workspaces
     git pull #or fetch+merge
-    # for each new or modified object it is enough refresh the xyna workspace (refreshes all objects in the workspace and redeploys them if necessary)
+    # for each new or modified object it is enough refresh the xyna workspace once (refreshes all objects in the workspace and redeploys them if necessary)
     path/to/xynafactory.sh refreshworkspace -workspace WS_NAME -d
     # deleted objects have to be deleted manually
     path/to/xynafactory.sh removexmomobject -workspaceName WS_NAME -fqName path/to/deleted/object
