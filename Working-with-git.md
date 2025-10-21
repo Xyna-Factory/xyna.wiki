@@ -169,7 +169,8 @@ The GUI will execute `git stash push -u` automatically before pulling and applyi
   Exception during pull: Applying stashed changes resulted in a conflict
 ```
 You now have to follow the conflict resolution as described above.
-   
+
+If files were merged during the pull resulting in conflicting files that contain the merge conflict markers (">>>>>>>>>>>>", "<<<<<<<<<<<<", etc), this will be shown in the textual output after "Conf:". You'll then have to look into these conflicts manually.
 
 
 
