@@ -151,6 +151,14 @@ On the CLI you'd typically execute `git pull`, which will either abort directly 
 
 If uncommitted changes prevented the merge to start in the first place, you'd either create additional commits (and go on with the above), or stash (e.g. `git stash push -u`) changes that are not ready to be committed. But after the pull you still have to reintegrate (`git stash pop`) the stashed files. This can again create conflicts, similar to the ones described above. Read the output of `git stash` commands to understand what you have to do: Rename files or decide on file or line level what to keep and what to discard.
 
+Be aware that `git stash pop` does not clean up after failure. That means a second execution may show different problems, because the partial execution of the command created files that are in the way of the second execution. A possible solution is to clean the working set before each retry of `git stash pop` with 
+```
+    # go back to the state of the last commit
+    git reset --hard HEAD
+    # delete untracked files
+    git clean -fd
+```
+
 Tips:
 ```
     # show diff between stash and working set
