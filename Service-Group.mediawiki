@@ -92,8 +92,9 @@ Before deleting an object, its dependencies to other XMOM Objects are checked. F
 Please note: Dependencies are only checked for objects which are deployed. Saved but not deployed XMOM Objects are being disregarded.
 
 ==See Also==
-*[[Coded Service]]
-*[[Service]]
-*[[Service Group Icon Bar]]
-*[[Eclipse]]
-*[https://en.wikipedia.org/wiki/Integrated_development_environment Wikipedia:Integrated development environment]
+* [[Coded Service]]
+* [[Service]]
+* [[Service Group Icon Bar]]
+* [[Eclipse]]
+* [https://www.youtube.com/watch?v=AjP-KbE4k1E YouTube-Tutorial for Services]
+* [https://en.wikipedia.org/wiki/Integrated_development_environment Wikipedia:Integrated development environment]
