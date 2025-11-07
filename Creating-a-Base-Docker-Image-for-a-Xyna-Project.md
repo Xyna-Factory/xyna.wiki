@@ -46,7 +46,7 @@ python3 createProjectBaseImage.py createDockerfile -input "my.project.1.properti
 ```
 
 ## Step 6: Build the Docker image
-With the Dockerfile generated in step 5, you can now generate a Docker image that is based on the image you chose in step 2 and contains your new customized Xyna Factory.
+With the Dockerfile generated in step 5, you can now create a new Docker image that is based on the image you chose in step 2 and contains your new customized Xyna Factory.
 In the folder with the generated Dockerfile, execute:
 ```bash
 docker build -t "<new-image-name>" .
