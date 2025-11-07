@@ -57,7 +57,7 @@ docker build -t "my.project.1.image.xyna" .
 ```
 
 ## Step 7: Start the Docker container
-Execute
+Execute:
 ```bash
 docker run -d -t --name "<new-container-name>" "<new-image-name>"
 ```
