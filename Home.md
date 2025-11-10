@@ -29,7 +29,7 @@
 
 ## Installation
 * [[Easy installation via Docker]] Easy installation of xyna via docker.
-* [[Installation Applications / Debuging via Docker]](https://github.com/Xyna-Factory/xyna/wiki/Xyna-with-Docker) Installation Applications / Debuging via Docker
+* [[Installation Applications / Debuging via Docker]] Installation Applications / Debuging via Docker.
 * [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation) On Premise Installation on linux server.
 * [GuiHttp Application: Configure from http to https](https://github.com/Xyna-Factory/xyna/wiki/GuiHttp%E2%80%90Application%E2%80%90configure%E2%80%90from%E2%80%90http%E2%80%90to%E2%80%90https) This guide walks you through the steps necessary to replace the default http trigger instance with https.
 
