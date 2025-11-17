@@ -33,7 +33,7 @@ The Plugin needs a serialized version of the [[Git-Integration-Plugin#Workspace 
 
 Variant (2) is only recommended for small Workspaces.
 
-'''Keep in mind:''' This information - regardless of being stored in only a file workspace.xml or distributed between that file and some others - is commonly referred to as Workspace-XML, regardles of the mode being used.
+'''Keep in mind:''' This information is commonly referred to as Workspace-XML, regardles of it being stored in only one file - workspace.xml - or distributed between that file and some others.
 
 ===Setting up Git repository===
 * Create a folder for the server repository, e.g. <code>xyna_001/repo/server/gittest</code> and switch to it
