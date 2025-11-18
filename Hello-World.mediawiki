@@ -1,0 +1,14 @@
+=!!! Under Construction !!!=
+
+The following tutorial explains a minimalistic use-case of the Xyna Factory. It will describe the following aspects:
+
+* Creating a Workflow
+* Running the Workflow
+* Monitoring the results
+
+==Creating a minimalistic Workflow==
+When you start the GUI, you are asked to select a [[Workspace]], which is the section of the Factory in which you create your content. Select "default workspace" for this tutorial.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/cd6798f8-cebd-4a9b-b25b-1eac467b161b" />
+
+Now you can use the [[Process Modeller]] to model processes graphically via drag & drop.
