@@ -4,18 +4,23 @@ The following tutorial explains a minimalistic use-case of the Xyna Factory. It 
 
 * Creating a Workflow
 * Running the Workflow
-* Monitoring the results
+* Monitoring the Results
 
 ==Creating a minimalistic Workflow==
+===1. Selecting Workspace===
 When you start the GUI, you are asked to select a [[Workspace]], which is the section of the Factory in which you create your content. Select "default workspace" for this tutorial.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/cd6798f8-cebd-4a9b-b25b-1eac467b161b" />
 
-Now you can use the [[Xyna Process Modeller|Process Modeller]] to model so-called Workflows, which are templates for process that can be run in Xyna.
+Now you can use the [[Xyna Process Modeller|Process Modeller]] to model so-called Workflows, which are templates for process that can be run in Xyna. The Process Modeller automatically opens a new Workflow after you select the Workspace. You can also create a new one via the topmost button in the Icon Bar at the left hand side.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/b65fef76-84e9-4a1a-b767-9dfae4eb9885" />
 
-Creating a Workflow is simply done by dragging and dropping steps into the Modelling Area - either from the Icon Bar on the left or from one of the Side Panels on the right hand side. You can also add inputs/outputs by draging them into the corresponding areas on the top/buttom.
+Editing a Workflow is simply done by dragging and dropping steps into the modelling area - either from the Icon Bar on the left or from one of the Side Panels on the right hand side. You can also add inputs/outputs by draging them into the corresponding areas on the top/buttom.
 
+===2. Adding an Output Variable===
+For the Workflow to return values, you need to add at least one output variable. In this example, we use a basic [[Data Type]] that comes with Xyna and can store a String value. To that end, click on the magnifier icon in side panels area on the right and type "text" in the search field.
 
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e892429e-e4f1-43b3-9722-ab410afbc81f" />
 
+This searches the Xyna Factory for elements to be used in Workflows (so-called [[XMOM Object|XMOM Objects]]) that are accessible from your current Workspace.
