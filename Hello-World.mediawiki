@@ -55,6 +55,6 @@ Our Hello World Workflow is now finished. To save it, click the one of the disk 
 
 This will trigger a dialog in which you can name the Workflow and select the path under which it's stored within the current Workspace. Xyna comes with a set of Workflows, Data Types, etc. that are stored under specific paths, which is explained in [[Department]]. For this Hello World example, you can just use your initials.
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/6737dc3d-68a2-4d45-bf68-00872faeb3fc" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/c55e1c22-a63e-4ce3-b1fd-33483ea2cd0b" />
 
-To run a Workflow you have to deploy it first. This is done by clicking the Gear Wheels icon.
+To run a Workflow you have to deploy it first. This is done by clicking the gear wheels icon (right under the disk icons).
