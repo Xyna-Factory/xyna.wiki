@@ -47,4 +47,6 @@ Observe that the circle at the output of the Workflow is not red anymore, but tu
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bd036910-dd72-44c1-b48e-430a3940c290" />
 
+===d) Saving/Deployig the Workflow===
+
 Our Hello World Workflow is now finished. To run it, we have to save it ...
