@@ -14,7 +14,7 @@ When you start the GUI, you are asked to select a [[Workspace]], which is the se
 
 Now you can use the [[Xyna Process Modeller|Process Modeller]] to model so-called Workflows, which are templates for process that can be run in Xyna. The Process Modeller automatically opens a new Workflow after you select the Workspace. You can also create a new one via the topmost button in the Icon Bar at the left-hand side.
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/b65fef76-84e9-4a1a-b767-9dfae4eb9885" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/1379091a-6ba6-485a-9ee8-16c49ebb6718" />
 
 Editing a Workflow is simply done by dragging and dropping steps into the modelling area - either from the icon bar on the left or from one of the side panels on the right-hand side. You can also add inputs/outputs by dragging them into the corresponding areas on the top/bottom.
 
