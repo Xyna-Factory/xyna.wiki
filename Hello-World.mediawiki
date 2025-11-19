@@ -11,4 +11,11 @@ When you start the GUI, you are asked to select a [[Workspace]], which is the se
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/cd6798f8-cebd-4a9b-b25b-1eac467b161b" />
 
-Now you can use the [[Xyna Process Modeller|Process Modeller]] to model processes graphically via drag & drop.
+Now you can use the [[Xyna Process Modeller|Process Modeller]] to model so-called Workflows, which are templates for process that can be run in Xyna.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/b65fef76-84e9-4a1a-b767-9dfae4eb9885" />
+
+Creating a Workflow is simply done by dragging and dropping steps into the Modelling Area - either from the Icon Bar on the left or from one of the Side Panels on the right hand side. You can also add inputs/outputs by draging them into the corresponding areas on the top/buttom.
+
+
+
