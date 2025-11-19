@@ -23,16 +23,12 @@ For the Workflow to return values, you need to add at least one output variable.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/a2467058-67e0-4b74-b5e3-7f6bf5dada67" />
 
-Drag the top search result - Text - into the output area of the Workflow.
+Drag _Text_ (the top search result) into the output area of the Workflow.
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/2224de09-57cd-460a-8fc4-f6429e49a1be" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/985c3ca0-9ebd-4672-8993-d824a43eb4bb" />
 
 The variable is shown with a red circle at the left-hand side, meaning Xyna doesn't know what value to assign to it. To fix this, we add a step to the Workflow that returns a value. Drag and drop a Mapping step (the symbol with an M and an down-arrow) from the icon bar and drop it into the modelling area.
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/62fcb1f3-2b10-4785-a837-441ba2bf8ae2" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/992ac395-3b28-498a-b60e-3ac97d7000ff" />
 
-This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs.
-
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/582f6660-4077-40b2-aecd-92511aab6c85" />
-
-For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, simply drag the Text Data Type from the search result on the right into the output area of the Mapping step.
+This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs. For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, simply drag the Text Data Type from the search result on the right into the output area of the Mapping step.
