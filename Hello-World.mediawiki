@@ -6,8 +6,8 @@ The following tutorial explains a minimalistic use-case of the Xyna Factory. It 
 * Running the Workflow
 * Monitoring the Results
 
-==1. Creating a minimalistic Workflow==
-===a) Selecting a Workspace===
+==1 Creating a minimalistic Workflow==
+===1.1 Selecting a Workspace===
 When you start the GUI, you are asked to select a [[Workspace]], which is the section of the Factory in which you create your content. Select "default workspace" for this tutorial.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/cd6798f8-cebd-4a9b-b25b-1eac467b161b" />
@@ -18,7 +18,7 @@ Now you can use the [[Xyna Process Modeller|Process Modeller]] to model so-calle
 
 Editing a Workflow is simply done by dragging and dropping steps into the modelling area - either from the icon bar on the left or from one of the side panels on the right-hand side. You can also add inputs/outputs by dragging them into the corresponding areas on the top/bottom.
 
-===b) Adding an Output Variable===
+===1.2 Adding an Output Variable===
 For the Workflow to return values, you need to add at least one output variable. In this example, we use a basic [[Data Type]] that comes with Xyna and can store a String value. To that end, click on the magnifier icon in side panels area on the right and type "text" in the search field. This searches the Xyna Factory for elements to be used in Workflows (so-called [[XMOM Object|XMOM Objects]]) that are accessible from your current Workspace.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/a2467058-67e0-4b74-b5e3-7f6bf5dada67" />
@@ -31,7 +31,7 @@ The variable is shown with a red circle at the left-hand side, meaning Xyna does
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/992ac395-3b28-498a-b60e-3ac97d7000ff" />
 
-===c) Assigning a Value to the Output Variable===
+===1.3 Assigning a Value to the Output Variable===
 
 This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs. For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, drag the Text Data Type from the search result on the right into the output area of the Mapping step.
 
@@ -47,6 +47,6 @@ Observe that the circle at the output of the Workflow is not red anymore, but tu
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bd036910-dd72-44c1-b48e-430a3940c290" />
 
-===d) Saving/Deployig the Workflow===
+===1.4 Saving/Deployig the Workflow===
 
 Our Hello World Workflow is now finished. To run it, we have to save it ...
