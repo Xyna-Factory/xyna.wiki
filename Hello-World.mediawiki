@@ -21,6 +21,6 @@ Editing a Workflow is simply done by dragging and dropping steps into the modell
 ===2. Adding an Output Variable===
 For the Workflow to return values, you need to add at least one output variable. In this example, we use a basic [[Data Type]] that comes with Xyna and can store a String value. To that end, click on the magnifier icon in side panels area on the right and type "text" in the search field.
 
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e892429e-e4f1-43b3-9722-ab410afbc81f" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/0c7ecf39-06db-410c-892e-ae5137b0885d" />
 
 This searches the Xyna Factory for elements to be used in Workflows (so-called [[XMOM Object|XMOM Objects]]) that are accessible from your current Workspace.
