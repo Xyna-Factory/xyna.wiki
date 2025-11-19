@@ -49,4 +49,12 @@ Observe that the circle at the output of the Workflow is not red anymore, but tu
 
 ===1.4 Saving/Deployig the Workflow===
 
-Our Hello World Workflow is now finished. To run it, we have to save it ...
+Our Hello World Workflow is now finished. To save it, click the one of the disk icons in the icon bar (the upper one corresponds to "save", while the lower one does "save as..."). This persists the Worklow. It can be done regardless of the Workflow being ready to run, yet. For instance, a Workflow with an unassigned variable (red circle) can be saved, but not executed. 
+
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/3810652a-a511-4553-b7c7-98b429b9dd00" />
+
+This will trigger a dialog in which you can name the Workflow and select the path under which it's stored within the current Workspace. Xyna comes with a set of Workflows, Data Types, etc. that are stored under specific paths, which is explained in [[Department]]. For this Hello World example, you can just use your initials.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/01ecf003-f220-44d1-969d-e32e4bb447f0" />
+
+When a Workflow is ready for execution, you have deploy it, first. This is done by clicking the deploy icon (gear wheels, right under the save icons).
