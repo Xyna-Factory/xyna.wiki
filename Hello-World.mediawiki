@@ -33,4 +33,13 @@ The variable is shown with a red circle at the left-hand side, meaning Xyna does
 
 ===c) Assigning a Value to the Output Variable===
 
-This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs. For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, simply drag the Text Data Type from the search result on the right into the output area of the Mapping step.
+This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs. For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, drag the Text Data Type from the search result on the right into the output area of the Mapping step.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bf103d3c-2a5e-4756-8ac4-f0e6c08545d3" />
+
+Now click the plus button in the Mapping step. This creates a new assignment for an output variable. Click on the empty space on the right-hand side of the variable in the new assignment. A Data Type can have member variables (and also Services). More details about this can be found under [[Data Type]]. To assign a value to a member variable, hit the period key and select it in the dropdown menu. In this case, we use a simple Data Type that has only one member variable, named text. You can select it via the mouse or the keyboard. Next, hit the colon or equals key to assign a value to this member.
+
+Here, you can create formulas to build the value you want to assign. In case the Mapping would have input variables, you could drag them into the formula. In this simple case, we just assign a fixed value. Those are put in quotes, so you need to enter a quotation mark and enter the text you want to assign. Lets use the traditional "Hello World!" and hit the enter key.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/ac1e8bfe-8494-46bd-b952-ffae4629d622" />
+
