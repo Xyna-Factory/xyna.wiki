@@ -7,7 +7,7 @@ The following tutorial explains a minimalistic use-case of the Xyna Factory. It 
 * Monitoring the Results
 
 ==1. Creating a minimalistic Workflow==
-===a) Selecting Workspace===
+===a) Selecting a Workspace===
 When you start the GUI, you are asked to select a [[Workspace]], which is the section of the Factory in which you create your content. Select "default workspace" for this tutorial.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/cd6798f8-cebd-4a9b-b25b-1eac467b161b" />
