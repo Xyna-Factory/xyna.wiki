@@ -51,7 +51,7 @@ Observe that the circle at the output of the Workflow is not red anymore, but tu
 
 Our Hello World Workflow is now finished. To save it, click the one of the disk icons in the icon bar (the upper one corresponds to "Save", while the lower one does "Save As..."). This persists the Worklow. It can be done regardless of the Workflow being ready to run, yet. For instance, a Workflow with an unassigned variable (red circle) can be saved, but not executed. 
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/3810652a-a511-4553-b7c7-98b429b9dd00" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/0ddcb093-b440-4bfb-ae0d-e9f105f1ac5a" />
 
 This will trigger a dialog in which you can name the Workflow and select the path under which it's stored within the current Workspace. Xyna comes with a set of Workflows, Data Types, etc. that are stored under specific paths, which is explained in [[Department]]. For this Hello World example, you can just use your initials.
 
