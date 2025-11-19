@@ -43,7 +43,7 @@ Here, you can create formulas to build the value you want to assign. In case the
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/fe48643b-11c5-47ae-9b29-c92b49d12260" />
 
-Observe that the circle at the output of the Workflow is not red anymore, but turned to white. Meaning Xyna found a fitting match within the Workflow and automatically connected it. The Workflow will now return the Text value from the Mapping step. You can track this by clicking either at the output variable of the Mapping or the Workflow.
+Observe that the circle at the output of the Workflow is not red anymore, but turned to white, meaning Xyna found a fitting match within the Workflow and automatically connected it. The Workflow will now return the value we assigned in the Mapping step. You can track this by clicking either at the output variable of the Mapping or the Workflow.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bd036910-dd72-44c1-b48e-430a3940c290" />
 
