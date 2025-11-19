@@ -31,6 +31,6 @@ The variable is shown with a red circle at the left-hand side, meaning Xyna does
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/992ac395-3b28-498a-b60e-3ac97d7000ff" />
 
-===c) Assigning a value to the Output Variable===
+===c) Assigning a Value to the Output Variable===
 
 This step is used to assign values to variables. It can have input and output variables, as well as assignments to assign values to the outputs. For the sake of simplicity, we only add an output variable of the same type as the Workflow output. To achieve this, simply drag the Text Data Type from the search result on the right into the output area of the Mapping step.
