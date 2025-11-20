@@ -59,7 +59,7 @@ This will trigger a dialog in which you can name the Workflow and select the pat
 
 '''Attention:''' To run a Workflow you have to deploy it first. This is done by clicking the gear wheels icon (right under the disk icons).
 
-<img width="3844" height="2160" alt="image" src="https://github.com/user-attachments/assets/b25b5acb-0ec6-44f4-be76-ea4c6573ba09" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/7badab19-2d59-4817-8203-acca7a62b708" />
 
 ==2 Running the Workflow==
 
