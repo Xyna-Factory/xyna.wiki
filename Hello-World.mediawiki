@@ -87,5 +87,12 @@ This view shows you all the details of the Order execution. You can see the inpu
 * [[XMOM Object]]
 * [[Department]]
 
-==YouTube Tutorials==
-* 
+==YouTube==
+* [Modeling Basics 1 Mappings, Conditions and Lists](https://www.youtube.com/watch?v=JRwMNaLDlGc)
+* [Modeling Basics 2 Monitoring](https://www.youtube.com/watch?v=Og6lHvNt5E0)
+* [Modeling Basics 3 Data Types and Exceptions](https://www.youtube.com/watch?v=HYPVhZEzR-0)
+* [Modeling Basics 4 Concurrency Handling](https://www.youtube.com/watch?v=q2_jGB5humk)
+* [Modeling Basics 5 Templates](https://www.youtube.com/watch?v=0C9ie8zAIW4)
+* [Modeling Basics 6 Storables](https://www.youtube.com/watch?v=cf_6vsKq4ZY)
+* [Coding with Xyna 1 Services](https://www.youtube.com/watch?v=AjP-KbE4k1E)
+* [Xyna Basics - Workspaces and Applications](https://www.youtube.com/watch?v=2lsLTD7jL8c)
