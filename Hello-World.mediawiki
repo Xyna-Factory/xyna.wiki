@@ -57,4 +57,6 @@ This will trigger a dialog in which you can name the Workflow and select the pat
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/c55e1c22-a63e-4ce3-b1fd-33483ea2cd0b" />
 
-To run a Workflow you have to deploy it first. This is done by clicking the gear wheels icon (right under the disk icons).
+'''Attention:''' To run a Workflow you have to deploy it first. This is done by clicking the gear wheels icon (right under the disk icons).
+
+<img width="3844" height="2160" alt="image" src="https://github.com/user-attachments/assets/b25b5acb-0ec6-44f4-be76-ea4c6573ba09" />
