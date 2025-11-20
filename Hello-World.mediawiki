@@ -81,8 +81,8 @@ This view shows you all the details of the Order execution. You can see the inpu
 
 ==Further reading==
 * [[Xyna Process Modeller|Process Modeller]]
-* [[Xyna Process Monitor]|Process Monitor]]
-* [[Order]]
+* [[Xyna Process Monitor|Process Monitor]]
+* [[Xyna Order|Order]]
 * [[Workspace]]
 * [[XMOM Object]]
 * [[Department]]
