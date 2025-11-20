@@ -70,3 +70,11 @@ Workflows can be triggered via multiple ways like being called from a website, s
 This opens a dialog that allows to manually enter values for the input variables of the Workflow. Our example doesn't have any and we can simply start via the button "Launch and wait" which launches the Workflow and waits until it's finished to show the output it generates. As we can see, it return an instance of the Data Type Text that contains the "Hello World!" in its member variable text. Congratulations, you've just created and executed your first Hello World Workflow!
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/942548db-c75d-49ab-830a-a6876034f1c3" />
+
+==3 Monitoring the Results==
+
+To give you a glance into the monitoring features of Xyna, lets look at the so-called Audit of the Workflow, which shows you the details of the execution you just triggered. Testing the Workflow caused Xyna to run an [[Order]]. An executed Order gets a unique Order ID, which is also shown in this dialog. Clicking the ID will open the so-called Audit of the Order.
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e6c635b9-d8ce-4a2f-97d9-34d6c046ac32" />
+
+This view shows you all the details about the Order execution. You can see the input and output values of every step by clicking the Workflow and every step.
