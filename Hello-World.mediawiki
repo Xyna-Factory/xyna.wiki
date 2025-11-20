@@ -80,9 +80,9 @@ To give you a glance into the monitoring features of Xyna, let's look at the so-
 This view shows you all the details of the Order execution. You can see the input and output values of every step by clicking on them. More details about monitoring can be found in the section [[Xyna Process Monitor|Process Monitor]]
 
 ==Further reading==
-* [[Xyna Process Modeller|Process Modeller]]
-* [[Xyna Process Monitor|Process Monitor]]
-* [[Xyna Order|Order]]
+* [[Xyna Process Modeller]]
+* [[Xyna Process Monitor]]
+* [[Xyna Order]]
 * [[Workspace]]
 * [[XMOM Object]]
 * [[Department]]
