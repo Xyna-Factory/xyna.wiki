@@ -87,7 +87,7 @@ This view shows you all the details of the Order execution. You can see the inpu
 * [[XMOM Object]]
 * [[Department]]
 
-==YouTube==
+==YouTube Tutorials==
 * [https://www.youtube.com/watch?v=JRwMNaLDlGc Modeling Basics - 1 - Mappings, Conditions and Lists]
 * [https://www.youtube.com/watch?v=Og6lHvNt5E0 Modeling Basics - 2 - Monitoring]
 * [https://www.youtube.com/watch?v=HYPVhZEzR-0 Modeling Basics - 3 - Data Types and Exceptions]
