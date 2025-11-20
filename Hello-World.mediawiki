@@ -60,3 +60,9 @@ This will trigger a dialog in which you can name the Workflow and select the pat
 '''Attention:''' To run a Workflow you have to deploy it first. This is done by clicking the gear wheels icon (right under the disk icons).
 
 <img width="3844" height="2160" alt="image" src="https://github.com/user-attachments/assets/b25b5acb-0ec6-44f4-be76-ea4c6573ba09" />
+
+==2 Running the Workflow==
+
+Workflows can be triggered via multiple ways like being called from a website, scheduled to run at a certain time or through external triggers from other systems that interact with Xyna. For this Hello World example, we simply start it by hand via the Workflow Tester. This can by done by clicking the context menu button of the Workflow, which can be found on the right-hand side of the Workflow header, and then selecting "Test Workflow...".
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bd751499-9397-4a6c-a8c3-aa039199168e" />
