@@ -63,6 +63,10 @@ This will trigger a dialog in which you can name the Workflow and select the pat
 
 ==2 Running the Workflow==
 
-Workflows can be triggered via multiple ways like being called from a website, scheduled to run at a certain time or through external triggers from other systems that interact with Xyna. For this Hello World example, we simply start it by hand via the Workflow Tester. This can by done by clicking the context menu button of the Workflow, which can be found on the right-hand side of the Workflow header, and then selecting "Test Workflow...".
+Workflows can be triggered via multiple ways like being called from a website, scheduled to run at a certain time or through external triggers from other systems that interact with Xyna. For this Hello World example, we start it by hand via the Workflow Tester, which can by done by clicking the context menu button of the Workflow, which can be found on the right-hand side of the Workflow header, and then selecting "Test Workflow...".
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bd751499-9397-4a6c-a8c3-aa039199168e" />
+
+This opens a dialog that allows to manually enter values for the input variables of the Workflow. Our example doesn't have any and we can simply start via the button "Launch and wait" which launches the Workflow and waits until it's finished to show the output it generates. As we can see, it return an instance of the Data Type Text that contains the "Hello World!" in its member variable text. Congratulations, you've just created and executed your first Hello World Workflow!
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/942548db-c75d-49ab-830a-a6876034f1c3" />
