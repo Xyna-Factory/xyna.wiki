@@ -73,7 +73,7 @@ This opens a dialog. Our example Workflow doesn't have any inputs, but in case i
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/9e292798-20fa-4945-a25b-d031adfa6730" />
 
-To give you a glance into the monitoring features of Xyna, let's look at the so-called Audit, which shows you the details of the execution you just triggered. Testing the Workflow caused Xyna to run an [[Order]]. An executed Order gets a unique Order ID, which is also shown in this dialog. Clicking the ID will open the Audit of the Order.
+To give you a glance into the monitoring features of Xyna, let's look at the so-called Audit, which shows you the details of the execution you just triggered. Testing the Workflow caused Xyna to run an [[Xyna Order|Order]]. An executed Order gets a unique Order ID, which is also shown in this dialog. Clicking the ID will open the Audit of the Order.
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e6c635b9-d8ce-4a2f-97d9-34d6c046ac32" />
 
