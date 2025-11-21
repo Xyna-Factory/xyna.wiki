@@ -77,7 +77,7 @@ To give you a glance into the monitoring features of Xyna, let's look at the so-
 
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/e6c635b9-d8ce-4a2f-97d9-34d6c046ac32" />
 
-This view shows you all the details of the Order execution. You can see the input and output values of every step by clicking on them. More details about monitoring can be found in the section [[Xyna Process Monitor|Process Monitor]]
+This view shows you all the details of the Order execution. You can see the input and output values of every step by clicking on it. More details about monitoring can be found in the section [[Xyna Process Monitor|Process Monitor]]
 
 ==See Also==
 * [[Xyna Process Modeller]]
