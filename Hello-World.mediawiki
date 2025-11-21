@@ -2,7 +2,7 @@ The following tutorial explains a minimalistic use-case of the Xyna Factory. It 
 
 * Creating a simple Workflow
 * Running the Workflow
-* Monitoring the Results
+* Monitoring the results
 
 ==1 Creating a Simple Workflow==
 ===1.1 Selecting a Workspace===
