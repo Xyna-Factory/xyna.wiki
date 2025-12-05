@@ -4,7 +4,7 @@ For the example below to work, you first need a datatype that implements the abs
 
 Create a new datatype with label (for this example) "Mock Device Type", path "test.device", and base type "xact.connection.DeviceType".
 
-Override all methods; those with output value boolean need to just return true, the other method with output values just return the matching input parameter.
+Override all methods; those with output value boolean need to just return true, the other methods with output values just return the matching input parameter.
 
 
 # Example Workflow: Copy File to Remote Host with SCP
@@ -67,7 +67,7 @@ Override all methods; those with output value boolean need to just return true, 
 ### Mapping
 * Output: xact.connection.Command
 * Attribute Mappings:
-  * content := \<the shell command you want to execute on the remote host, for example 'echo "test ssh 1" > /tmp/test_ssh_1.out'
+  * content := \<the shell command you want to execute on the remote host, for example: 'echo "test ssh 1" > /tmp/test_ssh_1.out'
 
 ### Mapping
 * Output: xact.ssh.SSHSendParameter
