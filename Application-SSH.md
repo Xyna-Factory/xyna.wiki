@@ -1,6 +1,6 @@
 
 # Create Mock Device Type
-First, you need a datatype that implements the abstract parent type "xact.connection.DeviceType".
+For the example below to work, you first need a datatype that implements the abstract parent type "xact.connection.DeviceType".
 
 Create a new datatype with label (for this example) "Mock Device Type", path "test.device", and base type "xact.connection.DeviceType".
 
