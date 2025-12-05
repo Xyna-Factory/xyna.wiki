@@ -1,7 +1,6 @@
 
-
 # Create Mock Device Type
-First, you need a datatype that implements the abstract parent type "xact.connection.DeviceType".
+For the example below to work, you first need a datatype that implements the abstract parent type "xact.connection.DeviceType".
 
 Create a new datatype with label (for this example) "Mock Device Type", path "test.device", and base type "xact.connection.DeviceType".
 
@@ -32,6 +31,8 @@ Override all methods; those with output value boolean need to just return true, 
 ### Mapping
 * Input: list of xact.connection.ConnectionTypeSpecificExtension
 * Output: test.device.MockDeviceType
+* Attribute Mappings:
+  * connection type specific extension := input list ConnectionTypeSpecificExtension
 
 ### Mapping
 * Output: xact.telnet.TelnetSendParameter
@@ -44,3 +45,4 @@ Override all methods; those with output value boolean need to just return true, 
 
 ### Service Call
 * xact.telnet.TelnetConnection -> Disconnect
+
