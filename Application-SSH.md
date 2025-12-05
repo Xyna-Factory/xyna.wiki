@@ -50,9 +50,9 @@ Override all methods; those with output value boolean need to just return true, 
   * username := \<username>
   * password := \<password>
   * host key checking := input No
-  * Attribute Mappings:uthentication modes[0] := input Password
+  * authentication modes[0] := input Password
   * session connection timeout in milliseconds := 5000
-  * key algorithms := \<if necessary, add key algorithms here. In the test were added: ssh-ed25519, ecdsa-sha2-nistp384, ecdsa-sha2-nistp256, ssh-rsa-cert-v01@openssh.com >
+  * key algorithms := \<if necessary, add key algorithms here. In the test were added: `ssh-ed25519`, `ecdsa-sha2-nistp384`, `ecdsa-sha2-nistp256`, `ssh-rsa-cert-v01@openssh.com`>
 
 ### Mapping
 * Input: xact.ssh.SSHConnectionParameter
