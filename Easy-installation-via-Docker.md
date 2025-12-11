@@ -31,3 +31,5 @@ mariadb,Up 2 minutes (healthy)
 Now you can open http://localhost:8000/modeller in your web browser.
 Login as user: `xyna` and password: `example` 
 (Customizable in 'example.env' file) and start working with your own local Xyna-Factory.
+
+If you want to update the xyna or modeller image of your deployment, follow the [Update Guide](https://github.com/Xyna-Factory/xyna/wiki/Update-Xyna-Docker-installation).
