@@ -1,4 +1,4 @@
-This guide assumes you followed the https://github.com/Xyna-Factory/xyna/wiki/Easy-installation-via-Docker installation and have a xyna container running.
+This guide assumes you followed the [installation guide](https://github.com/Xyna-Factory/xyna/wiki/Easy-installation-via-Docker) and have a xyna container running.
 The tmp volume of the xyna container will be recreated. All files in the /tmp directory of the xyna container will be
 replaced by the files provided by the new image, so make sure you saved all files you want to keep before removing the volume.
 Additionally, all containers will be recreated. Files stored on persistent volumes will be available in the new containers.
