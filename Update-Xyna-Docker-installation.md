@@ -28,8 +28,12 @@ docker volume ls
 ```
 The relevant volume has the name of your current directory, followed by `_xyna-tmp`.
 
-**(III)** Update the tag of the xyna and modeller service in example.env. You can find available tags on dockerhub:
-https://hub.docker.com/u/xynafactory
+**(III)** Update the tag of the xyna and modeller service in example.env. You can find available tags on dockerhub: https://hub.docker.com/u/xynafactory
+
+```bash
+XYNA_IMAGE=xynafactory/factory:<NEW_TAG>
+MODELLER_IMAGE=xynafactory/modeller:<NEW_TAG>
+```
 
 **(IV)** Finally, create the new containers by calling
 ```bash
@@ -37,4 +41,4 @@ docker compose --env-file example.env up -d
 ```
 During startup, the xyna factory reads the old version.xml file from storage/defaultDEFAULT and applies relevant updates.
 
-To update applications, use the new xyna delivery item in the tmp directory of the xyna container.
+To update applications, use the new xyna delivery item in the tmp directory of the xyna container. Consult this [guide](https://github.com/Xyna-Factory/xyna/wiki/Working-with-Xyna-in-Docker#installing-xyna-applications) for a detailed walkthrough.
