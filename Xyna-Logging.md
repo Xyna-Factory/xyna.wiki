@@ -11,11 +11,17 @@ specific configuration, will use this level.
 While the factory is running, you can print the current logger configuration by calling ./xynafactory.sh listlogger. This will print all
 explicitely configured loggers with their level.
 
-You can also change logger configuration, without restarting the factory, by calling `./xynafactory.sh setloglevel (-logger <> -level <>)`.
+You can also change logger configuration, without restarting the factory, by calling 
+```bash
+./xynafactory.sh setloglevel (-logger <> -level <>)
+```
 Changes will take effect immediately, but keep in mind that this configuration change is not persisted and will be lost when you restart
 the factory.
 
-Finally, you can reload the configuration file with ./xynafactory.sh loadlogproperties.
+Finally, you can reload the configuration file with 
+```bash
+./xynafactory.sh loadlogproperties.
+```
 
 ## Configuration examples
 Loggers can have multiple Appender references. The following config snippet writes all log messages of level info and higher to stdout and
