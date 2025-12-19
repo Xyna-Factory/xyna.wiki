@@ -36,4 +36,5 @@ You can also add appenders to specific loggers:
 All maching loggers are triggered, so if you have the root logger set to info with the STDOUT appender set and this snippet for the XynaProcessing processing logger as well,
 then you will see logging output both on STDOUT and SYSLOG.
 
-You can find the current default configuration in the [xyna-factory repository](https://github.com/Xyna-Factory/xyna-factory/blob/main/server/log4j2.xml).
+## Default configuration
+You can find the current default configuration in the [xyna-factory repository](https://github.com/Xyna-Factory/xyna-factory/blob/main/server/log4j2.xml). It is included in all xyna images.
