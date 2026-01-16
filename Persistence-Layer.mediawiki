@@ -10,15 +10,16 @@ A Persistence Layer provides mappings between the data structures of Xyna Factor
 *OraclePersistenceLayer
 
 To find out which Persistence Layers are available on a certain Xyna Factory Instance, use the following command:
-
-<syntaxhighlight lang="bash">./xynafactory.sh listpersistencelayers</syntaxhighlight>
+```bash
+./xynafactory.sh listpersistencelayers
+```
 
 It will also show the parameters that are necessary to instantiate a Layer.
 
 ==Set up MySQLPersistenceLayer for new Xyna Installation==
 In order for XMOM Persistence to work on a freshly installed Xyna Factory, the MySQLPersistenceLayer has to be set up.
 
-<syntaxhighlight lang="bash">
+```bash
  ./xynafactory.sh addconnectionpool -type MySQL -size 5 -user xyna -password xyna -name mysqlpool1 -connectstring jdbc:mysql://localhost/xyna -retries 1 -pooltypespecifics socketTimeout=180 connectTimeout=30 validationTimeout=30
  ./xynafactory.sh instantiatepersistencelayer -connectionType DEFAULT -department xprc -persistenceLayerName mysql -persistenceLayerInstanceName mysqlPL1 -persistenceLayerSpecifics mysqlpool1 30000 zippedBlobs=true
  ./xynafactory.sh instantiatepersistencelayer -connectionType HISTORY -department xprc -persistenceLayerName mysql -persistenceLayerInstanceName mysqlPL2 -persistenceLayerSpecifics mysqlpool1 30000 zippedBlobs=true
@@ -33,12 +34,12 @@ In order for XMOM Persistence to work on a freshly installed Xyna Factory, the M
  ./xynafactory.sh registertable -persistenceLayerInstanceName mysqlPL2 -tableName cronlikeorders
   #Warning - Might have to change ID:
  ./xynafactory.sh set xnwh.persistence.xmom.defaultpersistencelayerid 28
-</syntaxhighlight>
+```
 
 ==How to use Persistence Layers in Code Snippets==
 It is possible to access data on a database by using the according Persistence Layer.
 
-<syntaxhighlight lang="java">
+```java
 //Instantiate Logger
 final Logger logger = CentralFactoryLogging.getLogger(MyClass.class);
 //List to put in results
@@ -78,4 +79,4 @@ try {
 
 //return gathered data
 return list;
-</syntaxhighlight>
+```
