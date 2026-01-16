@@ -16,6 +16,19 @@ To find out which Persistence Layers are available on a certain Xyna Factory Ins
 
 It will also show the parameters that are necessary to instantiate a Layer.
 
+===Default persistence layers===
+There is also a default persistence layer configuration. When having a look at the table configuration these entries look like this:
+```bash
+./xynafactory.sh listtableconfig | grep repositoryc
+repositoryconnectionstorable                    not configured - using default persistence layer.
+```
+The following property defines, what the default persistence layer is:
+```bash
+./xynafactory.sh get xnwh.persistence.xmom.defaultpersistencelayerid
+Value of property 'xnwh.persistence.xmom.defaultpersistencelayerid': 31
+```
+The value then can be used to lookup the mapping between ID and persistence layer: `./xynafactory.sh listpersistencelayerinstances` 
+
 ==Set up MySQLPersistenceLayer for new Xyna Installation==
 In order for XMOM Persistence to work on a freshly installed Xyna Factory, the MySQLPersistenceLayer has to be set up.
 
