@@ -4,7 +4,7 @@ The Xyna Yang module contains a graphical user interface that is included in the
 
 (Note: The submenu only appears if the Xyna Yang module has been actually installed.)
 
-The following example shows how to import yang datastructures into the Xyna Factory, configure them in the gui, generate service groups, and use these generated service groups in Xyna workflows.
+The following example shows how to import yang datastructures into the Xyna Factory, configure them in the gui, generate service groups, and use these generated service groups in Xyna workflows to create xml documents.
 
 (The example was tested with Xyna Yang application version 1.2.0.)
 
