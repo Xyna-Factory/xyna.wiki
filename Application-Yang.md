@@ -15,6 +15,7 @@ The yang datastructures we will use in the example are contained in the followin
 
 <details>
 <summary>cap_test_1.xml</summary>
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <nsp:hello xmlns:nsp="urn:ietf:params:xml:ns:netconf:base:1.0">
@@ -24,11 +25,13 @@ The yang datastructures we will use in the example are contained in the followin
   <nsp:session-id>1</nsp:session-id>
 </nsp:hello>
 ```
+
 </details>
 
 
 <details>
 <summary>yang_test_module_1.yang</summary>
+
 ```
 module test_module_1 {
   yang-version 1.1;
@@ -81,6 +84,7 @@ module test_module_1 {
 
 }
 ```
+
 </details>
 
 Copypaste the content of these files into a text editor and save them on your local file system.
@@ -139,7 +143,7 @@ Explanation: You have configured how list data contained in the datatype "yang.t
 
 In the service group type "yang.test_1.operation.OperationServices_1" you can see, if you open the "Implementation" tab for service "operation_TestRpc_1", how the configuration you just entered in the gui was translated into Java code.
 
-# Create XMl with a workflow
+# Create XML with a workflow
 In the Process Modeller, in workspace "Wsp_Yang_Test_1", create a new workflow, Label = "Yang XML Test 1", Path = "yang.test_1.workflows". By Drag-and-Drop, insert operation "yang.test_1.operation.OperationServices_1.operation_TestRpc_1" into the workflow. Above that, add an empty Mapping, and drag-and-drop the input elements "MessageId" and "Netconf" into the output of that Mapping; this means that empty objects of that types will be created. Then, add another Mapping and drag-and-drop the input element "TextList" into its output. Build two mapping lines with the values 'textList.TextList[0].text = "value-1"' and 'textList.TextList[1].text = "value-2"'. Then save and deploy the workflow, then start it. In the output of the step "operation_TestRpc_1" you will see the xml with the list element values you entered above.
 
 
