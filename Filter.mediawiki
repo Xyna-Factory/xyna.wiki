@@ -16,18 +16,26 @@ When a Xyna Order has been started the Filter Instance is notified on the end of
 
 ==Management==
 Management of Filters is mainly done on the [[CLI]]:
-
- ''# Creating or updating of Filter Deployment Item''
- ./xynafactory.sh '''help''' addfilter
+```bash
+# Creating or updating of Filter Deployment Item
+./xynafactory.sh help addfilter
  
- ''# Creating a Filter Instance''
- ./xynafactory.sh '''help''' deployfilter
+# Creating a Filter Instance
+./xynafactory.sh help deployfilter
  
- ''# Enabling or disabling''
- ./xynafactory.sh '''help''' dis/en-ablefilterinstance
+# Enabling or disabling
+./xynafactory.sh help enablefilterinstance
+./xynafactory.sh help disablefilterinstance
  
- ''# Create a [[Java Template]] for a new Filter implementation''
- ./xynafactory.sh '''help''' buildfilterproject
+# Create a [[Java Template]] for a new Filter implementation
+./xynafactory.sh help buildfilterproject
+```
+===Adding Filter===
+In case the filter does not exist it can be added with the following command:
+```bash
+./xynafactory.sh addfilter -filterName <name> -jarFiles ../revisions/rev_1334/saved/filter/<name>/<name>.jar -triggerName Http -workspaceName <ws-name> -fqClassName <class-name> -sharedLibs :
+```
+`sharedLibs` can be empty and the path to the filter `.jar` is relative to the Xyna´s `server` directory.
 
 ==Application==
 When a Filter is used in an [[Application]], it can be enabled/disabled by stopping or starting the Application.
