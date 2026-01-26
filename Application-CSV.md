@@ -8,10 +8,12 @@ Create a XMOM datatype "test.csv.CsvLineObject", with three String attributes "A
 ## Workflow
 
 ### Create a Document template section in the workflow which contains the following text:
+```
 attribute1,attribute2,attribute3
 a1,a2,a3
 b1,b2,b3
 c1,c2,c3
+```
 
 ### Mapping
 * Output: xfmg.xfctrl.datamodel.csv.parameter.CSVParameter
