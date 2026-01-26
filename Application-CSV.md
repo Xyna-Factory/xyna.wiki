@@ -24,7 +24,7 @@ c1,c2,c3
 
 ### Service Call
 * xfmg.xfctrl.datamodel.csv.CSVDatamodelServices.readCSVDocument
-* Drag-n-Drop the datatype "test.csv.CsvLineObject" on the input parameter Rowtypetemplate
+* Drag-n-Drop the datatype "test.csv.CsvLineObject" on the input parameter "Row Type Template"
 
 ### Service Call
 * xfmg.xfctrl.datamodel.csv.CSVDatamodelServices.writeCSVDocument
