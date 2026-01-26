@@ -7,7 +7,8 @@ Create a XMOM datatype "test.csv.CsvLineObject", with three String attributes "A
 
 ## Workflow
 
-### Create a Document template section in the workflow which contains the following text:
+### Template:
+* Create a Document template section in the workflow which contains the following text:
 ```
 attribute1,attribute2,attribute3
 a1,a2,a3
