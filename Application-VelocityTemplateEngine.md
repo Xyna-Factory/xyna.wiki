@@ -1,38 +1,32 @@
+# Create Xyna Properties
+For the example below to work, you first need to define several Xyna Properties.
+
+In the Factory Manager, open the submenu "Xyna Properties" and add the following Xyna Properties (if they are not present yet):
+* Key = velocity.parser.pool.size, Value = 5
+* Key = xact.acs.velocity.aliases, Value = ""
 
 
-The application "XynaPropertyMgmt" provides tools for accessing and creating Xyna Properties (see [[Xyna-Property]]).
+# Create a new TemplateInputData-datatype
+You need to create a new datatype that has as base type "xact.templates.TemplateInputData". 
 
-# xfmg.xods.configuration.parameter.BehaviourIfPropertyNotSet
-Configures how the Get()-Method acts if the named Xyna Property does not exist yet.
+Label and path you can choose freely, in this example we use "Template Input Data Impl 1" and "test.velocity".
 
-### xfmg.xods.configuration.parameter.UseValue
-Sets the configured value in the XMOM object for the property in the workflow, but does not actually create the property.
-
-### xfmg.xods.configuration.parameter.ThrowException
-Throws an exception
-
-### xfmg.xods.configuration.parameter.CreateProperty
-Creates the Xyna Property
+Add a variable with name "var1" to the datatype. (You could choose any other name, but remember that this variable will be mapped to the variables in the velocity template, [see below], so you would need to replace "$var1" there with your actual variable name from the datatype).
 
 
-# xfmg.xods.configuration.XynaProperty
-All subclass-objects of xfmg.xods.configuration.XynaProperty can only be created in a Constant declaration, not a Mapping.
-Typical usage would be a Mapping like this:
-* Input = xfmg.xods.configuration.XynaPropertyString, which is initialized as a Constant, providing the property name and BehaviourIfPropertyNotSet.
-* Output = base.text
-* A Mapping formula line which maps the text-attribute of the base.Text output object to the function call XynaPropertyString.get()
+# Example Workflow: Evaluate Apache Velocity Template
 
-### xfmg.xods.configuration.XynaPropertyBoolean
-The Property is mapped to a Boolean value.
+### Mapping
+* Output: test.velocity.TemplateInputDataImpl1
+* Attribute Mappings:
+  * var1 := "Is ok!"
 
-### xfmg.xods.configuration.XynaPropertyInteger
-The Property is mapped to an Integer value.
+### Mapping
+* Output: xact.templates.VelocityTemplate
+* Attribute Mappings:
+  * template := "Template test value = '$var1'"
 
-### xfmg.xods.configuration.XynaPropertyLong
-The Property is mapped to a Long value.
+### Service Call
+* xact.templates.VelocityService -> evaluate Template
 
-### xfmg.xods.configuration.XynaPropertyString
-The Property is mapped to a String value.
-
-### xfmg.xods.configuration.XynaPropertyCustomizable
-Allows to configure the default value. The Property is mapped to a String value.
+If you execute the workflow, in the output of the evaluate-template step you should see the value "Template test value = 'Is ok!'"
