@@ -1,7 +1,7 @@
 
 The "RegExp" application contains tools for manipulating strings with regular expressions.
 
-# Example: Split String
+## Example: Split String
 
 ### Mapping
 * Output: base.text
@@ -19,7 +19,7 @@ The "RegExp" application contains tools for manipulating strings with regular ex
 The result is a base.Text-list ["abc", "def", "ghi", "jkl"]
 
 
-# Example: Match Substring Groups
+## Example: Match Substring Groups
 
 ### Mapping
 * Output: base.text
