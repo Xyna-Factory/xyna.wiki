@@ -33,4 +33,4 @@ To set the "audience" claims, in most cases you should use the attribute "audien
 (The attribute "audience" in xact.http.jwt.JWTClaims is deprecated and its values will be ignored.)
 
 # xact.http.jwt.KeyGenerator
-The service "Generate Key Pair" create a public and  a private key. A typical use case would be to use the private key as input for "Create and Sign JWS Token" (see above) and the public key as input for "Validate and Parse JWS Token".
+The service "Generate Key Pair" creates a public and  a private key. A typical use case would be to use the private key as input for "Create and Sign JWS Token" (see above) and the public key as input for "Validate and Parse JWS Token".
