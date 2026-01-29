@@ -31,3 +31,6 @@ As input any date format can be used, but in parsed output the format will be "y
 To set the "audience" claims, in most cases you should use the attribute "audienceArray", which contains a string list. However, if you are sending the json web token to a destination that expects the json format of the audience attribute to be a single string, not a list, you can do that by setting the attribute "audienceSingle" of the XMOM object and leaving "audienceArray" empty.
 
 (The attribute "audience" in xact.http.jwt.JWTClaims is deprecated and its values will be ignored.)
+
+# xact.http.jwt.KeyGenerator
+The service "Generate Key Pair" create a public and  a private key. A typical use case would be to use the private key as input for "Create and Sign JWS Token" (see above) and the public key as input for "Validate and Parse JWS Token".
