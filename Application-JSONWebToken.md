@@ -26,7 +26,7 @@ This service expects the input parameter "header" (of type xact.http.Header, cor
 
 The attributes "expiration", "notBefore" and "issuedAt" have as datatype base.date.AbsoluteDate. The "format" attribute of such a date can be assigned to the datatype "base.date.CustomDateFormat", containing an attribute "dateFormat".
 
-As input any date format can be used, but in parsed output the format will be "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'". In the input, set as the "date" attribute of an AbsoluteDate object a string containing a date formatted corresponding to the date format, for example "2027-01-01T00:00:00.000Z".
+As input any date format can be used, but in parsed output the format will be "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'". In the input, set as the "date" attribute of an AbsoluteDate object a string containing a date formatted corresponding to the "format" attribute, for example "2027-01-01T00:00:00.000Z".
 
 To set the "audience" claims, in most cases you should use the attribute "audienceArray", which contains a string list. However, if you are sending the json web token to a destination that expects the json format of the audience attribute to be a single string, not a list, you can do that by setting the attribute "audienceSingle" of the XMOM object and leaving "audienceArray" empty.
 
