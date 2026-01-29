@@ -20,7 +20,7 @@ This service validates and parses a json web token that is signed but not encryp
 If the token contains a claim "expiration", it will be checked if that date is still in the future.
 
 ## Extract Bearer Token
-This service expects the input parameter header (of type xact.http.Header, corresponding to the header of a HTTP request) to contain in attribute "headerField" a list element with attribute "name"="Authorization" and attribute "value" containing a string beginning with "Bearer ". The remaining part of the "value" attribute after "Bearer " will be extracted and copied to the token attribute of a new xact.http.jwt.JSONWebToken instance object in the output.
+This service expects the input parameter "header" (of type xact.http.Header, corresponding to the header of a HTTP request) to contain in attribute "headerField" a list element with attribute "name"="Authorization" and attribute "value" containing a string beginning with "Bearer ". The remaining part of the "value" attribute after "Bearer " will be extracted and copied to the token attribute of a new xact.http.jwt.JSONWebToken instance object in the output.
 
 # xact.http.jwt.JWTClaims
 
