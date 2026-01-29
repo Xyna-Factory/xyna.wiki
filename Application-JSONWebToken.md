@@ -8,7 +8,7 @@ Note: The services in xact.http.jwt.JSONWebToken are instance methods, that mean
 
 
 ## Create and Sign JWS Token
-Using the instance attributes "jWTHeader" and "jWTClaims" as input, this service creates a json web token that contains the header and claims from the input and is signed with the "key" input parameter.
+Using the instance attributes "jWTHeader" and "jWTClaims" as input (details for claims see below), this service creates a json web token that contains the header and claims from the input and is signed with the "key" input parameter.
 
 
 ## Parse Token Unsecured
