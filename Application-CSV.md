@@ -27,7 +27,7 @@ c1,c2,c3
 
 ### Service Call
 * xfmg.xfctrl.datamodel.csv.CSVDatamodelServices.readCSVDocument
-* Drag-n-Drop the datatype "test.csv.CsvLineObject" on the input parameter "Row Type Template"
+  * Drag-n-Drop the datatype "test.csv.CsvLineObject" on the input parameter "Row Type Template"
 
 ### Service Call
 * xfmg.xfctrl.datamodel.csv.CSVDatamodelServices.writeCSVDocument
@@ -86,4 +86,4 @@ children[1].children[0]=test.csv.types.TreeLevel3,,,,,c7,c8
 
 ### Service Call
 * xfmg.xfctrl.datamodel.csv.CSVDatamodelServices.readCSVDocument
-* Drag-n-Drop the datatype "test.csv.types.TreeLevel1" on the input parameter Rowtypetemplate
+  * Drag-n-Drop the datatype "test.csv.types.TreeLevel1" on the input parameter Rowtypetemplate
