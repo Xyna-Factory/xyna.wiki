@@ -19,8 +19,8 @@ c1,c2,c3
 ### Mapping
 * Output: xfmg.xfctrl.datamodel.csv.parameter.CSVParameter
 * Attribute Mappings:
- * Header = "paths"
- * Separator = ","
+  * Header = "paths"
+  * Separator = ","
 
 ### Mapping
 * Output: test.csv.CsvLineObject (Empty object)
@@ -78,8 +78,8 @@ children[1].children[0]=test.csv.types.TreeLevel3,,,,,c7,c8
 ### Mapping
 * Output: xfmg.xfctrl.datamodel.csv.parameter.CSVParameter
 * Attribute Mappings:
- * Header = "paths"
- * Separator = ","
+  * Header = "paths"
+  * Separator = ","
 
 ### Mapping
 * Output: test.csv.types.TreeLevel1 (Empty object)
