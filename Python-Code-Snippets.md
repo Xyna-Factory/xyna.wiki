@@ -6,7 +6,7 @@ https://github.com/ninia/jep?tab=readme-ov-file#dependencies
 ## Setup
 Before you can use python code snippets, you need to
 * install python
-* create and activate a python virtual environment 'python3 -m venv .venv && source .venv/bin/activate'
+* create and activate a python virtual environment `python3 -m venv .venv && source .venv/bin/activate`
 * install jep: `pip3 install jep` 
 
 There are two properties stored in /etc/opt/xyna/environment/black_edition_001.properties that are required for python code snippets to work:
