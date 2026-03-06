@@ -6,7 +6,7 @@ https://github.com/ninia/jep?tab=readme-ov-file#dependencies
 ## Setup
 Before you can use python code snippets, you need to
 * install python
-* (optional) create and activate a python virtual environment
+* create and activate a python virtual environment 'python3 -m venv .venv && source .venv/bin/activate'
 * install jep: `pip3 install jep` 
 
 There are two properties stored in /etc/opt/xyna/environment/black_edition_001.properties that are required for python code snippets to work:
@@ -28,6 +28,9 @@ Once you implemented the services, upload your files using the '+' icon next to 
 
 ### Additional Python Scripts
 You can upload additional python scripts like the service project discussed above. Definitions inside these scripts can be imported in the code snippet.
+
+### Usage of Python libraray
+In order to use libs within the python script, the venv needs to be updated by using 'pip install <library>'. Please note: The python venv has to be setup correctly on all development, test and production environments, for proper delivery of the Code Snippet. When using containers, please make sure, that the image is prepared accordingly.
 
 ## Troubleshooting
 These steps might help to identify problems with python code snippet configuration:
