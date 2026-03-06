@@ -29,7 +29,7 @@ Once you implemented the services, upload your files using the '+' icon next to 
 ### Additional Python Scripts
 You can upload additional python scripts like the service project discussed above. Definitions inside these scripts can be imported in the code snippet.
 
-### Usage of Python libraray
+### Usage of Python library
 In order to use libs within the python script, the venv needs to be updated by using 'pip install <library>'. Please note: The python venv has to be setup correctly on all development, test and production environments, for proper delivery of the Code Snippet. When using containers, please make sure, that the image is prepared accordingly.
 
 ## Troubleshooting
