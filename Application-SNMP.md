@@ -1,7 +1,7 @@
-
+The examples below use the public SNMP server "demo.pysnmp.com".
 
 ## Configuration
-The examples below have been tested on an ubuntu docker container with packages snmp and snmpd installed, and 172.18.0.3 as the ip of eth0.
+The examples have been tested on an ubuntu docker container with packages snmp and snmpd installed, and 172.18.0.3 as the ip of eth0.
 
 NOTE: It may be necessary to add a permission like this to the Xyna Factory's server.policy file:
 
