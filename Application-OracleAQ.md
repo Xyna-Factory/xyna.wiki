@@ -36,13 +36,13 @@ This can be done with the following CLI command (replace placeholders with appro
   * correlationId = \<arbitrary-correlation-id>
   
 ### Mapping
-* Output: xact.queue.EnqueueOptions (empty object)
+* Output: xact.queue.EnqueueOptions (= empty object)
 
 ### Service Call
 * xact.queue.OracleAQ.Enqueue (with Options)
 
 ### Mapping
-* Output: xact.queue.enums.Remove (empty object)
+* Output: xact.queue.enums.Remove (= empty object)
 
 ### Mapping
 * Input: xact.queue.CorrelationId
