@@ -11,7 +11,7 @@ The application "SNMPStatistics" is used to get statistics information of a runn
 ## Usage
 This example was tested on an ubuntu docker container with packages snmp and snmpd installed, and 172.18.0.3 as the ip of eth0. 
 
-You can now get the statistics information for the Xyna Factory on the CLI like this:
+You can get the statistics information for the Xyna Factory on the CLI like this:
  
 snmpwalk -v2c -c public 172.18.0.3:5999 1.3.6.1.4.1.28747.1.11.4.2
 
