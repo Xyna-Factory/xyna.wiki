@@ -14,8 +14,8 @@ This can be done with the following CLI command (replace placeholders with appro
 ### Mapping
 * Output: xact.queue.admin.OracleAQConfig
 * Attribute Mappings:
-  * Name (external queue) = "<queue-name-on-Oracle-DB>"
-  * Connection Pool Name = "<pool-name (see above)>"
+  * Name (external queue) = \<queue-name-on-Oracle-DB>
+  * Connection Pool Name = \<pool-name (see above)>
   * Name (unique).Name = ""
   * DB Connection Data.Username = null
 
@@ -28,12 +28,12 @@ This can be done with the following CLI command (replace placeholders with appro
 ### Mapping
 * Output: xact.queue.QueueMessage
 * Attribute Mappings:
-  * Message = "<your-message>"
+  * Message = \<your-message>
   
 ### Mapping
 * Output: xact.queue.CorrelationId
 * Attribute Mappings:
-  * correlationId = "<arbitrary-correlation-id>"
+  * correlationId = \<arbitrary-correlation-id>
   
 ### Mapping
 * Output: xact.queue.EnqueueOptions (empty object)
