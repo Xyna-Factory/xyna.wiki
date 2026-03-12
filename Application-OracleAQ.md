@@ -53,7 +53,7 @@ This can be done with the following CLI command (replace placeholders with appro
   * Identification = CorrelationId
   
 ### Service Call
-xact.queue.OracleAQ.Dequeue Synchronously (with Options)
+* xact.queue.OracleAQ.Dequeue Synchronously (with Options)
 
 
 If you execute the workflow, you should see that your message is enqueued and then dequeued from the Oracle-DB-queue successfully.
