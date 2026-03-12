@@ -9,7 +9,7 @@ This can be done with the following CLI command (replace placeholders with appro
     ./xynafactory.sh addconnectionpool -connectstring <Oracle-DB-JDBC-Connect-String> -name <name-of-the-pool-to-create> -size 5 -type Oracle -user <Oracle-DB-User> -password <Oracle-DB-Password>
 
 
-## Example WF: Enqueue and Dequeue
+## Example workflow: Enqueue and Dequeue
 
 ### Mapping
 * Output: xact.queue.admin.OracleAQConfig
