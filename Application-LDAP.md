@@ -29,7 +29,7 @@ NOTE: The generated XMOM datatypes will be in workspace "default workspace", an 
 
 
 ## Example Workflow: Perform LDAP Search
-This example requires that the workfloe above was executed, and the new datatypes generated successfully, including "xact.ldap.generation.core.LDAPPerson" which will be used below.
+This example requires that the workflow above has been executed, and the new datatypes generated successfully, including "xact.ldap.generation.core.LDAPPerson" which will be used below.
  
 ### Mapping
 * Output: base.Host
@@ -48,8 +48,8 @@ This example requires that the workfloe above was executed, and the new datatype
   * password = "password"
 
 ### Service Call
-xact.ldap.LDAPServices.lDAPBind
-* Open the Compensation area of this service call and add a call to xact.ldap.LDAPServices.lDAPUnbind there.
+* xact.ldap.LDAPServices.lDAPBind
+  * Open the Compensation area of this service call and add a call to xact.ldap.LDAPServices.lDAPUnbind there.
 
 ### Mapping
 * Output: xact.ldap.LDAPDistinguishedName
