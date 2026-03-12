@@ -56,5 +56,5 @@ This can be done with the following CLI command (replace placeholders with appro
 * xact.queue.OracleAQ.Dequeue Synchronously (with Options)
 
 
-If you execute the workflow, you should see that your message is enqueued and then dequeued from the Oracle-DB-queue successfully.
+If you execute the workflow, you should see that your message is enqueued and then dequeued again from the Oracle-DB-queue successfully.
 
