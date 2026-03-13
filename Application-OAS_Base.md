@@ -15,7 +15,7 @@ We create a new empty directory "devel/oas-test" and place the following files i
 * The ant-script given below:
 
 <details>
-<summary>xyna_ping_v1.2.yaml</summary>
+<summary>build.xml</summary>
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
