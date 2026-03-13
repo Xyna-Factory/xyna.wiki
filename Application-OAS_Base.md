@@ -21,21 +21,15 @@ We create a new empty directory "devel/oas-test" and place the following files i
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="build" default="build" basedir=".">
 
-	<property name="module.dir" value="../xyna-factory/modules" />
+    <property name="module.dir" value="../xyna-factory/modules" />
     <property name="oas.dir" value="${module.dir}/xfmg/oas" />
-
-	<taskdef resource="net/sf/antcontrib/antcontrib.properties">
-		<classpath>
-			<pathelement location="${common.xyna.lib.dir}/ant-contrib.jar" />
-		</classpath>
-	</taskdef>
 
     <import file="${oas.dir}/oasMacros.xml" />
 
-	<target name="build">
+    <target name="build">
         <xmlproperty file="${oas.dir}/application.xml" />
         <buildoasapp oas.dir="${oas.dir}" yaml="${basedir}/xyna_ping_v1.2.yaml" type="all" target="." version="${Application(versionName)}" />
-	</target>
+    </target>
 
 </project>
 ```
