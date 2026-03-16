@@ -439,6 +439,16 @@ Optional components can be installed with the command:
 
    ./install_black_edition.sh -x <appname>
 
+
+Note that if you are using the xynafactory-image (https://hub.docker.com/r/xynafactory/factory), you need to
+adjust processing.sh in server/func_lib/processing to non-blocking. This can be done by calling
+
+   /tmp/configurelog.sh stdout_nonblock
+
+For regular operation, set it to a blocking variant:
+
+   /tmp/configurelog.sh stdout_block
+
 ==OAS_Base==
 
 Install the application OAS_Base, using the following commands:
