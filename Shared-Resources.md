@@ -34,7 +34,7 @@ To list loaded synchronizer types and their configuration parameters, run the fo
 
 To instantiate a synchronizer run the following CLI command
 ```
-./xynafactory.sh instantiatesharedresourcesynchronizer -startOption [start, stop, nextStart] -instanceName [instanceName] -synchronizerType [synchronizerType] -configuration [key=value]
+./xynafactory.sh instantiatesharedresourcesynchronizer -startOption [Start, Stop, NextStart] -instanceName [instanceName] -synchronizerType [synchronizerType] -configuration [key=value]
 ```
 
 **Options:**
@@ -45,7 +45,7 @@ To instantiate a synchronizer run the following CLI command
 
 **Example:** 
 ```
-./xynafactory.sh instantiatesharedresourcesynchronizer -startOption start -instanceName sqlsynchronizer -synchronizerType SQLSharedResourceSynchronizer -configuration tablename=testtable url=jdbc:mariadb://localhost:3306/xyna username=xyna password=example connections=3
+./xynafactory.sh instantiatesharedresourcesynchronizer -startOption Start -instanceName sqlsynchronizer -synchronizerType SQLSharedResourceSynchronizer -configuration tablename=testtable url=jdbc:mariadb://localhost:3306/xyna username=xyna password=example connections=3
 ```
 
 **List synchronizer instances**
