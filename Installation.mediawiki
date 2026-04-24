@@ -532,7 +532,7 @@ Install the applications XyPilot,XyPilotMetrics and XyPilotMetricsDefaults using
 
 
 ===server.policy===
-
+With the release of Xyna 10.8.0.0, the server.policy file is no longer in use.
 Update /opt/xyna/xyna_001/server/server.policy
 
   vi /opt/xyna/xyna_001/server/server.policy
