@@ -13,7 +13,7 @@ There are two properties stored in /etc/opt/xyna/environment/black_edition_001.p
 * python.venv.path - path to the python virtual environment in which jep is installed
 * jep.module.path - path to the jep native library (/libjep.so)
 If you do not want to use a virtual environment, you can leave python.venv.path blank. While installing xyna prerequisites, you will be prompted to set these properties. If a python virtual environment is active, it will be used to determine the relevant paths. Otherwise you can edit the values in black_edition_001.properties. They take effect after restarting the xyna factory. 
-* If you set the properties manually, you also need to comment in the load library runtime permission of the jep native library in server/server.policy. It should look like `permission java.lang.RuntimePermission "loadLibrary./etc/opt/xyna/environment/venv/lib/python3.9/site-packages/jep/libjep.so";`.
+* If you set the properties manually and use a factory before 10.8.0.0, you also need to comment in the load library runtime permission of the jep native library in server/server.policy. It should look like `permission java.lang.RuntimePermission "loadLibrary./etc/opt/xyna/environment/venv/lib/python3.9/site-packages/jep/libjep.so";`.
 
 ## Usage
 ### Object instantiation
@@ -37,4 +37,4 @@ These steps might help to identify problems with python code snippet configurati
 * make sure the properties python.venv.path and jep.module.path in /etc/opt/xyna/environment/black_edition_001.properties are correct
 * configure the logger 'com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory' to 'debug' by adding this line to log4j2.xml in the server folder: `<Logger name="com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory" level="debug" />`. During factory startup, you should see the JepInterpreterFactory reporting the jep library path.
 * check the xyna process. The process should contain a reference to the jep native library: `ps -aux | grep jep`
-* check the server.policy file. It should contain a runtime permission to load the jep native library.
+* If you use a factory version before 10.8.0.0, check the server.policy file. It should contain a runtime permission to load the jep native library.
