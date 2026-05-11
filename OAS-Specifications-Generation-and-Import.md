@@ -1,7 +1,11 @@
 ## Content
 
 This page provides an overview of the process of generating applications from OAS conform specifications and importing them into Xyna.
-
+1. [Process Overview](#process-overview)  
+2. [Prerequisites](#prerequisites)
+3. [Import and Override Process](#import-and-override-process)  
+3.1. [Intergrated process in OAS Importer dialog](#intergrated-process-in-oas-importer-dialog)  
+3.2. [Process involving Process Modeller](#process-involving-process-modeller)  
 ## Process Overview
 
 Below you can find an overview of the import process of a specification file.
