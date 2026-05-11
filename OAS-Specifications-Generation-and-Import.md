@@ -141,6 +141,7 @@ The alternative is to only use the OAS Import dialog and override the data type 
 #### Step 1 - Import OAS/TMF specification file
 <img alt="OAS_Import" src="https://github.com/user-attachments/assets/120fb634-02d0-43be-a69d-9d9bb5f363c3" />
 This step will generate Xyna objects following the provided specification file.
+
 1. Select the Factory Manager and open the *OAS Import* plugin
 2. Select *Generate and Import OAS Application* button to open the importer menu
 3. Upload the specification `.yaml` file from disk
@@ -151,6 +152,7 @@ This step will generate Xyna objects following the provided specification file.
 #### Step 2 - Create a new workspace for the implementation
 <img alt="WS" src="https://github.com/user-attachments/assets/41d91a43-c1a3-470d-9067-73f1d3bdf37a" />
 As the API specification will be strictly divided from the actual implementation a new workspace has to be generated.
+
 1. Filter for your specification and select it
 2. Choose an existing workspace or provide a completely new name
 3. Set and create the workspace
@@ -158,6 +160,7 @@ As the API specification will be strictly divided from the actual implementation
 #### Step 3 - Derivation of the abstract API Data Types
 <img alt="datatype" src="https://github.com/user-attachments/assets/d1eb54aa-9a83-4339-bdf4-297a10574f52" />
 For an actual implementation the generated data type has to be overridden. This can be achieved by defining an implementation data type in the workspace:
+
 1. Define a Label for the derived data type
 2. Define a path for the derived data type
 3. Create the implementation data type
