@@ -164,7 +164,7 @@ For an actual implementation the generated data type has to be overridden. This 
 The data type will be created in the workspace from step 2.
 
 #### Step 4 - Creating endpoint skeleton
-<img width="1918" height="912" alt="methods" src="https://github.com/user-attachments/assets/8653386e-95bc-4992-984f-aa027adc1e00" />
+<img alt="methods" src="https://github.com/user-attachments/assets/8653386e-95bc-4992-984f-aa027adc1e00" />
 After these steps the OAS Import status will be *incomplete*, because all the endpoint implementations are missing. To fix this, *manage* everyendpoint and either reference an existing workflow, which fits to the endpoint signature are create a new one by defining the label and the path.
 
 Once this is done for every endpoint, the OAS Impport status will change to *Complete* and will indicate that an empty endpoint implementation was created.
