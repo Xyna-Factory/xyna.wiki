@@ -97,6 +97,21 @@ In addition to the contained [[XMOM-Object|XMOM-Objects]], a Workspace has setti
 
 The current Workspace Configuration can be written in a Workspace-XML, as described in [[Git-Integration-Plugin#Creating Workspace-XML|Creating Workspace-XML]]. When changes are done to the Workspace Configuration, the Workspace-XML is not up-to-date, anymore. This is important for the synchronization with the remote version, which is going to be described in the following chapter.
 
+==Workspace References==
+Workspaces can contain references to <code>.jar</code> files. This can happen, when including Coded Services, triggers and filters or shared libraries. These references have to be handled in GitIntegration (see "Manage reference" button).
+In order to add a reference to a <code>.jar</code> file choose the type "lib_folder" and provide the path. The path field contains the folder to the <code>.jar</code> file within the connected git repository.
+
+Deletion of references can be handled in the same "Manage reference" dialog of GitIntegration.
+
+In addition the bash commands can be used as well:
+<source lang="bash">
+---- Git Reference Management ----
+        ### addReference -objectName <arg> -objectType <arg> -path <arg> -refType <arg> -workspaceName
+       <arg>: Add a reference for build support for a dependent library to an object. Triggers, filters and some datatypes require libraries to function. By providing references to these libraries, they can be set up correctly. References, in this context, are managed by the GitIntegration application.
+        ### listReferences [-workspaceName <arg>]: list all configured references
+        ### removeReference -objectName <arg> -path <arg> -workspaceName <arg>: Remove a reference for build support
+</source>
+
 ==Synchronization between local and remote Workspace==
 The plugin manages three versions for synchronization, as shown in the following picture.
 
