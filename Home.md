@@ -1,11 +1,11 @@
 ## First Steps
-* [[Easy installation via Docker]] Easy installation of xyna via docker.
-* [[Hello World]] Hello world tutorial to run your first xyna Workflow.
+* [[Easy installation via Docker]] Easy installation of Xyna via Docker.
+* [[Hello World]] Hello World tutorial to run your first Xyna Workflow.
 * [[Roundtrip]] Roundtrip from starting a little project to the creation of an up-and-running, exportable and reusable application.
 
 ## Tutorials
-* [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import) Generating applications from OAS conform specifications and importing them into Xyna.
-* [[HTTP Forwarding Filter]] How to use the Xyna HTTP Forwarding Filter to publish a service.
+* [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import) Generating Applications from OAS conform specifications and importing them into Xyna.
+* [[HTTP Forwarding Filter]] How to use the Xyna HTTP Forwarding Filter to publish a Service.
 
 ## YouTube
 * [XynaTV](https://www.youtube.com/@XynaTV/videos)
@@ -31,7 +31,7 @@
 * [[Easy installation via Docker]]
 * [[Update Xyna Docker installation]]
 * [Installation Applications / Debuging via Docker](https://github.com/Xyna-Factory/xyna/wiki/Working-with-Xyna-in-Docker) Applications / Debuging via Docker.
-* [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation) On Premise Installation on linux server.
+* [On Premise Installation](https://github.com/Xyna-Factory/xyna/wiki/Installation) On Premise Installation on Linux server.
 * [GuiHttp Application: Configure from http to https](https://github.com/Xyna-Factory/xyna/wiki/GuiHttp%E2%80%90Application%E2%80%90configure%E2%80%90from%E2%80%90http%E2%80%90to%E2%80%90https) This guide walks you through the steps necessary to replace the default http trigger instance with https.
 
 ## Application
@@ -44,7 +44,7 @@
 * [Zeta](https://github.com/Xyna-Factory/xyna-zeta) This repository holds a library based on angular.
 
 ## Images on Dockerhub
-* [xynafactory](https://hub.docker.com/u/xynafactory) The images of xyna can be found on dockerhub
+* [xynafactory](https://hub.docker.com/u/xynafactory) The images of Xyna can be found on Dockerhub
 
 ## Contribute
 * [How to contribute](https://github.com/Xyna-Factory/xyna/wiki/Contribution) You want to contribute to Xyna, ...
