@@ -2,7 +2,7 @@
 
 The "ScriptExecutor" application contains functionality to start shell scripts and shell commands from a Xyna workflow.
 
-## xact.XScrpt.services.ScriptExecutorService
+## Service Group xact.XScrpt.services.ScriptExecutorService
 
 The service group xact.XScrpt.services.ScriptExecutorService contains two services which are both labeled "Script Executor Service". 
 
