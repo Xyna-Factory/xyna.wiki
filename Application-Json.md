@@ -37,7 +37,8 @@ Create the following XMOM datatype:
   }
 ```
 
-### Output: test.csv.types.TreeElement (Empty object)
+### Mapping
+* Output: test.csv.types.TreeElement (Empty object)
 
 ### Service Call
 * xfmg.xfctrl.datamodel.json.JSONDatamodelServices.parseObjectFromJSON
