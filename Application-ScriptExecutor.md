@@ -37,7 +37,7 @@ for i in $( seq 1 15 ); do printf "%s " $i >&2; sleep 1; done
 * Attribute Mappings: Content = document.text
 
 ### Mapping
-* Output: List of xact.XScrpt.datatypes.ScriptArgument
+* Output: Empty list of xact.XScrpt.datatypes.ScriptArgument
 
 ### Mapping
 * Output: xact.XScrpt.datatypes.ScriptExpectedReturnValue
