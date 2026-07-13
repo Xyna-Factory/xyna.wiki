@@ -34,7 +34,8 @@ for i in $( seq 1 15 ); do printf "%s " $i >&2; sleep 1; done
 ### Mapping
 * Input: xact.templates.Document
 * Output: xact.XScrpt.datatypes.ScriptImplementation
-* Attribute Mappings: Content = document.text
+* Attribute Mappings:
+  * Content = document.text
 
 ### Mapping
 * Output: Empty list of xact.XScrpt.datatypes.ScriptArgument
@@ -44,11 +45,13 @@ for i in $( seq 1 15 ); do printf "%s " $i >&2; sleep 1; done
 
 ### Mapping
 * Output: xact.XScrpt.datatypes.ScriptTimeout
-* Attribute Mappings: timeout = 5
+* Attribute Mappings: 
+  * timeout = 5
 
 ### Mapping
 * Output: xact.XScrpt.datatypes.ScriptOutputMode
-* Attribute Mappings: MixedMode = false
+* Attribute Mappings: 
+  * MixedMode = false
 
 ### Service Call
 * xact.XScrpt.services.ScriptExecutorService.ScriptExecutorServiceWithMode (Label "Script Executor Service", Variant with 5 input parameters)
