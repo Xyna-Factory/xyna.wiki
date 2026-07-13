@@ -4,7 +4,7 @@ The "ScriptExecutor" application contains functionality to start shell scripts a
 
 ## Service Group xact.XScrpt.services.ScriptExecutorService
 
-The service group xact.XScrpt.services.ScriptExecutorService contains two services which are both labeled "Script Executor Service". 
+xact.XScrpt.services.ScriptExecutorService contains two services which are both labeled "Script Executor Service". 
 
 Variant 2 is internally called "ScriptExecutorServiceWithMode". Besides that the variants differ only in their input parameters: Variant 1 bundles the parameters in the wrapper type xact.XScrpt.datatypes.ScriptExecutionParams, while variant 2 receives them as several parameters. 
 
