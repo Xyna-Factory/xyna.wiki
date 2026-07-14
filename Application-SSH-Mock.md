@@ -192,7 +192,7 @@ Connection to localhost closed.
 ```
 
 ## QA Syntax
-As seen in the example above, to describe the mocked shell commands, the SSHMock application uses a text document with a special configuration language.
+As seen in the example above, to describe the mocked shell commands, the SSHMock application uses text documents with a special configuration language.
 
 Each line starts with a line-type token, followed by a colon (':'). The rest of the line can remain empty or contain arbitrary text, called line-content below.
 
