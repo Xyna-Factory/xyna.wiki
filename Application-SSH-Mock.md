@@ -204,7 +204,7 @@ Each given input string incoming via ssh (the "command") tries to match a group 
 
 Among the possible line-type tokens are the following:
 
-* QM: Question with message of the day. If followed by a line with line-type A, the line-content of that will set the "message of the day" displayed at the start of a session. If followed by a line with line-type P, that line will set the shell prompt. Line-content here should stay empty.
+* QM: Question with message of the day. Line-content here should stay empty. If followed by a line with line-type A, the line-content of that will set the "message of the day" displayed at the start of a session. If followed by a line with line-type P, that line will set the shell prompt.
 
 * Q: Question. If followed by a line with line-type A, it describes a question-answer behaviour, like a shell command with hardcoded constant output. The question matches if the line-content exactly equals the ssh input string. After that the line-content of the line with line-type A is displayed.
 
