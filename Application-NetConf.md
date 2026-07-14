@@ -137,7 +137,7 @@ Start MockNetConfSender with ```ant run```.
 </project>
 
 ```
-<details>
+</details>
 
 
 <details>
@@ -181,7 +181,7 @@ Start MockNetConfSender with ```ant run```.
 </project>
 
 ```
-<details>
+</details>
 
 
 <details>
@@ -574,5 +574,5 @@ public class MockNetConfSender {
 }
 
 ```
-<details>
+</details>
 
