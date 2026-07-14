@@ -27,7 +27,7 @@ The following examples provide a very simple ssh server with mocked shell comman
 ```
 QM:
 A:Welcome to simple mocked device.
-P:Enter command: ###
+P:Enter command: ### 
 
 Q:hello
 A:how-do-you-do
@@ -95,7 +95,7 @@ X:status
 * Output: xact.ssh.mock.result.ResponseResult
 * Attribute Mappings:
   * response = concat("status ", ExecutionResult.parameter["0"] , " ok")
-  * prompt = "###"
+  * prompt = "### "
 
 #### Condition default
 
@@ -122,7 +122,7 @@ X:status
 * Output: xact.ssh.mock.result.ResponseResult
 * Attribute Mappings:
   * response = ""
-  * prompt = "###"
+  * prompt = "### "
 
 #### Case false
 
@@ -173,26 +173,26 @@ With the datatype, workflows, trigger and filter deployed as shown above, an exa
 ```
 ssh -p 2222 myuser-1@localhost
 Welcome to simple mocked device.
-Enter command: ###hello
+Enter command: ### hello
 how-do-you-do
 Enter command: ###
 ###
-###hello
+### hello
 how-do-you-do
-Enter command: ###do-stuff
+Enter command: ### do-stuff
 Error:  Unknown command " do-stuff"
 ###
-###get-status device_1
+### get-status device_1
 status device_1 ok
-###get-status device_2
+### get-status device_2
 status device_2 ok
 ###
-###exit
+### exit
 Connection to localhost closed.
 ```
 
 ## QA Syntax
-As seen in the example above, to describe the mocked shell commands, the SSHMock application uses text documents with a special configuration language.
+As seen in the example above, to describe the mocked shell commands, the SSHMock application uses a text document with a special configuration language.
 
 Each line starts with a line-type token, followed by a colon (':'). The rest of the line can remain empty or contain arbitrary text, called line-content below.
 
@@ -214,4 +214,4 @@ Among the possible line-type tokens are the following:
 
 * A: Answer. See QM and Q above.
 
-* X: Execution. The line-content is interpreted as a operation-name which needs to be defined in the SpecialRequest-method of the xact.ssh.mock.MockedDevice-subtype (see above). The result datatype provided in that method describes the behaviour of the matched group.
+* X: Execution. The line-content is interpreted as an operation-name which needs to be defined in the SpecialRequest-method of the xact.ssh.mock.MockedDevice-subtype (see above). The result datatype provided in that method describes the behaviour of the matched group.
