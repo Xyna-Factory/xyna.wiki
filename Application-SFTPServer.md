@@ -62,5 +62,5 @@ If your sftp server is intended to run in a safe environment, you can just omit 
 ## Execution Example
 If you deployed trigger and filter on port 2222 as in the example above, you can download the workflow generated content (in the example above, the string "My Workflow generated content") like this into a file "scp-result-1.txt" in the current directory. (To do that, the sftp command must be installed on your system; Xyna provides here only the server side, not the client side.)
 ```
-sftp -P 2222 myuser-1@localhost:/tmp/scp-result-1.txt .
+sftp -P 2222 <one-time-username>@localhost:/tmp/scp-result-1.txt .
 ```
