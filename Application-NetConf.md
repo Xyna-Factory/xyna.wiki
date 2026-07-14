@@ -58,7 +58,7 @@ It sends a simple hardcoded reply back to the (mocked) remote device.
 
 ## Example Trigger and Filter
 
-From the command line, you can the trigger and filter of the NetConf application like in this example:
+From the command line, you can deploy the trigger and filter of the NetConf application like in this example:
 
 ```
 ./xynafactory.sh deploytrigger -workspaceName <your-workspace> -triggerName NetConfNotificationReceiverTrigger \
