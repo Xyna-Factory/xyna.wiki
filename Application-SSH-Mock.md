@@ -214,4 +214,4 @@ Among the possible line-type tokens are the following:
 
 * A: Answer. See QM and Q above.
 
-* X: Execution. The line-content is interpreted as an operation-name which needs to be defined in the SpecialRequest-method of the xact.ssh.mock.MockedDevice-subtype (see example above). The result datatype provided in that method describes the behaviour of the matched group.
+* X: Execution. The line-content is interpreted as an operation-name which needs to be defined in the SpecialRequest-method of the xact.ssh.mock.MockedDevice-subtype (see example above). The result datatype provided in that method describes the behaviour and output of the matched group.
