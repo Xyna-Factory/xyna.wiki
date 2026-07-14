@@ -127,9 +127,6 @@ X:status
 #### Case false
 
 ##### Mapping
-* Output: 
-
-##### Mapping
 * Output: xact.ssh.mock.result.UnknownRequestResult
 
 ### Workflow Output:
