@@ -1,6 +1,8 @@
 
 The "SFTPServer" application provides functionality to use the Xyna Factory as a sftp server.
 
+This application is based on the [SSHServer application](Application-SSHServer).
+
 In the example below, a very simple sftp server is created which returns, regardless of the file path requested, the content of a text document hardcoded in the workfow.
 
 ## Example Workflow: test.sftp.ReceivedSFTPRequest
