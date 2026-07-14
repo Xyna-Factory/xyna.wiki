@@ -160,13 +160,6 @@ Start MockNetConfSender with ```ant run```.
     </properties>
 
     <dependencies>
-    <!--
-        <dependency>
-            <groupId>com.hierynomus</groupId>
-            <artifactId>sshj</artifactId>
-            <version>0.39.0</version>
-        </dependency>
-        -->
         <dependency>
             <groupId>org.apache.sshd</groupId>
             <artifactId>sshd-core</artifactId>
