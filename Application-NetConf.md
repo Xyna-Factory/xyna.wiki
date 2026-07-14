@@ -94,6 +94,7 @@ Start MockNetConfSender with ```ant run```.
 #### build.xml
 <details>
 <summary>build.xml</summary>
+
 ```
 <project name="hello-sshj" default="run" basedir=".">
     <property name="src.dir" value="src"/>
@@ -136,8 +137,8 @@ Start MockNetConfSender with ```ant run```.
     </target>
     
 </project>
-
 ```
+
 </details>
 
 #### pom.xml
@@ -174,8 +175,8 @@ Start MockNetConfSender with ```ant run```.
         </dependency>
     </dependencies>
 </project>
-
 ```
+
 </details>
 
 #### MockNetConfSender.java
@@ -184,7 +185,6 @@ Start MockNetConfSender with ```ant run```.
 <summary>src/pkg/MockNetConfSender.java</summary>
 
 ```
-
 package pkg;
 
 import java.io.BufferedInputStream;
@@ -568,7 +568,7 @@ public class MockNetConfSender {
   }  // MockSubsystemCommand
   
 }
-
 ```
+
 </details>
 
