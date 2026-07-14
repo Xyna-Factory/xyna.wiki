@@ -17,7 +17,9 @@ To send a NetConf message to a connected remote device, use the service "netConf
 
 ## Example Workflow: test.netconf.event.ReceivedNetConfEvent
 
-This is the workflow the filter will call for an incoming NetConf message (see filter deployment example below). It sends a simple hardcoded reply back to the (mocked) remote device.
+This is the workflow the filter will call for an incoming NetConf message (see filter deployment example below). 
+
+It sends a simple hardcoded reply back to the (mocked) remote device.
 
 ### Workflow Input
 * xact.netconf.datatypes.NetConfEvent
@@ -59,9 +61,13 @@ This is the workflow the filter will call for an incoming NetConf message (see f
 From the command line, you can the trigger and filter of the NetConf application like in this example:
 
 ```
-./xynafactory.sh deploytrigger -workspaceName <your-workspace> -triggerName NetConfNotificationReceiverTrigger -triggerInstanceName netconf_trigger_1 -startParameters port=2233 username=myuser-1 password_key=myuser-1
+./xynafactory.sh deploytrigger -workspaceName <your-workspace> -triggerName NetConfNotificationReceiverTrigger \
+ -triggerInstanceName netconf_trigger_1 -startParameters port=2233 \
+ username=myuser-1 password_key=myuser-1
 
-./xynafactory.sh deployfilter -filterName NetConfNotificationReceiverFilter -filterInstanceName netconf_filter_1 -workspaceName <your-workspace> -triggerInstanceName netconf_trigger_1 -configurationParameter ordertype="test.netconf.event.ReceivedNetConfEvent" workspace=<your-workspace>
+./xynafactory.sh deployfilter -filterName NetConfNotificationReceiverFilter -filterInstanceName netconf_filter_1 \
+ -workspaceName <your-workspace> -triggerInstanceName netconf_trigger_1 \
+ -configurationParameter ordertype="test.netconf.event.ReceivedNetConfEvent" workspace=<your-workspace>
 
 ./xynafactory.sh securestore -keytype netconf -value mypass-1 -key myuser-1
 ```
