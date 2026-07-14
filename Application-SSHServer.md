@@ -88,7 +88,7 @@ To enable a ssh session, instances of SSHTrigger and SSHFilter need to be deploy
  -filterInstanceName ssh_filter_1
 ```
 
-Note: The trigger instance given above enables to start a ssh session without credentials. If the ssh server is intended to run in a non-safe environment, it is possible to configure SSHTrigger to require one-time credentials. For that, it is necessary that the used workspace also references the "SFTPServer" application; follow the link on how to create one-time credentials. The configuration requires the additional parameters ```auth=password otc=true``` for the trigger deployment:
+Note: The trigger instance given above enables to start a ssh session without credentials. If the ssh server is intended to run in a non-safe environment, it is possible to configure SSHTrigger to require one-time credentials. For that, it is necessary that the used workspace also references the ["SFTPServer" application](Application-SFTPServer); follow the link on how to create one-time credentials. The configuration requires the additional parameters ```auth=password otc=true``` for the trigger deployment:
 
 ```
 ./xynafactory.sh deploytrigger -workspaceName <your-workspace> -triggerName SSHTrigger -triggerInstanceName ssh_trigger_1 \
