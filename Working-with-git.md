@@ -215,7 +215,29 @@ This also has 2 possible interpretations:
 Depending on the interpretations you can either apply both changes to Xyna ("Resolve"), or apply all the changes (inverted) to the workspace-xml by clicking "Overwrite workspace-xml with current config". If you need to handle one change as incoming (resolve) and the other as outgoing (overwrite workspace-xml) or vice versa, this is not possible with the GitIntegration GUI. Instead you must apply the incoming chances manually (Factory Manager or CLI) and refresh the diff lists afterwards.
 
 
+## References
+Some Xyna objects require code libraries to work. These include:
+1. shared libraries
+2. datatypes/service groups
+3. trigger
+4. filter
 
+When GitIntegration pulls changes to one of these objects, or a new workspace connection is being set up, GitIntegration inspects the references, provided by the workspace-xml, to deploy them. References can be inspected, created and removed using the GUI or CLI. The GUI automatically lists objects that require references, even if none are configured yet. Multiple references can be defined for a single Xyna object.
+
+A reference consists of a type and a path. The type defines what Xyna has to do in order to get the library and the path points to the location for this reference. The path is relative to the git repository root.
+
+For example, assume your repository is located at /opt/xyna/xyna_001/git and is named examplerepo with the following structure:
+<pre>
+    /opt/xyna/xyna_001/git/examplerepo
+    |- rtcs
+    |  |- examplertc
+    |  |  |- workspace.xml
+    |  |  |- XMOM
+    |  |  |- filters
+    |  |  |  |- Examplefilter
+    |  |  |  |  |- Examplefilter.jar
+</pre>
+To add a reference for the examplefilter, you would call `./xynafactory.sh addreference -workspaceName examplertc -objectName ExampleFilter -objectType FILTER -path rtcs/examplertc/filters/Examplefilter -refType lib_folder`. When using the GUI, only refType and path need to be supplied. WorkspaceName, objectName and objectType are set automatically. 
 
 ## Missing usecases or documentation:
 * Container initialization from git
