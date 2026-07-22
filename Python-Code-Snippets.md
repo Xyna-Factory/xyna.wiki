@@ -30,11 +30,11 @@ Once you implemented the services, upload your files using the '+' icon next to 
 You can upload additional python scripts like the service project discussed above. Definitions inside these scripts can be imported in the code snippet.
 
 ### Usage of Python library
-In order to use libs within the python script, the venv needs to be updated by using 'pip install <library>'. Please note: The python venv has to be setup correctly on all development, test and production environments, for proper delivery of the Code Snippet. When using containers, please make sure, that the image is prepared accordingly.
+In order to use libs within the python script, the venv needs to be updated by using 'pip install <library>' (also within the activated environment, see above). Please note: The python venv has to be setup correctly on all development, test and production environments, for proper delivery of the Code Snippet. When using containers, please make sure, that the image is prepared accordingly.
 
 ## Troubleshooting
 These steps might help to identify problems with python code snippet configuration:
 * make sure the properties python.venv.path and jep.module.path in /etc/opt/xyna/environment/black_edition_001.properties are correct
 * configure the logger 'com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory' to 'debug' by adding this line to log4j2.xml in the server folder: `<Logger name="com.gip.xyna.xprc.xfractwfe.python.JepInterpreterFactory" level="debug" />`. During factory startup, you should see the JepInterpreterFactory reporting the jep library path.
 * check the xyna process. The process should contain a reference to the jep native library: `ps -aux | grep jep`
-* If you use a factory version before 10.8.0.0, check the server.policy file. It should contain a runtime permission to load the jep native library.
+* If you use a factory version before 10.8.0.0, check the server.policy file. It should contain a runtime permission to load the jep native library.in
