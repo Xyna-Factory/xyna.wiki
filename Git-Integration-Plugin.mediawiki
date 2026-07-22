@@ -47,7 +47,7 @@ Variant (2) is only recommended for small Workspaces.
 ** <code>git config --local user.name "NAME"</code> with your name substituted for NAME
 * Add XMOM objects and meta data from your Workspace to the repository
 ** Create an appropriate directory structure in your local clone - e.g. create <code>workspaces/WORKSPACE_NAME</code> in <code>xyna_001/repo/client1</code> (with the name of your Workspace for WORKSPACE_NAME)
-** Copy the meta data from your Workspace to this directory - e.g. <code>cp -r /opt/xyna/xyna_001/revisions/rev_REVISION/config /opt/xyna/xyna_001/repo/client1/gittest/</code> (with REVISION being the revision number of your Workspace, as shown via <code>listworkspaces -t</code>)
+** Copy the meta data from your Workspace to this directory - e.g. <code>cp -r /opt/xyna/xyna_001/revisions/rev_REVISION/config or /opt/xyna/xyna_001/revisions/rev_REVISION/workspace.xml to /opt/xyna/xyna_001/repo/client1/gittest/</code> (with REVISION being the revision number of your Workspace, as shown via <code>listworkspaces -t</code>)
 ** Copy the XMOM XMLs - e.g. <code>cp -r /opt/xyna/xyna_001/revisions/rev_REVISION/saved/XMOM /opt/xyna/xyna_001/repo/client1/gittest/</code>
 ** Add, commit and push the folders:
 *** <code>git add .</code>
