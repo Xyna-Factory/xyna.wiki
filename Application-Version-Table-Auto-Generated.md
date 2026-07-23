@@ -1,6 +1,6 @@
 
 
-## Xyna Applications in Release Version 10.8.0.2
+## Xyna Applications in Release Version 10.8.0.3
 
 | Application-Name |Version |Description |
 |--- | --- | --- | 
@@ -15,11 +15,11 @@
 | IOSXRDevice | 1.0.1 | Cisco IOS XR Devicetype | 
 | SFTPServer | 2.0.0 | Create files via Workflow triggered by SCP or SFTP. | 
 | Queue | 1.0.3 | Basic functionality for queue operations and management | 
-| JSONWebToken | 1.0.5 | Tools for creating, parsing and working with JSON Web Tokens | 
 | IOSDevice | 1.0.2 | Cisco IOS Devicetype | 
 | JunOSDevice | 1.0.4 | Juniper Junos Devicetype | 
 | RadiusServer | 1.2.4 |  | 
 | IOSXEDevice | 1.0.3 | Cisco IOS Devicetype | 
+| JSONWebToken | 1.0.6 | Tools for creating, parsing and working with JSON Web Tokens | 
 | Mail | 1.4.6 | Sending and receiving EMail | 
 | LDAP | 1.0.6 | Tools for interacting with LDAP services | 
 | Http | 1.5.9 | Open and close HTTP connections, send and receive HTTP messages | 
