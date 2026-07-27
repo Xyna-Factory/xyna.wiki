@@ -15,3 +15,9 @@ They define the paths where inference servers and models are downloaded to and r
 Two storables are included. They use the HISTORY connection type and are stored in the following tables:
 * inferenceserverconfiguration
 * inferenceservermanagementrequesthistory
+
+
+You can find download links for llama.cpp here https://github.com/ggml-org/llama.cpp/releases
+https://github.com/ggml-org/llama.cpp/releases/download/b<VERSION>/llama-b<VERSION>-bin-ubuntu-x64.tar.gz
+
+Models (.gguf) can for instance be found on https://huggingface.co.
