@@ -18,6 +18,6 @@ Two storables are included. They use the HISTORY connection type and are stored 
 
 
 You can find download links for llama.cpp here https://github.com/ggml-org/llama.cpp/releases
-https://github.com/ggml-org/llama.cpp/releases/download/b<VERSION>/llama-b<VERSION>-bin-ubuntu-x64.tar.gz
+https://github.com/ggml-org/llama.cpp/releases/download/b{{VERSION}}/llama-b{{VERSION}}-bin-ubuntu-x64.tar.gz
 
 Models (.gguf) can for instance be found on https://huggingface.co.
