@@ -27,7 +27,7 @@ An abstract class that defines and implements the additional method partitionCom
 
 ### Implemented methods:
 
-From the methods described below, isResponseComplete() is directly called by the send()-method of xact.telnet.TelnetConnection and xact.ssh.SSHConnection, so its use is basically unavoidable. The other methods are optional, but are called when you use the xact.connection.Send-workflow described below. Note that this means a possible discrepancy in the handling of the autoreponses, since isResponseComplete() includes them in the data of the sent commands, but not in the responses; for that, you have to explicitly call removeDeviceSpecifics().
+From the methods described below, isResponseComplete() is directly called by the send()-method of xact.telnet.TelnetConnection and xact.ssh.SSHConnection, so its use is basically unavoidable. The other methods are optional, but are called when you use the xact.connection.Send-workflow described below. Note that this means a possible discrepancy in the handling of the autoresponses, since isResponseComplete() includes them in the data of the sent commands, but not in the responses; for that, you have to explicitly call removeDeviceSpecifics().
 
 
 #### isResponseComplete
