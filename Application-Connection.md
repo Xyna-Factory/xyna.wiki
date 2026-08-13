@@ -65,7 +65,7 @@ This configuration file will be parsed line-by-line to provide three lists of ru
 Syntax: 
 ```<command pattern>;<prompt pattern>[;<state>[;<autoresponse>]]```
 
-PROMPTS-Rules describe replies to a command. If the patterns for the command and prompt (i.e. request and reply) match, the internal status-attribute will be set to <state>, and, if <autoresponse> is given, that will be sent directly afterwards as additional command.
+PROMPTS-Rules describe replies to a command. If the patterns for the command and prompt (i.e. request and reply) match, the internal status-attribute will be set to ```<state>```, and, if ```<autoresponse>``` is given, that will be sent directly afterwards as additional command.
 
 
 #### MULTILINE-Rules
