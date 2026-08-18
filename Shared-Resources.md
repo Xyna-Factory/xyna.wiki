@@ -107,4 +107,21 @@ ID generation can be configured to use shared resources to allocate unique block
 ```
 ./xynafactory.sh configuresharedresourcetype xyna.capacity sqlsynchronizer
 ```
-Work in progress
+
+## Synchronizing Cronlikeorders
+
+[[CronLikeOrders|Cron-like-Order]] can be configured to use a synchronizer to ensure only one factory instance tries to start a cronLikeOrder.
+The cronlikeorder table is still used, so it has to be configured to the same physical table for all participating factories.
+
+```
+./xynafactory.sh configuresharedresourcetype xyna.cronlikeorder sqlsynchronizer
+```
+
+## Synchronizing Orderbackup
+
+The orderinstancebackup can be configured to use a synchronizer to ensure orders that were suspended due to a factory shutdown are resumed.
+The orderbackup table is still used, so it has to be configured to the same physical table for all participating factories.
+
+```
+./xynafactory.sh configuresharedresourcetype xyna.orderbackup sqlsynchronizer
+```
