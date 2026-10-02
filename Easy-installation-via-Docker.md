@@ -5,10 +5,13 @@
 # Get your Docker Container Running
 
 The easiest way to get your first factory running is via `docker-compose.yml` file and the associated `example.env` file.
-Pull both files from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub .
+Pull both files and idgeneration.sql from https://github.com/Xyna-Factory/xyna-images/tree/main/dockerHub .
 ```bash
 curl https://raw.githubusercontent.com/Xyna-Factory/xyna-images/refs/heads/main/dockerHub/docker-compose.yml -o docker-compose.yml
 curl https://raw.githubusercontent.com/Xyna-Factory/xyna-images/refs/heads/main/dockerHub/example.env -o example.env
+mkdir initdb
+curl https://raw.githubusercontent.com/Xyna-Factory/xyna-images/refs/heads/main/dockerHub/initdb/idgeneration.sql -o initdb/idgeneration.sql
+
 ``` 
 
 After you've done that you'll need to execute 
