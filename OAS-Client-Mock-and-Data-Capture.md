@@ -47,6 +47,8 @@ Create Applications based on open api specifications
 
 The generator adds the mock logic only for client generation. The generated workflow reads the mock property and routes calls through the resolver when enabled.
 
+The generated apps are put in /tmp/filemgmt/oas, from where you need to import them afterwards (./xynafactory.sh help importapplication)
+
 ### 3. What does it do?
 
 When the mock is active, the generated client workflow does the following:
