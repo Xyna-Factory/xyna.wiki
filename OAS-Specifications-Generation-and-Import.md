@@ -137,6 +137,8 @@ Alternatively, the OAS_Base application is also included in the xyna-factory del
 There are two ways to import the `.yaml` specification file and overwrite it's methods. The legacy path involves the Process Modeller and it's functionality to override the generated data type with methods.
 The alternative is to only use the OAS Import dialog and override the data type directly from there.
 
+In case special features like capturing responses and simulating responses are needed, please refer to the import options on the CLI: [OAS-Client-Mock-and-Data-Capture](https://github.com/Xyna-Factory/xyna/wiki/OAS-Client-Mock-and-Data-Capture).
+
 ### Intergrated process in OAS Importer dialog
 #### Step 1 - Import OAS/TMF specification file
 <img alt="OAS_Import" src="https://github.com/user-attachments/assets/120fb634-02d0-43be-a69d-9d9bb5f363c3" />
