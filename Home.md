@@ -5,7 +5,7 @@
 
 ## Tutorials
 * [OAS Specifications Generation and Import](https://github.com/Xyna-Factory/xyna/wiki/OAS-Specifications-Generation-and-Import) Generating Applications from OAS conform specifications and importing them into Xyna.
-* [OAS-Import with integrated Mcp Server] Generating Applications from OAS conform specifications and importing them into Xyna with the integrated Mcp Server
+* [[OAS-Import with integrated Mcp Server]] Generating Applications from OAS conform specifications and importing them into Xyna with the integrated Mcp Server
 * [[HTTP Forwarding Filter]] How to use the Xyna HTTP Forwarding Filter to publish a Service.
 
 ## YouTube
