@@ -22,11 +22,12 @@ The easiest way is to import this app just via the GUI (FactoryManager -> Applic
 ## Create the file mcp.json
 
 Create the file mcp.json in the folder ~/.vscode. The file should look like:
-	{
-	  "mcpServers": {
-		"xyna": {
-		  "type": "http",
-		  "url": "http://localhost:3000/mcp"
-		}
-	  }
-	}
+
+    {
+      "mcpServers": {
+        "xyna": {
+          "type": "http",
+          "url": "http://localhost:3000/mcp"
+        }
+      }
+    }
