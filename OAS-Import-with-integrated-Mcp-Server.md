@@ -4,8 +4,8 @@ With the following steps the MCP server can be created, a example OAS Applicatio
 
 ## Import MCP Apps
 
-`docker exec -it xyna bash`
-`cd /opt/xyna/xyna_001/server
-./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/ModelContextProtocol.1.0.0.app
-./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/McpServer.1.0.1.app
-./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xfmg/OasAppManagement.1.7.35.app`
+* `docker exec -it xyna bash`
+* `cd /opt/xyna/xyna_001/server`
+* ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/ModelContextProtocol.1.0.0.app
+* ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/McpServer.1.0.1.app
+* ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xfmg/OasAppManagement.1.7.35.app`
