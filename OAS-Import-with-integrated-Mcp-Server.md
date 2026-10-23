@@ -4,8 +4,29 @@ With the following steps the MCP server can be created, a example OAS Applicatio
 
 ## Import MCP Apps
 
-* `docker exec -it xyna bash`
-* `cd /opt/xyna/xyna_001/server`
+* docker exec -it xyna bash
+* cd /opt/xyna/xyna_001/server
 * ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/ModelContextProtocol.1.0.0.app
 * ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xint/McpServer.1.0.1.app
-* ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xfmg/OasAppManagement.1.7.35.app`
+* ./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xfmg/OasAppManagement.1.7.35.app
+
+Normally, now you would import the McpOasGenerationApp with the command
+'./xynafactory.sh importapplication -filename /tmp/XynaBlackEdition/components/xfmg/McpOasGeneration.1.0.1.app', but until the next Xyna Patch you have to use the version in the release folder: https://github.com/Xyna-Factory/xyna/releases/download/McpImportTutorial/McpOasGeneration.1.0.1.zip
+
+The easiest way is to import this app just via the GUI (FactoryManager -> Applications -> Import Application.
+
+* ./xynafactory.sh addruntimecontextdependency -ownerApplicationName McpServer -ownerVersionName 1.0.1 -requirementApplicationName McpOasGeneration -requirementVersionName 1.0.0
+* ./xynafactory.sh enabletriggerinstance -applicationName McpServer -versionName 1.0.1 -triggerinstancename Http
+* ./xynafactory.sh enablefilterinstance -applicationName McpServer -versionName 1.0.1 -filterinstancename McpServerFilter
+
+## Create the file mcp.json
+
+Create the file mcp.json in the folder ~/.vscode. The file should look like:
+	{
+	  "mcpServers": {
+		"xyna": {
+		  "type": "http",
+		  "url": "http://localhost:3000/mcp"
+		}
+	  }
+	}
