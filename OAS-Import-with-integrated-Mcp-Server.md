@@ -1,1 +1,1 @@
-This tutorial explains, how to use to integrated McpOasGeneration Application to import and use OAS applications into a Xyna system.
+This tutorial explains, how to use to integrated McpOasGeneration Application to import and use OAS applications into a Xyna system. The prerequisite for this tutorial is a running Xyna system, best set up with the tutorial ([Easy installation via Docker](https://github.com/Xyna-Factory/xyna/wiki/Easy-installation-via-Docker)).
