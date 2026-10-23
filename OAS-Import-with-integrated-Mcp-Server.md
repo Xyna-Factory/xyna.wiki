@@ -31,3 +31,10 @@ Create the file mcp.json in the folder ~/.vscode. The file should look like:
         }
       }
     }
+
+## Use the MCP Server
+
+You can now use commands like:
+    import the provider part of the specification under: https://github.com/Xyna-Factory/xyna/releases/download/McpImportTutorial/xyna_ping_v1.3.yaml
+or
+    list the tools of http://localhost:3000/mcp
