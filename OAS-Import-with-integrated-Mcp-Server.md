@@ -15,7 +15,7 @@ Normally, now you would import the McpOasGenerationApp with the command
 
 The easiest way is to import this app just via the GUI (FactoryManager -> Applications -> Import Application.
 
-* ./xynafactory.sh addruntimecontextdependency -ownerApplicationName McpServer -ownerVersionName 1.0.1 -requirementApplicationName McpOasGeneration -requirementVersionName 1.0.0
+* ./xynafactory.sh addruntimecontextdependency -ownerApplicationName McpServer -ownerVersionName 1.0.1 -requirementApplicationName McpOasGeneration -requirementVersionName 1.0.1
 * ./xynafactory.sh enabletriggerinstance -applicationName McpServer -versionName 1.0.1 -triggerinstancename Http
 * ./xynafactory.sh enablefilterinstance -applicationName McpServer -versionName 1.0.1 -filterinstancename McpServerFilter
 
