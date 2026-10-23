@@ -40,3 +40,6 @@ You can now use commands like:
 or
 
     list the tools of http://localhost:3000/mcp
+
+You should receive a message like: Imported the provider part of xyna_ping_v1.3.yaml successfully. Client generation was disabled; the MCP server returned Ok. And also you should be able to find two new application in the applications tab of the Xyna Factory Manager:
+<img width="690" height="414" alt="image" src="https://github.com/user-attachments/assets/f417a538-1c9f-4500-be33-27e554ab5277" />
