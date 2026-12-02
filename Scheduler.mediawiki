@@ -2,7 +2,7 @@ The Scheduler is part of Xyna [[Processing]] and is used in the ''Scheduling'' p
 
 ===Duties of the Scheduler===
 *Allocation of Capacities and Vetoes
-*Ordering of Order execution by 
+*Ordering of Order execution by urgency. That includes
 **[[Priority]]
 **First in, first out (FIFO)
 *To ensure Order abortion in case of Order timeouts
