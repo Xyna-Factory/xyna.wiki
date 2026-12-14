@@ -1,0 +1,100 @@
+openapi: 3.0.3
+info:
+  title: Xyna Ping Service
+  description: |
+      Services for testing the availability of the system
+  version: "1.2"
+tags:
+- name: XynaPing
+servers:
+- url: https://serverRoot/pingservice/
+paths:
+  /ping:
+    get:
+      tags:
+      - XynaPing
+      summary: Ping Service
+      parameters:
+        - name: input
+          in: query
+          description: Optional Input
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResultObject'
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      tags:
+      - XynaPing
+      summary: Ping Service
+      requestBody:
+        description: The specification to be imported with control parameters
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PingBody'
+        required: true
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResultObject'
+        '404':
+          description: Not Found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  schemas:
+    PingBody:
+      type: object
+      properties:
+        inputStr:
+          type: string
+          description: Just an input body that is used as return value
+    ResultObject:
+      type: object
+      properties:
+        outputStr:
+          type: string
+          description: output object
+    Error:
+      required:
+      - code
+      type: object
+      properties:
+        code:
+          type: string
+          description: HTTP Error Code
+        reason:
+          type: string
+          description: Explanation of the reason for the error which can be shown to a client user.
+        message:
+          type: string
+          description: More details and corrective actions related to the error which can be shown to a client user.
