@@ -52,7 +52,7 @@ Remove the plain HTTP listener and deploy the `Http` trigger under the instance 
   -triggerName Http -triggerInstanceName Http
 
 ./xynafactory.sh deploytrigger -applicationName McpServer -versionName 1.1.2 \
-  -triggerName McpServer -triggerInstanceName Https \
+  -triggerName Http -triggerInstanceName McpServer \
   -startParameters port=3000 https=KEY_MGMT clientauth=none keystorename=mcp-tls
 ```
 (optionally provide custom CA cert via trigger start parameter `trustmanagername=mcp-ca`)
