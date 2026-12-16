@@ -1,66 +1,75 @@
 
 
-## Xyna Applications in Release Version 10.6.0.2
+## Xyna Applications in Release Version 11.1.0.0
 
 | Application-Name |Version |Description |
 |--- | --- | --- | 
-| SSHServer | 1.0.7 | Tools for sending and receiving data via SSH protocol | 
-| Telnet | 1.1.6 | Telnet connection | 
-| WebSphereMQ | 2.0.1 | Using JMS-queues with (external) WebSphereMQ-servers | 
-| OneOSDevice | 1.0.1 | OneAccess OneOS Devicetype | 
-| SOAP | 1.0.5 | Tools for using the SOAP protocol | 
-| SSH | 2.0.37.2 | Manage SSH connections (NETCONF, Shell) | 
-| SSHMock | 1.0.3 | Tools for running a mock of a remote device accessed via SSH protocol | 
-| IOSXRDevice | 1.0.1 | Cisco IOS XR Devicetype | 
-| Queue | 1.0.3 | Basic functionality for queue operations and management | 
-| IOSDevice | 1.0.2 | Cisco IOS Devicetype | 
-| NetConf | 1.0.1 | Tools for using the NETCONF protocol | 
-| ScriptExecutor | 1.0.3 | Exceute shell commands | 
-| IOSXEDevice | 1.0.3 | Cisco IOS Devicetype | 
-| JSONWebToken | 1.0.0.1 | Tools for creating, parsing and working with JSON Web Tokens | 
-| Mail | 1.4.6 | Sending and receiving EMail | 
-| SNMP | 1.1.2 | Tools for using the SNMP protocol | 
-| VelocityTemplateEngine | 1.2.6 | Tools for using apache velocity templates | 
-| JunOSDevice | 1.0.3 | Juniper Junos Devicetype | 
-| LDAP | 1.0.6 | Tools for interacting with LDAP services | 
-| ActiveMQ | 1.1.0 | Using JMS-queues with (external) Apache ActiveMQ servers | 
-| Http | 1.5.9 | Open and close HTTP connections, send and receive HTTP messages | 
-| Connection | 1.0.15 | Base for connections types SSH and Telnet | 
-| OracleAQ | 1.0.2 | Using JMS-queues with (external) OracleAQ servers | 
-| SSHFile | 1.0.6 | SSH file transfer (SCP) | 
-| SSHTools | 1.0 | SSHTools for devicetypes | 
+| SNMP | 1.1.4 | Tools for using the SNMP protocol | 
+| OracleAQ | 2.0.0 | Using JMS-queues with (external) OracleAQ servers | 
+| IOSXRDevice | 1.0.2 | Cisco IOS XR Devicetype | 
+| SSHMock | 1.0.4 | Tools for running a mock of a remote device accessed via SSH protocol | 
+| IOSXEDevice | 1.0.4 | Cisco IOS Devicetype | 
+| VelocityTemplateEngine | 1.2.8 | Tools for using apache velocity templates | 
+| Http | 1.5.15 | Open and close HTTP connections, send and receive HTTP messages | 
+| Connection | 1.0.16 | Base for connections types SSH and Telnet | 
+| SSHTools | 1.0.1 | SSHTools for devicetypes | 
+| SSHFile | 1.0.8 | SSH file transfer (SCP) | 
+| RadiusServer | 1.2.5 |  | 
+| JSONWebToken | 1.1.5 | Tools for creating, parsing and working with JSON Web Tokens | 
+| SSHServer | 2.0.3 | Tools for sending and receiving data via SSH protocol | 
+| OneOSDevice | 1.0.2 | OneAccess OneOS Devicetype | 
+| IOSDevice | 1.0.3 | Cisco IOS Devicetype | 
+| ActiveMQ | 2.0.1 | Using JMS-queues with (external) Apache ActiveMQ servers | 
+| JunOSDevice | 1.0.5 | Juniper Junos Devicetype | 
+| NetConf | 1.0.5 | Tools for using the NETCONF protocol | 
+| SFTPServer | 2.0.1 | Create files via Workflow triggered by SCP or SFTP. | 
+| ScriptExecutor | 1.0.6 | Exceute shell commands | 
+| Queue | 2.0.0 | Basic functionality for queue operations and management | 
+| LDAP | 1.0.7 | Tools for interacting with LDAP services | 
+| WebSphereMQ | 3.0.0 | Using JMS-queues with (external) WebSphereMQ-servers | 
+| SSH | 2.0.45 | Manage SSH connections (NETCONF, Shell) | 
+| Mail | 1.4.7 | Sending and receiving EMail | 
+| SOAP | 1.0.6 | Tools for using the SOAP protocol | 
+| Telnet | 1.1.7 | Telnet connection | 
+| TMF_Validation_Tools | 1.2.8 |  | 
 | Service_Catalog_Management_Client | 1.1.15 |  | 
-| TMF_Validation_Tools | 1.0.1 |  | 
-| UserRoleManagement | 1.0.8 | Functionality to manage Xyna Factory user roles | 
 | Service_Activation_and_Configuration_Data_Model | 1.1.8 |  | 
-| TMF_Mapping_Tools | 1.0.2 | Tools to work with TMF633 and TMF640 API applications generated with the OASBase application | 
-| OAS_Base | 1.7.18 | Graphic user interface and functionality for automatic generation of ready-to-use HTTP API applications based on OpenAPI yaml-files | 
-| CapacityMgmt | 1.0.3 | Functionality to manage Xyna capacities | 
-| Node | 1.0.4 | Functionality to manage remote Xyna Factory nodes | 
-| FileMgmt | 1.0.11 | Tools to read and write local files, as well as handling zip-archive-files | 
-| UserSessionMgmt | 1.0.3 | Xyna Factory user and session management  | 
-| YangBase | 1.1.8 | Basic functionality for handling of YANG data models | 
-| SNMPStatistics | 1.0.4 | Accessing statistics information of a running Xyna Factory via SNMP protocol | 
-| CSV | 0.1.14 | Tools for working with CSV-documents | 
-| Json | 1.5.2 | Tools for handling JSON-documents | 
-| GlobalApplicationMgmt | 1.0.11 | Functionality used by the Xyna Factory to manage applications | 
+| Json | 1.5.7 | Tools for handling JSON-documents | 
+| YangBase | 1.1.9 | Basic functionality for handling of YANG data models | 
+| CapacityMgmt | 1.0.4 | Functionality to manage Xyna capacities | 
+| Node | 1.0.5 | Functionality to manage remote Xyna Factory nodes | 
+| UserSessionMgmt | 1.0.4 | Xyna Factory user and session management  | 
+| TMF_Mapping_Tools | 1.0.3 | Tools to work with TMF633 and TMF640 API applications generated with the OASBase application | 
+| GlobalApplicationMgmt | 1.0.12 | Functionality used by the Xyna Factory to manage applications | 
+| CSV | 0.1.15 | Tools for working with CSV-documents | 
+| OAS_Base | 1.7.35 | Graphic user interface and functionality for automatic generation of ready-to-use HTTP API applications based on OpenAPI yaml-files | 
+| OasAppManagement | 1.7.40 | Graphic user interface and functionality for automatic generation of ready-to-use HTTP API applications based on OpenAPI yaml-files | 
+| McpOasGeneration | 1.0.1 | Mcp tools, resources and prompts to import and manage oas applications | 
+| SNMPStatistics | 1.0.5 | Accessing statistics information of a running Xyna Factory via SNMP protocol | 
+| TokenManagement | 1.0.1 | Provides workflows to register and manage token clients, create and resolve tokens, retrieve token information, and revoke tokens. | 
+| FileMgmt | 1.0.12 | Tools to read and write local files, as well as handling zip-archive-files | 
+| UserRoleManagement | 1.0.9 | Functionality to manage Xyna Factory user roles | 
 | XynaPropertyMgmt | 1.0.3 | Define and get values of XynaProperties | 
 | Service_Catalog_Management_Data_Model | 1.1.15 |  | 
-| Crypto | 1.0.12.1 | Tools for cryptography | 
+| ModelContextProtocol | 1.0.0 | Datatypes for the model context protocol | 
 | RegExp | 1.0.2 | Tools for regular expressions | 
-| XynaTestFactoryInfrastructure | 9.0.3 | Functionality required by Xyna Test Factory | 
-| YangAppGenerator | 1.2.0 | Graphic User interface and functionality for parsing and working with datamodels in the YANG format | 
-| Timeseries | 1.0.2 | Functionality to manage Xyna Factory time series (time-controlled order series) | 
-| Processing | 1.0.28 | Basic functionality for Xyna Factory processing of orders | 
-| BatchProcessMgmt | 1.1.8 | Starting batch processes, Modification of custom fields | 
-| Base | 1.1.4 | Miscellaneous essential data types and services | 
-| List | 1.0.1 | Tools to handle lists in xyna workflows | 
-| StorableOperations | 1.0.1 | Workflows and exceptions to verify multiplicity of storable lists | 
+| Crypto | 1.0.14 | Tools for cryptography | 
+| InferenceServerMgmt | 1.0.1 | Factory Manager UI to manage inference servers | 
+| McpServer | 1.1.3 | Model context protocol server | 
+| YangAppGenerator | 1.2.3 | Graphic User interface and functionality for parsing and working with datamodels in the YANG format | 
+| XynaTestFactoryInfrastructure | 9.0.5 | Functionality required by Xyna Test Factory | 
+| Timeseries | 1.0.3 | Functionality to manage Xyna Factory time series (time-controlled order series) | 
+| Processing | 1.0.30 | Basic functionality for Xyna Factory processing of orders | 
+| BatchProcessMgmt | 1.1.9 | Starting batch processes, Modification of custom fields | 
+| StorableOperations | 1.0.2 | Workflows and exceptions to verify multiplicity of storable lists | 
+| List | 1.0.3 | Tools to handle lists in xyna workflows | 
 | Net | 1.0.7 | Datatypes to describe IPv4 and Ipv6 networks | 
-| XyPilot | 1.1.14.1 | Graphical user interface and functionality to generate Xyna Factory source code with artificial intelligence (AI) | 
-| GitIntegration | 1.0.30 | Graphical user interface to connect the Xyna Factory with Git repositories and to backup the sourcecode generated by the user with Xyna Factory in Git | 
-| ZetaFramework | 0.6.62 | Framework for HTML GUIs on which the Xyna Fractal Modeller is based | 
-| GuiHttp | 1.3.43 | Internal functionality for interaction of the Xyna Fractal Modeller with the Xyna Factory Server | 
+| Base | 1.1.6 | Miscellaneous essential data types and services | 
+| GitIntegration | 1.0.66 | Graphical user interface to connect the Xyna Factory with Git repositories and to backup the sourcecode generated by the user with Xyna Factory in Git | 
+| ZetaFramework | 0.6.69 | Framework for HTML GUIs on which the Xyna Fractal Modeller is based | 
 | XyPilotMetricsDefaults | 1.0.9 | Example metrics to evaluate XyPilot output | 
+| XfcliMcp | 1.0.1 | MCP access to Xyna Factory CLI commands | 
+| GuiHttp | 1.5.19 | Internal functionality for interaction of the Xyna Fractal Modeller with the Xyna Factory Server | 
+| XyPilot | 1.1.17 | Graphical user interface and functionality to generate Xyna Factory source code with artificial intelligence (AI) | 
 | MultiRoleAdvancedUser | 1.0.17 | Advanced functionality to manage xyna factory users and roles | 
 | XyPilotMetrics | 1.0.9 | Definition of metrics to evaluate XyPilot output | 
