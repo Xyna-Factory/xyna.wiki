@@ -125,3 +125,6 @@ The orderbackup table is still used, so it has to be configured to the same phys
 ```
 ./xynafactory.sh configuresharedresourcetype xyna.orderbackup sqlsynchronizer
 ```
+
+## See also
+[[Shared Resource Version Update|Shared-Resource-Version-Update]]
